@@ -1,0 +1,80 @@
+{
+ "schema": 2,
+ "deck": "L28-D2",
+ "theme": "Civic & Official Documents",
+ "lesson": "L28",
+ "themed": true,
+ "cards": 2,
+ "seconds": 66.13,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\dhyana_research\\bol_marathi_engine\\longform\\course\\L28-D2\\hf",
+ "pack": "marathi",
+ "layout": "wide",
+ "blocks": [
+  {
+   "id": "intro",
+   "start": 0.0,
+   "seconds": 15
+  },
+  {
+   "id": "c000",
+   "start": 15.0,
+   "seconds": 11.548
+  },
+  {
+   "id": "c001",
+   "start": 26.548,
+   "seconds": 9.582
+  },
+  {
+   "id": "recap",
+   "start": 36.13,
+   "seconds": 15.0
+  },
+  {
+   "id": "cta",
+   "start": 51.13,
+   "seconds": 15.0
+  }
+ ],
+ "timeline": [
+  {
+   "i": 0,
+   "t": 15.0,
+   "id": "g:civic-000",
+   "mr": "भाडेकरार",
+   "hi": "किरायानामा — भाडे का लिखित अनुबंध",
+   "en": "the rent agreement — the written contract that fixes your भाडे",
+   "type": "sentence",
+   "seconds": 11.548,
+   "beats": {
+    "listen": 0.5,
+    "gloss": 1.512,
+    "turn": 4.187,
+    "shadow": 6.987,
+    "turn2": 8.048,
+    "reveal": 10.248,
+    "seconds": 11.548
+   }
+  },
+  {
+   "i": 1,
+   "t": 26.548,
+   "id": "g:civic-001",
+   "mr": "भाडे",
+   "hi": "भाडा — किराया",
+   "en": "rent — the monthly sum for the roof over your head",
+   "type": "sentence",
+   "seconds": 9.582,
+   "beats": {
+    "listen": 0.5,
+    "gloss": 1.24,
+    "turn": 2.504,
+    "shadow": 5.304,
+    "turn2": 6.082,
+    "reveal": 8.282,
+    "seconds": 9.582
+   }
+  }
+ ]
+}

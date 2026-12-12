@@ -1,0 +1,1072 @@
+{
+ "schema": 2,
+ "deck": "L27-D2",
+ "theme": "Idioms & Body-Part Phrases",
+ "lesson": "L27",
+ "themed": true,
+ "cards": 40,
+ "seconds": 737.032,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\dhyana_research\\bol_marathi_engine\\longform\\course\\L27-D2\\hf",
+ "pack": "marathi",
+ "layout": "stack",
+ "blocks": [
+  {
+   "id": "intro",
+   "start": 0.0,
+   "seconds": 15
+  },
+  {
+   "id": "c000",
+   "start": 15.0,
+   "seconds": 16.518
+  },
+  {
+   "id": "c001",
+   "start": 31.518,
+   "seconds": 16.662
+  },
+  {
+   "id": "c002",
+   "start": 48.18,
+   "seconds": 25.422
+  },
+  {
+   "id": "c003",
+   "start": 73.602,
+   "seconds": 16.998
+  },
+  {
+   "id": "c004",
+   "start": 90.6,
+   "seconds": 17.214
+  },
+  {
+   "id": "c005",
+   "start": 107.814,
+   "seconds": 16.518
+  },
+  {
+   "id": "c006",
+   "start": 124.332,
+   "seconds": 19.926
+  },
+  {
+   "id": "c007",
+   "start": 144.258,
+   "seconds": 16.638
+  },
+  {
+   "id": "c008",
+   "start": 160.896,
+   "seconds": 15.198
+  },
+  {
+   "id": "c009",
+   "start": 176.094,
+   "seconds": 16.302
+  },
+  {
+   "id": "c010",
+   "start": 192.396,
+   "seconds": 17.718
+  },
+  {
+   "id": "c011",
+   "start": 210.114,
+   "seconds": 16.422
+  },
+  {
+   "id": "c012",
+   "start": 226.536,
+   "seconds": 15.438
+  },
+  {
+   "id": "c013",
+   "start": 241.974,
+   "seconds": 15.294
+  },
+  {
+   "id": "c014",
+   "start": 257.268,
+   "seconds": 18.174
+  },
+  {
+   "id": "c015",
+   "start": 275.442,
+   "seconds": 16.854
+  },
+  {
+   "id": "c016",
+   "start": 292.296,
+   "seconds": 20.79
+  },
+  {
+   "id": "c017",
+   "start": 313.086,
+   "seconds": 16.838
+  },
+  {
+   "id": "c018",
+   "start": 329.924,
+   "seconds": 17.934
+  },
+  {
+   "id": "c019",
+   "start": 347.858,
+   "seconds": 16.686
+  },
+  {
+   "id": "c020",
+   "start": 364.544,
+   "seconds": 15.582
+  },
+  {
+   "id": "c021",
+   "start": 380.126,
+   "seconds": 15.414
+  },
+  {
+   "id": "c022",
+   "start": 395.54,
+   "seconds": 15.942
+  },
+  {
+   "id": "c023",
+   "start": 411.482,
+   "seconds": 16.278
+  },
+  {
+   "id": "c024",
+   "start": 427.76,
+   "seconds": 19.638
+  },
+  {
+   "id": "c025",
+   "start": 447.398,
+   "seconds": 18.222
+  },
+  {
+   "id": "c026",
+   "start": 465.62,
+   "seconds": 17.502
+  },
+  {
+   "id": "c027",
+   "start": 483.122,
+   "seconds": 19.446
+  },
+  {
+   "id": "c028",
+   "start": 502.568,
+   "seconds": 17.282
+  },
+  {
+   "id": "c029",
+   "start": 519.85,
+   "seconds": 17.018
+  },
+  {
+   "id": "c030",
+   "start": 536.868,
+   "seconds": 15.63
+  },
+  {
+   "id": "c031",
+   "start": 552.498,
+   "seconds": 16.718
+  },
+  {
+   "id": "c032",
+   "start": 569.216,
+   "seconds": 16.926
+  },
+  {
+   "id": "c033",
+   "start": 586.142,
+   "seconds": 16.71
+  },
+  {
+   "id": "c034",
+   "start": 602.852,
+   "seconds": 16.686
+  },
+  {
+   "id": "c035",
+   "start": 619.538,
+   "seconds": 18.678
+  },
+  {
+   "id": "c036",
+   "start": 638.216,
+   "seconds": 17.238
+  },
+  {
+   "id": "c037",
+   "start": 655.454,
+   "seconds": 16.982
+  },
+  {
+   "id": "c038",
+   "start": 672.436,
+   "seconds": 16.71
+  },
+  {
+   "id": "c039",
+   "start": 689.146,
+   "seconds": 17.886
+  },
+  {
+   "id": "recap",
+   "start": 707.032,
+   "seconds": 15.0
+  },
+  {
+   "id": "cta",
+   "start": 722.032,
+   "seconds": 15.0
+  }
+ ],
+ "timeline": [
+  {
+   "i": 0,
+   "t": 15.0,
+   "id": "g:bidiom-000",
+   "mr": "कान देणे: मला एक कान दे ना, मी तुला एक गोष्ट सांगतो!",
+   "hi": "कान देना — मुझे एक कान तो ना, मैं तुझे एक बात बताता हूँ",
+   "en": "to give an ear — 'give me one ear for a second', i.e. listen up for a moment; to pay attention",
+   "type": "sentence",
+   "seconds": 16.518,
+   "beats": {
+    "i": 0,
+    "start": 15.0,
+    "listen": 0.5,
+    "gloss": 6.54,
+    "turn": 13.218,
+    "shadow": 15.218,
+    "turn2": 15.218,
+    "reveal": 15.218,
+    "seconds": 16.518
+   }
+  },
+  {
+   "i": 1,
+   "t": 31.518,
+   "id": "g:bidiom-001",
+   "mr": "कान उघडणे: फसवणूक झाल्यावर त्याचे कान उघडले.",
+   "hi": "कान खुलना — फँसावे में आने के बाद उसके कान खुल गए (मूर्खता समझ आई)",
+   "en": "ears to open — to come to understand a piece of foolishness, yours or someone else's, after a shock",
+   "type": "sentence",
+   "seconds": 16.662,
+   "beats": {
+    "i": 1,
+    "start": 31.518,
+    "listen": 0.5,
+    "gloss": 5.94,
+    "turn": 13.362,
+    "shadow": 15.362,
+    "turn2": 15.362,
+    "reveal": 15.362,
+    "seconds": 16.662
+   }
+  },
+  {
+   "i": 2,
+   "t": 48.18,
+   "id": "g:bidiom-002",
+   "mr": "एका कानातून आत, दुसऱ्या कानातून बाहेर: मी वेळाचं सांगितलं, पण त्यानं एका कानातून आत, दुसऱ्या कानातून बाहेर घेतलं.",
+   "hi": "एक कान में से आकर दूसरे कान से बाहर — मैंने समय की बात कही, पर उसने एक कान में से आकर दूसरे से बाहर हो गया",
+   "en": "in through one ear, out through the other — advice you hear and instantly forget",
+   "type": "sentence",
+   "seconds": 25.422,
+   "beats": {
+    "i": 2,
+    "start": 48.18,
+    "listen": 0.5,
+    "gloss": 11.748,
+    "turn": 22.122,
+    "shadow": 24.122,
+    "turn2": 24.122,
+    "reveal": 24.122,
+    "seconds": 25.422
+   }
+  },
+  {
+   "i": 3,
+   "t": 73.602,
+   "id": "g:bidiom-003",
+   "mr": "आवाज देणे: मी हाक मारली, पण त्यांनी एकही आवाज दिला नाही.",
+   "hi": "आवाज देना — मैंने बुलाया, पर उन्होंने एक भी आवाज नहीं दिया",
+   "en": "to give a voice — to make a sound; mostly heard in the negative, 'not even one sound'",
+   "type": "sentence",
+   "seconds": 16.998,
+   "beats": {
+    "i": 3,
+    "start": 73.602,
+    "listen": 0.5,
+    "gloss": 7.284,
+    "turn": 13.698,
+    "shadow": 15.698,
+    "turn2": 15.698,
+    "reveal": 15.698,
+    "seconds": 16.998
+   }
+  },
+  {
+   "i": 4,
+   "t": 90.6,
+   "id": "g:bidiom-004",
+   "mr": "डोळे उघडणे: फसवणूक झाल्यावर त्याचे डोळे उघडले.",
+   "hi": "आँखें खुलना — फँसावे में आने के बाद उसकी आँखें खुल गईँ (सच समझ आया)",
+   "en": "eyes to open — reality dawns on you, usually after you have been deceived",
+   "type": "sentence",
+   "seconds": 17.214,
+   "beats": {
+    "i": 4,
+    "start": 90.6,
+    "listen": 0.5,
+    "gloss": 6.252,
+    "turn": 13.914,
+    "shadow": 15.914,
+    "turn2": 15.914,
+    "reveal": 15.914,
+    "seconds": 17.214
+   }
+  },
+  {
+   "i": 5,
+   "t": 107.814,
+   "id": "g:bidiom-005",
+   "mr": "डोळे मिळणे: तिला पहिल्यांदा डोळे मिळाले तेव्हा मी फार घाबरलो होतो.",
+   "hi": "आँखें मिलना — उसे पहली बार देखा तो मैं बहुत घबरा गया था",
+   "en": "eyes to meet — to set eyes on someone for the first time",
+   "type": "sentence",
+   "seconds": 16.518,
+   "beats": {
+    "i": 5,
+    "start": 107.814,
+    "listen": 0.5,
+    "gloss": 7.188,
+    "turn": 13.218,
+    "shadow": 15.218,
+    "turn2": 15.218,
+    "reveal": 15.218,
+    "seconds": 16.518
+   }
+  },
+  {
+   "i": 6,
+   "t": 124.332,
+   "id": "g:bidiom-006",
+   "mr": "नजर लागणे: मूल अचानक रडत राहिलं, म्हणून आजी म्हणते — कोणाची नजर लागली.",
+   "hi": "नज़र लगना — बच्चा अचानक रोता रहा, इसलिए दादी कहती हैं — किसी की नज़र लगी",
+   "en": "the evil eye to fall — sudden illness or fussing explained by someone's jealous gaze",
+   "type": "sentence",
+   "seconds": 19.926,
+   "beats": {
+    "i": 6,
+    "start": 124.332,
+    "listen": 0.5,
+    "gloss": 8.436,
+    "turn": 16.626,
+    "shadow": 18.626,
+    "turn2": 18.626,
+    "reveal": 18.626,
+    "seconds": 19.926
+   }
+  },
+  {
+   "i": 7,
+   "t": 144.258,
+   "id": "g:bidiom-007",
+   "mr": "डोक्यावर चढणे: पैसे मिळाले की माणसाला डोक्यावर चढायचं नका.",
+   "hi": "सिर पर चढ़ना — पैसे मिले तो इंसान को सिर पर चढ़ना नहीं चाहिए",
+   "en": "to climb on the head — to get swollen-headed, or a pile of work that goes over your head",
+   "type": "sentence",
+   "seconds": 16.638,
+   "beats": {
+    "i": 7,
+    "start": 144.258,
+    "listen": 0.5,
+    "gloss": 6.996,
+    "turn": 13.338,
+    "shadow": 15.338,
+    "turn2": 15.338,
+    "reveal": 15.338,
+    "seconds": 16.638
+   }
+  },
+  {
+   "i": 8,
+   "t": 160.896,
+   "id": "g:bidiom-008",
+   "mr": "डोकं फिरणे: इतका गोंधळ आहे की मला डोकं फिरतंय.",
+   "hi": "सिर घूमना — इतना गड़बड़ है कि मेरा सिर घूम रहा है",
+   "en": "the head to spin — to be rattled and confused by noise, worry, or too much work",
+   "type": "sentence",
+   "seconds": 15.198,
+   "beats": {
+    "i": 8,
+    "start": 160.896,
+    "listen": 0.5,
+    "gloss": 6.324,
+    "turn": 11.898,
+    "shadow": 13.898,
+    "turn2": 13.898,
+    "reveal": 13.898,
+    "seconds": 15.198
+   }
+  },
+  {
+   "i": 9,
+   "t": 176.094,
+   "id": "g:bidiom-009",
+   "mr": "डोके फिरवणे: तिच्या गाण्यानं सगळ्यांची डोके फिरवली.",
+   "hi": "सिर फिरवाना — उसके गाने ने सबके सिर फिरवा दिए (सब को मोह लिया)",
+   "en": "to turn heads — to charm everyone, or at least to rattle them",
+   "type": "sentence",
+   "seconds": 16.302,
+   "beats": {
+    "i": 9,
+    "start": 176.094,
+    "listen": 0.5,
+    "gloss": 6.228,
+    "turn": 13.002,
+    "shadow": 15.002,
+    "turn2": 15.002,
+    "reveal": 15.002,
+    "seconds": 16.302
+   }
+  },
+  {
+   "i": 10,
+   "t": 192.396,
+   "id": "g:bidiom-010",
+   "mr": "मन वळणे: मन वळलं — बाहेर जाण्यापेक्षा आज घरी विश्रांती घेऊ.",
+   "hi": "मन बदलना — मन बदल गया, बाहर जाने से अच्छा आज घर आराम कर लूँ",
+   "en": "the mind to turn — to change one's mind",
+   "type": "sentence",
+   "seconds": 17.718,
+   "beats": {
+    "i": 10,
+    "start": 192.396,
+    "listen": 0.5,
+    "gloss": 7.26,
+    "turn": 14.418,
+    "shadow": 16.418,
+    "turn2": 16.418,
+    "reveal": 16.418,
+    "seconds": 17.718
+   }
+  },
+  {
+   "i": 11,
+   "t": 210.114,
+   "id": "g:bidiom-011",
+   "mr": "मनात घेणे: तुझी टीका मी मनात घेतली, पण मात्र शांत राहिलो.",
+   "hi": "मन में लेना — तेरी टीका मैंने मन में ले ली, पर मैं शांत रहा",
+   "en": "to take into the mind — to take something to heart, personally",
+   "type": "sentence",
+   "seconds": 16.422,
+   "beats": {
+    "i": 11,
+    "start": 210.114,
+    "listen": 0.5,
+    "gloss": 7.044,
+    "turn": 13.122,
+    "shadow": 15.122,
+    "turn2": 15.122,
+    "reveal": 15.122,
+    "seconds": 16.422
+   }
+  },
+  {
+   "i": 12,
+   "t": 226.536,
+   "id": "g:bidiom-012",
+   "mr": "मन जिंकणे: बळजबरीने नाही, प्रेमानं मन जिंकतात.",
+   "hi": "मन जीतना — ज़बर-ज़बरी से नहीं, प्रेम से मन जीते हैं",
+   "en": "to win the mind — to win people's hearts, never by force",
+   "type": "sentence",
+   "seconds": 15.438,
+   "beats": {
+    "i": 12,
+    "start": 226.536,
+    "listen": 0.5,
+    "gloss": 6.252,
+    "turn": 12.138,
+    "shadow": 14.138,
+    "turn2": 14.138,
+    "reveal": 14.138,
+    "seconds": 15.438
+   }
+  },
+  {
+   "i": 13,
+   "t": 241.974,
+   "id": "g:bidiom-013",
+   "mr": "मनात आलं: रात्रीच्या अंधारात एक विचार मनात आला.",
+   "hi": "दिमाग में आया — रात की अँधेरी में एक विचार दिमाग में आया",
+   "en": "it came into the mind — it struck me, an idea arrived",
+   "type": "sentence",
+   "seconds": 15.294,
+   "beats": {
+    "i": 13,
+    "start": 241.974,
+    "listen": 0.5,
+    "gloss": 6.132,
+    "turn": 11.994,
+    "shadow": 13.994,
+    "turn2": 13.994,
+    "reveal": 13.994,
+    "seconds": 15.294
+   }
+  },
+  {
+   "i": 14,
+   "t": 257.268,
+   "id": "g:bidiom-014",
+   "mr": "तोंड बंद करणे: आता तोंड बंद करून ऐक, मी चारपाच मिनिटं बोलतो.",
+   "hi": "मुँह बंद करना — अब मुँह बंद करके सुनो, मैं चार-पाँच मिनट बोलता हूँ",
+   "en": "to close the mouth — to make someone shut up, or to go quiet yourself and listen",
+   "type": "sentence",
+   "seconds": 18.174,
+   "beats": {
+    "i": 14,
+    "start": 257.268,
+    "listen": 0.5,
+    "gloss": 7.692,
+    "turn": 14.874,
+    "shadow": 16.874,
+    "turn2": 16.874,
+    "reveal": 16.874,
+    "seconds": 18.174
+   }
+  },
+  {
+   "i": 15,
+   "t": 275.442,
+   "id": "g:bidiom-015",
+   "mr": "मनात गाठ बांधणे: मनात गाठ बांधली की हेतू साधलंच पाहिजे.",
+   "hi": "मन में गाँठ बाँधना — मन में गाँठ बाँध ली तो लक्ष्य पाना ही पड़ेगा",
+   "en": "to tie a knot in the mind — to fix a resolve firmly",
+   "type": "sentence",
+   "seconds": 16.854,
+   "beats": {
+    "i": 15,
+    "start": 275.442,
+    "listen": 0.5,
+    "gloss": 6.972,
+    "turn": 13.554,
+    "shadow": 15.554,
+    "turn2": 15.554,
+    "reveal": 15.554,
+    "seconds": 16.854
+   }
+  },
+  {
+   "i": 16,
+   "t": 292.296,
+   "id": "g:bidiom-016",
+   "mr": "हातभार लावणे: लग्नाची तयारी सुरू आहे का? मी हातभार लावतो.",
+   "hi": "हाथभार लगाना — शादी की तैयारी शुरू है क्या? मैं हाथभार (मदद) लगाता हूँ",
+   "en": "to put a hand's load — to lend a hand, to help with real work",
+   "type": "sentence",
+   "seconds": 20.79,
+   "beats": {
+    "i": 16,
+    "start": 292.296,
+    "listen": 0.5,
+    "gloss": 8.22,
+    "turn": 17.49,
+    "shadow": 19.49,
+    "turn2": 19.49,
+    "reveal": 19.49,
+    "seconds": 20.79
+   }
+  },
+  {
+   "i": 17,
+   "t": 313.086,
+   "id": "g:bidiom-017",
+   "mr": "हातात घेणे: मी हे सारं काम माझ्या हातात घेतलंय.",
+   "hi": "हाथ में लेना — मैंने ये सारे काम अपने हाथ में ले लिये",
+   "en": "to take into the hand — to take a job over, to take charge",
+   "type": "sentence",
+   "seconds": 16.838,
+   "beats": {
+    "i": 17,
+    "start": 313.086,
+    "listen": 0.5,
+    "gloss": 5.82,
+    "turn": 11.106,
+    "shadow": 15.538,
+    "turn2": 15.538,
+    "reveal": 15.538,
+    "seconds": 16.838
+   }
+  },
+  {
+   "i": 18,
+   "t": 329.924,
+   "id": "g:bidiom-018",
+   "mr": "हात आखडता घेणे: गरजेच्या वेळी हात आखडता घेऊ नयेत.",
+   "hi": "हाथ आखड़ता लेना (मदद से इनकार) — ज़रूरत के वक्त हाथ आखड़ता नहीं लेना चाहिए",
+   "en": "to draw one's hands back — to refuse to help when needed",
+   "type": "sentence",
+   "seconds": 17.934,
+   "beats": {
+    "i": 18,
+    "start": 329.924,
+    "listen": 0.5,
+    "gloss": 6.852,
+    "turn": 14.634,
+    "shadow": 16.634,
+    "turn2": 16.634,
+    "reveal": 16.634,
+    "seconds": 17.934
+   }
+  },
+  {
+   "i": 19,
+   "t": 347.858,
+   "id": "g:bidiom-019",
+   "mr": "पाय पडणे: मला तिथे काम रोजच असतं, म्हणून पाय पडतात.",
+   "hi": "पाँव पड़ना — मुझे वहाँ रोज़ काम होता है, इसलिए मेरे पाँव पड़ते हैं",
+   "en": "a foot to fall — to have business somewhere, to keep setting foot there",
+   "type": "sentence",
+   "seconds": 16.686,
+   "beats": {
+    "i": 19,
+    "start": 347.858,
+    "listen": 0.5,
+    "gloss": 6.804,
+    "turn": 13.386,
+    "shadow": 15.386,
+    "turn2": 15.386,
+    "reveal": 15.386,
+    "seconds": 16.686
+   }
+  },
+  {
+   "i": 20,
+   "t": 364.544,
+   "id": "g:bidiom-020",
+   "mr": "पाय फोडणे: नवीन दुकानात पाय फोडताच ग्राहक येऊ लागले.",
+   "hi": "पाँव फोड़ना — नई दुकान में कदम रखते ही ग्राहक आने लगे",
+   "en": "to break a foot — to step in for the first time; a first entry that works out",
+   "type": "sentence",
+   "seconds": 15.582,
+   "beats": {
+    "i": 20,
+    "start": 364.544,
+    "listen": 0.5,
+    "gloss": 6.564,
+    "turn": 12.282,
+    "shadow": 14.282,
+    "turn2": 14.282,
+    "reveal": 14.282,
+    "seconds": 15.582
+   }
+  },
+  {
+   "i": 21,
+   "t": 380.126,
+   "id": "g:bidiom-021",
+   "mr": "घर आणणे: मुलगा आहे पण घर आणून अजून नाही.",
+   "hi": "घर लाना (ब्याह लाना) — बेटा है, पर घर लाकर अभी नहीं",
+   "en": "to bring home — to marry a bride into the house",
+   "type": "sentence",
+   "seconds": 15.414,
+   "beats": {
+    "i": 21,
+    "start": 380.126,
+    "listen": 0.5,
+    "gloss": 5.988,
+    "turn": 12.114,
+    "shadow": 14.114,
+    "turn2": 14.114,
+    "reveal": 14.114,
+    "seconds": 15.414
+   }
+  },
+  {
+   "i": 22,
+   "t": 395.54,
+   "id": "g:bidiom-022",
+   "mr": "बोट दाखवणे: वडिलांच्या समोर बोट दाखवणं योग्य नाही.",
+   "hi": "उँगली दिखाना — बुज़ुर्गों के सामने उँगली दिखाना ठीक नहीं",
+   "en": "to show the finger — a rude, dismissive finger gesture",
+   "type": "sentence",
+   "seconds": 15.942,
+   "beats": {
+    "i": 22,
+    "start": 395.54,
+    "listen": 0.5,
+    "gloss": 6.564,
+    "turn": 12.642,
+    "shadow": 14.642,
+    "turn2": 14.642,
+    "reveal": 14.642,
+    "seconds": 15.942
+   }
+  },
+  {
+   "i": 23,
+   "t": 411.482,
+   "id": "g:bidiom-023",
+   "mr": "बोटाने मोजणे: अशा प्रकारचे माणस बोटाने मोजायचे ठरतात.",
+   "hi": "उँगलियों से गिनना — ऐसे कम प्रकार के लोग उँगलियों से गिने जाते हैं",
+   "en": "to count on the fingers — so few that one hand suffices",
+   "type": "sentence",
+   "seconds": 16.278,
+   "beats": {
+    "i": 23,
+    "start": 411.482,
+    "listen": 0.5,
+    "gloss": 6.9,
+    "turn": 12.978,
+    "shadow": 14.978,
+    "turn2": 14.978,
+    "reveal": 14.978,
+    "seconds": 16.278
+   }
+  },
+  {
+   "i": 24,
+   "t": 427.76,
+   "id": "g:bidiom-024",
+   "mr": "पोट भरणे: फक्त स्वतःचं पोट भरायला शिकलंस, तर आयुष्य फार छोटं जातं.",
+   "hi": "पेट भरना (रोज़ी) — सिर्फ अपना पेट भरना सीख लिया, तो ज़िंदगी बहुत छोटी जाती है",
+   "en": "to fill the belly — to make a living, to feed yourself and your dependents",
+   "type": "sentence",
+   "seconds": 19.638,
+   "beats": {
+    "i": 24,
+    "start": 427.76,
+    "listen": 0.5,
+    "gloss": 8.028,
+    "turn": 16.338,
+    "shadow": 18.338,
+    "turn2": 18.338,
+    "reveal": 18.338,
+    "seconds": 19.638
+   }
+  },
+  {
+   "i": 25,
+   "t": 447.398,
+   "id": "g:bidiom-025",
+   "mr": "एका हाताने टाळी वाजत नाही: दोघांनी मिळून काम करायचं, एकट्यानं नाही.",
+   "hi": "एक हाथ से ताली नहीं बजती — काम दोनों मिलकर करना चाहिए, अकेले नहीं",
+   "en": "one hand cannot clap — a quarrel or a job needs two; blame is shared",
+   "type": "sentence",
+   "seconds": 18.222,
+   "beats": {
+    "i": 25,
+    "start": 447.398,
+    "listen": 0.5,
+    "gloss": 8.004,
+    "turn": 14.922,
+    "shadow": 16.922,
+    "turn2": 16.922,
+    "reveal": 16.922,
+    "seconds": 18.222
+   }
+  },
+  {
+   "i": 26,
+   "t": 465.62,
+   "id": "g:bidiom-026",
+   "mr": "पाठ करणे: समजून न घेता पाठ केल्यास परीक्षेत काहीच फायदा नाही.",
+   "hi": "पाठ करना (रट लेना) — समझे बिना रट लिया तो परीक्षा में कुछ फायदा नहीं",
+   "en": "to do the पाठ — to learn by rote, to memorise",
+   "type": "sentence",
+   "seconds": 17.502,
+   "beats": {
+    "i": 26,
+    "start": 465.62,
+    "listen": 0.5,
+    "gloss": 7.116,
+    "turn": 14.202,
+    "shadow": 16.202,
+    "turn2": 16.202,
+    "reveal": 16.202,
+    "seconds": 17.502
+   }
+  },
+  {
+   "i": 27,
+   "t": 483.122,
+   "id": "g:bidiom-027",
+   "mr": "खूपच लवकर आलात!: तुम्ही आज खूपच लवकर आलात, आम्ही अजुन उठलोच नाही!",
+   "hi": "बहुत ही जल्दी आ गए! — आज बहुत जल्दी आ गए, हम अभी उठे भी नहीं!",
+   "en": "how very early you've come! — friendly sarcasm for someone arriving absurdly late",
+   "type": "sentence",
+   "seconds": 19.446,
+   "beats": {
+    "i": 27,
+    "start": 483.122,
+    "listen": 0.5,
+    "gloss": 8.46,
+    "turn": 16.146,
+    "shadow": 18.146,
+    "turn2": 18.146,
+    "reveal": 18.146,
+    "seconds": 19.446
+   }
+  },
+  {
+   "i": 28,
+   "t": 502.568,
+   "id": "g:bidiom-028",
+   "mr": "तुमचं कय!: मी उशिरा आलो, मग तुमचं कय!",
+   "hi": "आपका क्या! — मैं देर से आया, फिर आप का क्या!",
+   "en": "what's it to you! — friendly dismissal, 'mind your own business' said among friends",
+   "type": "sentence",
+   "seconds": 17.282,
+   "beats": {
+    "i": 28,
+    "start": 502.568,
+    "listen": 0.5,
+    "gloss": 5.532,
+    "turn": 11.682,
+    "shadow": 15.982,
+    "turn2": 15.982,
+    "reveal": 15.982,
+    "seconds": 17.282
+   }
+  },
+  {
+   "i": 29,
+   "t": 519.85,
+   "id": "g:bidiom-029",
+   "mr": "काय राव!: काय राव, किती उशीर झालीये!",
+   "hi": "क्या राव, कितनी देर! — कितनी देर हो गई, यार!",
+   "en": "what, राव! — a tag of surprise tacked onto the end of a line",
+   "type": "sentence",
+   "seconds": 17.018,
+   "beats": {
+    "i": 29,
+    "start": 519.85,
+    "listen": 0.5,
+    "gloss": 5.268,
+    "turn": 11.538,
+    "shadow": 15.718,
+    "turn2": 15.718,
+    "reveal": 15.718,
+    "seconds": 17.018
+   }
+  },
+  {
+   "i": 30,
+   "t": 536.868,
+   "id": "g:bidiom-030",
+   "mr": "अरे वा!: अरे वा, हे काय करून घातलंस तू!",
+   "hi": "अरे वा! (अरे!) — अरे वा, ये तूने क्या कर डाला!",
+   "en": "hey! — the Marathi exclamation of pure surprise",
+   "type": "sentence",
+   "seconds": 15.63,
+   "beats": {
+    "i": 30,
+    "start": 536.868,
+    "listen": 0.5,
+    "gloss": 5.46,
+    "turn": 12.33,
+    "shadow": 14.33,
+    "turn2": 14.33,
+    "reveal": 14.33,
+    "seconds": 15.63
+   }
+  },
+  {
+   "i": 31,
+   "t": 552.498,
+   "id": "g:bidiom-031",
+   "mr": "अरे देवा!: अरे देवा, ही परीक्षा उद्या आहे!",
+   "hi": "अरे देवा! — अरे देवा, ये परीक्षा कल है!",
+   "en": "oh god! — an exclamation of dismay or astonishment",
+   "type": "sentence",
+   "seconds": 16.718,
+   "beats": {
+    "i": 31,
+    "start": 552.498,
+    "listen": 0.5,
+    "gloss": 5.604,
+    "turn": 11.082,
+    "shadow": 15.418,
+    "turn2": 15.418,
+    "reveal": 15.418,
+    "seconds": 16.718
+   }
+  },
+  {
+   "i": 32,
+   "t": 569.216,
+   "id": "g:bidiom-032",
+   "mr": "बाप्पा रे!: बाप्पा रे, तू इतका मोठा झालास!",
+   "hi": "बाप्पा रे! (अरे बाप रे!) — बाप्पा रे, तू इतना बड़ा हो गया!",
+   "en": "good lord! — an exclamation of amazement, affection, or complaint",
+   "type": "sentence",
+   "seconds": 16.926,
+   "beats": {
+    "i": 32,
+    "start": 569.216,
+    "listen": 0.5,
+    "gloss": 5.772,
+    "turn": 13.626,
+    "shadow": 15.626,
+    "turn2": 15.626,
+    "reveal": 15.626,
+    "seconds": 16.926
+   }
+  },
+  {
+   "i": 33,
+   "t": 586.142,
+   "id": "g:bidiom-033",
+   "mr": "काय नव्हे!: आज रात्री बाहेर जायचं — काय नव्हे!",
+   "hi": "क्यों नहीं! (बिल्कुल!) — आज रात बाहर चलें — क्यों नहीं!",
+   "en": "why not! — an enthusiastic yes, 'of course!'",
+   "type": "sentence",
+   "seconds": 16.71,
+   "beats": {
+    "i": 33,
+    "start": 586.142,
+    "listen": 0.5,
+    "gloss": 5.724,
+    "turn": 13.41,
+    "shadow": 15.41,
+    "turn2": 15.41,
+    "reveal": 15.41,
+    "seconds": 16.71
+   }
+  },
+  {
+   "i": 34,
+   "t": 602.852,
+   "id": "g:bidiom-034",
+   "mr": "बघता चालेल?: ही नवीन साडी आली, एकदा बघता चालेल?",
+   "hi": "देखता चलें? — ये नई साड़ी आई है, एक बार देखता चलें?",
+   "en": "shall we go and see? — a suggestion to look, hedged so it is easy to refuse",
+   "type": "sentence",
+   "seconds": 16.686,
+   "beats": {
+    "i": 34,
+    "start": 602.852,
+    "listen": 0.5,
+    "gloss": 6.684,
+    "turn": 13.386,
+    "shadow": 15.386,
+    "turn2": 15.386,
+    "reveal": 15.386,
+    "seconds": 16.686
+   }
+  },
+  {
+   "i": 35,
+   "t": 619.538,
+   "id": "g:bidiom-035",
+   "mr": "झालं गेलं, विसरून जा!: आता भांडण संपलंय — झालं गेलं, विसरून जा.",
+   "hi": "हो गया, भूलकर बीत जाओ — अब झगड़ा समाप्त — हो गया, भूल जाओ",
+   "en": "it's over, forget it — the phrase that closes a quarrel and starts again",
+   "type": "sentence",
+   "seconds": 18.678,
+   "beats": {
+    "i": 35,
+    "start": 619.538,
+    "listen": 0.5,
+    "gloss": 7.884,
+    "turn": 15.378,
+    "shadow": 17.378,
+    "turn2": 17.378,
+    "reveal": 17.378,
+    "seconds": 18.678
+   }
+  },
+  {
+   "i": 36,
+   "t": 638.216,
+   "id": "g:bidiom-036",
+   "mr": "काय चाललंय?: अरे, खूप दिवसांनी दिसले ना — काय चाललंय?",
+   "hi": "क्या चल रहा है? — अरे, बहुत दिनों से दिखे नहीं — क्या चल रहा है?",
+   "en": "what's moving? — 'what's up?', the everyday greeting to someone you know well",
+   "type": "sentence",
+   "seconds": 17.238,
+   "beats": {
+    "i": 36,
+    "start": 638.216,
+    "listen": 0.5,
+    "gloss": 6.612,
+    "turn": 13.938,
+    "shadow": 15.938,
+    "turn2": 15.938,
+    "reveal": 15.938,
+    "seconds": 17.238
+   }
+  },
+  {
+   "i": 37,
+   "t": 655.454,
+   "id": "g:bidiom-037",
+   "mr": "हो ना!: तू माझी बोल ऐकशील, हो ना?",
+   "hi": "हँ ना? (ना?) — तू मेरी बात सुनेगा, ना?",
+   "en": "right? won't you? — a tag question asking for agreement",
+   "type": "sentence",
+   "seconds": 16.982,
+   "beats": {
+    "i": 37,
+    "start": 655.454,
+    "listen": 0.5,
+    "gloss": 5.196,
+    "turn": 11.538,
+    "shadow": 15.682,
+    "turn2": 15.682,
+    "reveal": 15.682,
+    "seconds": 16.982
+   }
+  },
+  {
+   "i": 38,
+   "t": 672.436,
+   "id": "g:bidiom-038",
+   "mr": "मला माहीत होतं!: मला माहीत होतं, तू नेहमी असंच करतोस!",
+   "hi": "मुझे पता था! — मुझे पता था, तू हमेशा ऐसा ही करता है!",
+   "en": "I knew it! — playful triumph when someone does exactly what you predicted",
+   "type": "sentence",
+   "seconds": 16.71,
+   "beats": {
+    "i": 38,
+    "start": 672.436,
+    "listen": 0.5,
+    "gloss": 6.756,
+    "turn": 13.41,
+    "shadow": 15.41,
+    "turn2": 15.41,
+    "reveal": 15.41,
+    "seconds": 16.71
+   }
+  },
+  {
+   "i": 39,
+   "t": 689.146,
+   "id": "g:bidiom-039",
+   "mr": "मग आणि कय!: गोष्ट अर्ध्या भागावर तो थांबला — मग आणि कय!",
+   "hi": "फिर क्या! (आगे क्या हुआ) — कहानी आधे हिस्से में वह रुक गया — फिर क्या!",
+   "en": "and so what else! — 'go on, tell me more', a listener's push",
+   "type": "sentence",
+   "seconds": 17.886,
+   "beats": {
+    "i": 39,
+    "start": 689.146,
+    "listen": 0.5,
+    "gloss": 6.828,
+    "turn": 14.586,
+    "shadow": 16.586,
+    "turn2": 16.586,
+    "reveal": 16.586,
+    "seconds": 17.886
+   }
+  }
+ ]
+}

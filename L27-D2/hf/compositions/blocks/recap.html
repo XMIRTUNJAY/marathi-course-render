@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face { font-family:'Mukta'; src:url('assets/fonts/Mukta-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'Mukta'; src:url('assets/fonts/Mukta-Bold.ttf'); font-weight:700; }
+@font-face { font-family:'NotoDeva'; src:url('assets/fonts/NotoSansDevanagari-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'NotoSans'; src:url('assets/fonts/NotoSans-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'NotoSans'; src:url('assets/fonts/NotoSans-Bold.ttf'); font-weight:700; }
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1920px; height:1080px; overflow:hidden;
+  background:hsl(203, 58%, 92%); }
+#root { position:relative; width:1920px; height:1080px; overflow:hidden;
+  font-family:'NotoSans', sans-serif; color:#1C1A17; }
+
+#wrap { position:absolute; inset:0; padding:110px 110px 90px; }
+h1 { font-family:'Mukta',sans-serif; font-size:60px; color:#1C1A17; }
+h1 small { display:block; font-family:'NotoSans'; font-size:22px;
+  letter-spacing:3px; text-transform:uppercase; color:hsl(203, 16%, 38%);
+  margin-top:6px; }
+.hint { position:absolute; right:110px; top:126px; font-family:'Mukta',sans-serif;
+  font-weight:700; font-size:30px; color:hsl(175.0, 56.0%, 36.0%); border:2px solid hsl(175.0, 56.0%, 36.0%);
+  border-radius:999px; padding:10px 26px; opacity:0; }
+.grid { display:grid; grid-template-columns:repeat(4, 1fr);
+  grid-template-rows:repeat(2, 1fr); gap:20px; margin-top:36px;
+  height:648px; }
+.cell { position:relative; background:hsl(175.0, 36.0%, 98.2%); border-radius:26px;
+  padding:26px 26px 20px; display:flex; flex-direction:column;
+  justify-content:center; border:2px solid rgba(45,27,21,.07); opacity:0; }
+.cell .q { font-family:'Mukta',sans-serif; font-size:44px; line-height:1.2;
+  color:#1C1A17; }
+.cell .a { position:absolute; left:26px; right:26px; top:50%;
+  transform:translateY(-50%);
+  font-family:'Mukta',sans-serif; font-weight:700; font-size:40px;
+  line-height:1.15; color:hsl(175.0, 56.0%, 36.0%); opacity:0; }
+.cell .t { position:absolute; left:26px; right:26px; bottom:22px;
+  font-size:20px; color:hsl(203, 16%, 38%); }
+.bar { height:8px; background:hsl(175.0, 56.0%, 36.0%); border-radius:8px; margin-top:26px;
+  width:180px; }
+.wash { position:absolute; inset:0;
+  background:conic-gradient(from 131deg at 76% 14%, hsl(203, 62%, 88%) 0deg, transparent 150deg); }
+</style></head>
+<body><div id="root" data-composition-id="recap" data-width="1920" data-height="1080">
+  <div class="wash"></div>
+  <div id="wrap">
+    <h1>आज क्या सीखा<small>recall it before the answer turns over</small></h1>
+    <div class="bar"></div>
+    <div class="grid"><div class="cell"><div class="q">कान देना — मुझे एक कान तो ना, मैं तुझे एक बात बताता हूँ</div><div class="a">कान देणे: मला एक कान दे ना, मी तुला एक गोष्ट सांगतो!</div><div class="t">to give an ear — 'give me one ear for a second', i.e. listen up for a moment; to pay attention</div></div><div class="cell"><div class="q">नज़र लगना — बच्चा अचानक रोता रहा, इसलिए दादी कहती हैं — किसी की नज़र लगी</div><div class="a">नजर लागणे: मूल अचानक रडत राहिलं, म्हणून आजी म्हणते — कोणाची नजर लागली.</div><div class="t">the evil eye to fall — sudden illness or fussing explained by someone's jealous gaze</div></div><div class="cell"><div class="q">मन में लेना — तेरी टीका मैंने मन में ले ली, पर मैं शांत रहा</div><div class="a">मनात घेणे: तुझी टीका मी मनात घेतली, पण मात्र शांत राहिलो.</div><div class="t">to take into the mind — to take something to heart, personally</div></div><div class="cell"><div class="q">हाथ में लेना — मैंने ये सारे काम अपने हाथ में ले लिये</div><div class="a">हातात घेणे: मी हे सारं काम माझ्या हातात घेतलंय.</div><div class="t">to take into the hand — to take a job over, to take charge</div></div><div class="cell"><div class="q">उँगली दिखाना — बुज़ुर्गों के सामने उँगली दिखाना ठीक नहीं</div><div class="a">बोट दाखवणे: वडिलांच्या समोर बोट दाखवणं योग्य नाही.</div><div class="t">to show the finger — a rude, dismissive finger gesture</div></div><div class="cell"><div class="q">आपका क्या! — मैं देर से आया, फिर आप का क्या!</div><div class="a">तुमचं कय!: मी उशिरा आलो, मग तुमचं कय!</div><div class="t">what's it to you! — friendly dismissal, 'mind your own business' said among friends</div></div><div class="cell"><div class="q">क्यों नहीं! (बिल्कुल!) — आज रात बाहर चलें — क्यों नहीं!</div><div class="a">काय नव्हे!: आज रात्री बाहेर जायचं — काय नव्हे!</div><div class="t">why not! — an enthusiastic yes, 'of course!'</div></div><div class="cell"><div class="q">फिर क्या! (आगे क्या हुआ) — कहानी आधे हिस्से में वह रुक गया — फिर क्या!</div><div class="a">मग आणि कय!: गोष्ट अर्ध्या भागावर तो थांबला — मग आणि कय!</div><div class="t">and so what else! — 'go on, tell me more', a listener's push</div></div></div>
+  </div>
+  <div class="hint">मराठी याद कीजिए</div>
+</div>
+<script>
+(function () {
+  var tl = gsap.timeline({ paused: true });
+  tl.fromTo("h1", { opacity: 0, y: 18 },
+            { opacity: 1, y: 0, duration: .4, ease: "power2.out" }, .1);
+  tl.fromTo(".bar", { scaleX: 0, transformOrigin: "0 50%" },
+            { scaleX: 1, duration: .35 }, .45);
+  tl.to(".hint", { opacity: 1, duration: .3 }, .6);
+  tl.to(".cell", { opacity: 1, duration: .22, stagger: .08 }, .6);
+  // the answers hold until 9 s: that is the recall window, spoken by the
+  // narrator, not just a slide change
+  tl.to(".cell .q", { opacity: 0, duration: .3, stagger: .09 }, 9.0);
+  tl.to(".cell .a", { opacity: 1, duration: .3, stagger: .09,
+                       ease: "power2.out" }, 9.05);
+  tl.to(".hint", { opacity: 0, duration: .2 }, 9.0);
+  window.__timelines = window.__timelines || {};
+  window.__timelines["recap"] = tl;
+  tl.seek(0);
+})();
+</script></body></html>

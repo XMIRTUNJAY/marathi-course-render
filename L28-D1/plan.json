@@ -1,0 +1,1072 @@
+{
+ "schema": 2,
+ "deck": "L28-D1",
+ "theme": "Interviews, Presentations & Career",
+ "lesson": "L28",
+ "themed": true,
+ "cards": 40,
+ "seconds": 584.196,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\dhyana_research\\bol_marathi_engine\\longform\\course\\L28-D1\\hf",
+ "pack": "marathi",
+ "layout": "centre",
+ "blocks": [
+  {
+   "id": "intro",
+   "start": 0.0,
+   "seconds": 15
+  },
+  {
+   "id": "c000",
+   "start": 15.0,
+   "seconds": 12.902
+  },
+  {
+   "id": "c001",
+   "start": 27.902,
+   "seconds": 13.994
+  },
+  {
+   "id": "c002",
+   "start": 41.896,
+   "seconds": 12.314
+  },
+  {
+   "id": "c003",
+   "start": 54.21,
+   "seconds": 13.406
+  },
+  {
+   "id": "c004",
+   "start": 67.616,
+   "seconds": 12.722
+  },
+  {
+   "id": "c005",
+   "start": 80.338,
+   "seconds": 13.13
+  },
+  {
+   "id": "c006",
+   "start": 93.468,
+   "seconds": 12.89
+  },
+  {
+   "id": "c007",
+   "start": 106.358,
+   "seconds": 13.13
+  },
+  {
+   "id": "c008",
+   "start": 119.488,
+   "seconds": 11.894
+  },
+  {
+   "id": "c009",
+   "start": 131.382,
+   "seconds": 15.566
+  },
+  {
+   "id": "c010",
+   "start": 146.948,
+   "seconds": 17.154
+  },
+  {
+   "id": "c011",
+   "start": 164.102,
+   "seconds": 16.41
+  },
+  {
+   "id": "c012",
+   "start": 180.512,
+   "seconds": 13.166
+  },
+  {
+   "id": "c013",
+   "start": 193.678,
+   "seconds": 14.486
+  },
+  {
+   "id": "c014",
+   "start": 208.164,
+   "seconds": 14.21
+  },
+  {
+   "id": "c015",
+   "start": 222.374,
+   "seconds": 12.554
+  },
+  {
+   "id": "c016",
+   "start": 234.928,
+   "seconds": 15.014
+  },
+  {
+   "id": "c017",
+   "start": 249.942,
+   "seconds": 12.17
+  },
+  {
+   "id": "c018",
+   "start": 262.112,
+   "seconds": 12.05
+  },
+  {
+   "id": "c019",
+   "start": 274.162,
+   "seconds": 12.338
+  },
+  {
+   "id": "c020",
+   "start": 286.5,
+   "seconds": 12.77
+  },
+  {
+   "id": "c021",
+   "start": 299.27,
+   "seconds": 12.878
+  },
+  {
+   "id": "c022",
+   "start": 312.148,
+   "seconds": 13.694
+  },
+  {
+   "id": "c023",
+   "start": 325.842,
+   "seconds": 13.262
+  },
+  {
+   "id": "c024",
+   "start": 339.104,
+   "seconds": 13.286
+  },
+  {
+   "id": "c025",
+   "start": 352.39,
+   "seconds": 17.25
+  },
+  {
+   "id": "c026",
+   "start": 369.64,
+   "seconds": 12.47
+  },
+  {
+   "id": "c027",
+   "start": 382.11,
+   "seconds": 14.798
+  },
+  {
+   "id": "c028",
+   "start": 396.908,
+   "seconds": 14.018
+  },
+  {
+   "id": "c029",
+   "start": 410.926,
+   "seconds": 12.458
+  },
+  {
+   "id": "c030",
+   "start": 423.384,
+   "seconds": 12.23
+  },
+  {
+   "id": "c031",
+   "start": 435.614,
+   "seconds": 13.058
+  },
+  {
+   "id": "c032",
+   "start": 448.672,
+   "seconds": 12.038
+  },
+  {
+   "id": "c033",
+   "start": 460.71,
+   "seconds": 12.926
+  },
+  {
+   "id": "c034",
+   "start": 473.636,
+   "seconds": 12.23
+  },
+  {
+   "id": "c035",
+   "start": 485.866,
+   "seconds": 11.798
+  },
+  {
+   "id": "c036",
+   "start": 497.664,
+   "seconds": 12.506
+  },
+  {
+   "id": "c037",
+   "start": 510.17,
+   "seconds": 16.698
+  },
+  {
+   "id": "c038",
+   "start": 526.868,
+   "seconds": 12.818
+  },
+  {
+   "id": "c039",
+   "start": 539.686,
+   "seconds": 14.51
+  },
+  {
+   "id": "recap",
+   "start": 554.196,
+   "seconds": 15.0
+  },
+  {
+   "id": "cta",
+   "start": 569.196,
+   "seconds": 15.0
+  }
+ ],
+ "timeline": [
+  {
+   "i": 0,
+   "t": 15.0,
+   "id": "g:pro1-000",
+   "mr": "मी उद्या मुलाखत देणार आहे.",
+   "hi": "मैं कल साक्षात्कार देने वाला हूँ",
+   "en": "the interview register — मुलाखत देणे, to sit for an interview (the candidate 'gives' it)",
+   "type": "sentence",
+   "seconds": 12.902,
+   "beats": {
+    "i": 0,
+    "start": 15.0,
+    "listen": 0.5,
+    "gloss": 4.116,
+    "turn": 7.938,
+    "shadow": 11.602,
+    "turn2": 11.602,
+    "reveal": 11.602,
+    "seconds": 12.902
+   }
+  },
+  {
+   "i": 1,
+   "t": 27.902,
+   "id": "g:pro1-001",
+   "mr": "मला आज तीन मुलाखती घ्यायच्या आहेत.",
+   "hi": "मुझे आज तीन साक्षात्कार लेने हैं",
+   "en": "मुलाखत घेणे — to take an interview (the panel's side)",
+   "type": "sentence",
+   "seconds": 13.994,
+   "beats": {
+    "i": 1,
+    "start": 27.902,
+    "listen": 0.5,
+    "gloss": 4.788,
+    "turn": 8.73,
+    "shadow": 12.694,
+    "turn2": 12.694,
+    "reveal": 12.694,
+    "seconds": 13.994
+   }
+  },
+  {
+   "i": 2,
+   "t": 41.896,
+   "id": "g:pro1-002",
+   "mr": "मी नोकरीचा अर्ज भरला.",
+   "hi": "मैंने नौकरी का आवेदन भरा",
+   "en": "नोकरीचा अर्ज — filling in a job application",
+   "type": "sentence",
+   "seconds": 12.314,
+   "beats": {
+    "i": 2,
+    "start": 41.896,
+    "listen": 0.5,
+    "gloss": 3.9,
+    "turn": 7.434,
+    "shadow": 11.014,
+    "turn2": 11.014,
+    "reveal": 11.014,
+    "seconds": 12.314
+   }
+  },
+  {
+   "i": 3,
+   "t": 54.21,
+   "id": "g:pro1-003",
+   "mr": "माझा या कामात बरेच अनुभव आहे.",
+   "hi": "इस काम में मेरा बहुत अनुभव है",
+   "en": "अनुभव — stating your experience in the interview room",
+   "type": "sentence",
+   "seconds": 13.406,
+   "beats": {
+    "i": 3,
+    "start": 54.21,
+    "listen": 0.5,
+    "gloss": 4.74,
+    "turn": 8.154,
+    "shadow": 12.106,
+    "turn2": 12.106,
+    "reveal": 12.106,
+    "seconds": 13.406
+   }
+  },
+  {
+   "i": 4,
+   "t": 67.616,
+   "id": "g:pro1-004",
+   "mr": "मी नवीन कौशल्य शिकतोय.",
+   "hi": "मैं नए कौशल्य सीख रहा हूँ",
+   "en": "कौशल्य — skill; a plural-looking noun with a singular verb",
+   "type": "sentence",
+   "seconds": 12.722,
+   "beats": {
+    "i": 4,
+    "start": 67.616,
+    "listen": 0.5,
+    "gloss": 3.948,
+    "turn": 7.818,
+    "shadow": 11.422,
+    "turn2": 11.422,
+    "reveal": 11.422,
+    "seconds": 12.722
+   }
+  },
+  {
+   "i": 5,
+   "t": 80.338,
+   "id": "g:pro1-005",
+   "mr": "या नोकरीला माझी पात्रता आहे.",
+   "hi": "इस नौकरी के लिए मेरी योग्यता है",
+   "en": "पात्रता — eligibility, saying you qualify for the post",
+   "type": "sentence",
+   "seconds": 13.13,
+   "beats": {
+    "i": 5,
+    "start": 80.338,
+    "listen": 0.5,
+    "gloss": 4.428,
+    "turn": 8.01,
+    "shadow": 11.83,
+    "turn2": 11.83,
+    "reveal": 11.83,
+    "seconds": 13.13
+   }
+  },
+  {
+   "i": 6,
+   "t": 93.468,
+   "id": "g:pro1-006",
+   "mr": "मी या नोकरीसाठी निवडले गेलो.",
+   "hi": "मैं इस नौकरी के लिए चुना गया",
+   "en": "निवड + गेलो — the passive of selection",
+   "type": "sentence",
+   "seconds": 12.89,
+   "beats": {
+    "i": 6,
+    "start": 93.468,
+    "listen": 0.5,
+    "gloss": 4.38,
+    "turn": 7.794,
+    "shadow": 11.59,
+    "turn2": 11.59,
+    "reveal": 11.59,
+    "seconds": 12.89
+   }
+  },
+  {
+   "i": 7,
+   "t": 106.358,
+   "id": "g:pro1-007",
+   "mr": "मला एक चांगला ऑफर मिळाला आहे.",
+   "hi": "मुझे एक अच्छा ऑफर मिला है",
+   "en": "ऑफर — a job offer, received with मिळणे",
+   "type": "sentence",
+   "seconds": 13.13,
+   "beats": {
+    "i": 7,
+    "start": 106.358,
+    "listen": 0.5,
+    "gloss": 4.548,
+    "turn": 7.962,
+    "shadow": 11.83,
+    "turn2": 11.83,
+    "reveal": 11.83,
+    "seconds": 13.13
+   }
+  },
+  {
+   "i": 8,
+   "t": 119.488,
+   "id": "g:pro1-008",
+   "mr": "मला नवीन नोकरी मिळाली.",
+   "hi": "मुझे नई नौकरी मिल गई",
+   "en": "नोकरी मिळाली — the plain B2 way to say you got the job",
+   "type": "sentence",
+   "seconds": 11.894,
+   "beats": {
+    "i": 8,
+    "start": 119.488,
+    "listen": 0.5,
+    "gloss": 3.876,
+    "turn": 7.026,
+    "shadow": 10.594,
+    "turn2": 10.594,
+    "reveal": 10.594,
+    "seconds": 11.894
+   }
+  },
+  {
+   "i": 9,
+   "t": 131.382,
+   "id": "g:pro1-009",
+   "mr": "माझी पार्श्वभूमी माहिती तंत्रज्ञानाची आहे.",
+   "hi": "मेरी पृष्ठभूमि सूचना प्रौद्योगिकी की है",
+   "en": "पार्श्वभूमी — background, the word that summarises your past",
+   "type": "sentence",
+   "seconds": 15.566,
+   "beats": {
+    "i": 9,
+    "start": 131.382,
+    "listen": 0.5,
+    "gloss": 5.556,
+    "turn": 9.954,
+    "shadow": 14.266,
+    "turn2": 14.266,
+    "reveal": 14.266,
+    "seconds": 15.566
+   }
+  },
+  {
+   "i": 10,
+   "t": 146.948,
+   "id": "g:pro1-010",
+   "mr": "याचा पगार किती आहे?",
+   "hi": "इसका वेतन कितना है?",
+   "en": "पगार — asking salary directly",
+   "type": "sentence",
+   "seconds": 17.154,
+   "beats": {
+    "i": 10,
+    "start": 146.948,
+    "listen": 0.5,
+    "gloss": 3.732,
+    "turn": 6.522,
+    "shadow": 10.03,
+    "turn2": 12.946,
+    "reveal": 15.854,
+    "seconds": 17.154
+   }
+  },
+  {
+   "i": 11,
+   "t": 164.102,
+   "id": "g:pro1-011",
+   "mr": "तुमचा हुद्दा काय आहे?",
+   "hi": "आपका पद क्या है?",
+   "en": "हुद्दा — post, the register word for a job title",
+   "type": "sentence",
+   "seconds": 16.41,
+   "beats": {
+    "i": 11,
+    "start": 164.102,
+    "listen": 0.5,
+    "gloss": 3.54,
+    "turn": 6.114,
+    "shadow": 9.538,
+    "turn2": 12.286,
+    "reveal": 15.11,
+    "seconds": 16.41
+   }
+  },
+  {
+   "i": 12,
+   "t": 180.512,
+   "id": "g:pro1-012",
+   "mr": "मी विपणन विभागात काम करतो.",
+   "hi": "मैं विपणन विभाग में काम करता हूँ",
+   "en": "विभाग + -ात — the locative case inside the office",
+   "type": "sentence",
+   "seconds": 13.166,
+   "beats": {
+    "i": 12,
+    "start": 180.512,
+    "listen": 0.5,
+    "gloss": 4.356,
+    "turn": 8.082,
+    "shadow": 11.866,
+    "turn2": 11.866,
+    "reveal": 11.866,
+    "seconds": 13.166
+   }
+  },
+  {
+   "i": 13,
+   "t": 193.678,
+   "id": "g:pro1-013",
+   "mr": "मी नव्या कंपनीत नवीन काम सुरू केलंय.",
+   "hi": "मैंने नई कंपनी में नया काम शुरू किया",
+   "en": "नवीन काम सुरू करणे — starting a new role",
+   "type": "sentence",
+   "seconds": 14.486,
+   "beats": {
+    "i": 13,
+    "start": 193.678,
+    "listen": 0.5,
+    "gloss": 5.028,
+    "turn": 9.114,
+    "shadow": 13.186,
+    "turn2": 13.186,
+    "reveal": 13.186,
+    "seconds": 14.486
+   }
+  },
+  {
+   "i": 14,
+   "t": 208.164,
+   "id": "g:pro1-014",
+   "mr": "मी उद्या सकाळी सादरीकरण करणार आहे.",
+   "hi": "मैं कल सुबह प्रस्तुति करने वाला हूँ",
+   "en": "सादरीकरण — the formal word for a presentation",
+   "type": "sentence",
+   "seconds": 14.21,
+   "beats": {
+    "i": 14,
+    "start": 208.164,
+    "listen": 0.5,
+    "gloss": 4.932,
+    "turn": 8.874,
+    "shadow": 12.91,
+    "turn2": 12.91,
+    "reveal": 12.91,
+    "seconds": 14.21
+   }
+  },
+  {
+   "i": 15,
+   "t": 222.374,
+   "id": "g:pro1-015",
+   "mr": "मी महिन्याचा अहवाल पाठवला.",
+   "hi": "मैंने महीने का रिपोर्ट भेजा",
+   "en": "अहवाल — the monthly report",
+   "type": "sentence",
+   "seconds": 12.554,
+   "beats": {
+    "i": 15,
+    "start": 222.374,
+    "listen": 0.5,
+    "gloss": 4.236,
+    "turn": 7.53,
+    "shadow": 11.254,
+    "turn2": 11.254,
+    "reveal": 11.254,
+    "seconds": 12.554
+   }
+  },
+  {
+   "i": 16,
+   "t": 234.928,
+   "id": "g:pro1-016",
+   "mr": "मी उद्या क्लायंटसमोर मांडणी करणार आहे.",
+   "hi": "मैं कल क्लाइंट के सामने प्रस्तुति करने वाला हूँ",
+   "en": "मांडणी — a presentation built out of मांडणे, to lay out",
+   "type": "sentence",
+   "seconds": 15.014,
+   "beats": {
+    "i": 16,
+    "start": 234.928,
+    "listen": 0.5,
+    "gloss": 5.028,
+    "turn": 9.642,
+    "shadow": 13.714,
+    "turn2": 13.714,
+    "reveal": 13.714,
+    "seconds": 15.014
+   }
+  },
+  {
+   "i": 17,
+   "t": 249.942,
+   "id": "g:pro1-017",
+   "mr": "मी नियोजन सादर करतो.",
+   "hi": "मैं योजना प्रस्तुत करता हूँ",
+   "en": "सादर करणे — to submit or put forward",
+   "type": "sentence",
+   "seconds": 12.17,
+   "beats": {
+    "i": 17,
+    "start": 249.942,
+    "listen": 0.5,
+    "gloss": 3.852,
+    "turn": 7.314,
+    "shadow": 10.87,
+    "turn2": 10.87,
+    "reveal": 10.87,
+    "seconds": 12.17
+   }
+  },
+  {
+   "i": 18,
+   "t": 262.112,
+   "id": "g:pro1-018",
+   "mr": "मी एक प्रस्ताव मांडतो.",
+   "hi": "मैं एक प्रस्ताव रखता हूँ",
+   "en": "प्रस्ताव — a proposal, put forward with मांडणे",
+   "type": "sentence",
+   "seconds": 12.05,
+   "beats": {
+    "i": 18,
+    "start": 262.112,
+    "listen": 0.5,
+    "gloss": 3.732,
+    "turn": 7.242,
+    "shadow": 10.75,
+    "turn2": 10.75,
+    "reveal": 10.75,
+    "seconds": 12.05
+   }
+  },
+  {
+   "i": 19,
+   "t": 274.162,
+   "id": "g:pro1-019",
+   "mr": "मी माझा निष्कर्ष सांगतो.",
+   "hi": "मैं अपना निष्कर्ष कहता हूँ",
+   "en": "निष्कर्ष — the conclusion",
+   "type": "sentence",
+   "seconds": 12.338,
+   "beats": {
+    "i": 19,
+    "start": 274.162,
+    "listen": 0.5,
+    "gloss": 3.972,
+    "turn": 7.434,
+    "shadow": 11.038,
+    "turn2": 11.038,
+    "reveal": 11.038,
+    "seconds": 12.338
+   }
+  },
+  {
+   "i": 20,
+   "t": 286.5,
+   "id": "g:pro1-020",
+   "mr": "मी हा मुद्दा स्पष्ट करतो.",
+   "hi": "मैं इस बिंदु को स्पष्ट करता हूँ",
+   "en": "मुद्दा — a point, as in a point of the agenda",
+   "type": "sentence",
+   "seconds": 12.77,
+   "beats": {
+    "i": 20,
+    "start": 286.5,
+    "listen": 0.5,
+    "gloss": 4.02,
+    "turn": 7.842,
+    "shadow": 11.47,
+    "turn2": 11.47,
+    "reveal": 11.47,
+    "seconds": 12.77
+   }
+  },
+  {
+   "i": 21,
+   "t": 299.27,
+   "id": "g:pro1-021",
+   "mr": "मी याचे एक उदाहरण देतो.",
+   "hi": "मैं इसका एक उदाहरण देता हूँ",
+   "en": "उदाहरण देणे — giving an example",
+   "type": "sentence",
+   "seconds": 12.878,
+   "beats": {
+    "i": 21,
+    "start": 299.27,
+    "listen": 0.5,
+    "gloss": 4.116,
+    "turn": 7.914,
+    "shadow": 11.578,
+    "turn2": 11.578,
+    "reveal": 11.578,
+    "seconds": 12.878
+   }
+  },
+  {
+   "i": 22,
+   "t": 312.148,
+   "id": "g:pro1-022",
+   "mr": "मी हे आकडेवारीने सिद्ध करतो.",
+   "hi": "मैं इसे आंकड़े से सिद्ध करता हूँ",
+   "en": "आकडेवारी — figures, used with the instrumental -ने",
+   "type": "sentence",
+   "seconds": 13.694,
+   "beats": {
+    "i": 22,
+    "start": 312.148,
+    "listen": 0.5,
+    "gloss": 4.476,
+    "turn": 8.562,
+    "shadow": 12.394,
+    "turn2": 12.394,
+    "reveal": 12.394,
+    "seconds": 13.694
+   }
+  },
+  {
+   "i": 23,
+   "t": 325.842,
+   "id": "g:pro1-023",
+   "mr": "मी या माहितीचे विश्लेषण केलंय.",
+   "hi": "मैंने इस जानकारी का विश्लेषण किया",
+   "en": "विश्लेषण — analysis, in the reporting register",
+   "type": "sentence",
+   "seconds": 13.262,
+   "beats": {
+    "i": 23,
+    "start": 325.842,
+    "listen": 0.5,
+    "gloss": 4.356,
+    "turn": 8.178,
+    "shadow": 11.962,
+    "turn2": 11.962,
+    "reveal": 11.962,
+    "seconds": 13.262
+   }
+  },
+  {
+   "i": 24,
+   "t": 339.104,
+   "id": "g:pro1-024",
+   "mr": "मी गेल्या वर्षाशी तुलना करतो.",
+   "hi": "मैं पिछले साल से तुलना करता हूँ",
+   "en": "तुलना + -शी — comparing with last year",
+   "type": "sentence",
+   "seconds": 13.286,
+   "beats": {
+    "i": 24,
+    "start": 339.104,
+    "listen": 0.5,
+    "gloss": 4.308,
+    "turn": 8.226,
+    "shadow": 11.986,
+    "turn2": 11.986,
+    "reveal": 11.986,
+    "seconds": 13.286
+   }
+  },
+  {
+   "i": 25,
+   "t": 352.39,
+   "id": "g:pro1-025",
+   "mr": "मी यावर नोंद घेतली.",
+   "hi": "मैंने इस पर नोट लिया",
+   "en": "नोंद — a note, at the professional level",
+   "type": "sentence",
+   "seconds": 17.25,
+   "beats": {
+    "i": 25,
+    "start": 352.39,
+    "listen": 0.5,
+    "gloss": 3.732,
+    "turn": 6.618,
+    "shadow": 10.126,
+    "turn2": 13.042,
+    "reveal": 15.95,
+    "seconds": 17.25
+   }
+  },
+  {
+   "i": 26,
+   "t": 369.64,
+   "id": "g:pro1-026",
+   "mr": "मी एक प्रश्न विचारू शकतो?",
+   "hi": "मैं एक प्रश्न पूछ सकता हूँ?",
+   "en": "प्रश्न विचारणे — asking a question at the end of a presentation",
+   "type": "sentence",
+   "seconds": 12.47,
+   "beats": {
+    "i": 26,
+    "start": 369.64,
+    "listen": 0.5,
+    "gloss": 4.092,
+    "turn": 7.506,
+    "shadow": 11.17,
+    "turn2": 11.17,
+    "reveal": 11.17,
+    "seconds": 12.47
+   }
+  },
+  {
+   "i": 27,
+   "t": 382.11,
+   "id": "g:pro1-027",
+   "mr": "माझी ताकद म्हणजे गटाला एकत्र आणणं.",
+   "hi": "मेरी ताकत यानी ग्रुप को एकत्र आना",
+   "en": "माझी ताकद — naming your strength",
+   "type": "sentence",
+   "seconds": 14.798,
+   "beats": {
+    "i": 27,
+    "start": 382.11,
+    "listen": 0.5,
+    "gloss": 5.124,
+    "turn": 9.378,
+    "shadow": 13.498,
+    "turn2": 13.498,
+    "reveal": 13.498,
+    "seconds": 14.798
+   }
+  },
+  {
+   "i": 28,
+   "t": 396.908,
+   "id": "g:pro1-028",
+   "mr": "मी माझा कमकुवतपणा मान्य करतो.",
+   "hi": "मैं अपनी कमजोरी स्वीकार करता हूँ",
+   "en": "कमकुवतपणा — a weakness, honestly admitted",
+   "type": "sentence",
+   "seconds": 14.018,
+   "beats": {
+    "i": 28,
+    "start": 396.908,
+    "listen": 0.5,
+    "gloss": 4.596,
+    "turn": 8.826,
+    "shadow": 12.718,
+    "turn2": 12.718,
+    "reveal": 12.718,
+    "seconds": 14.018
+   }
+  },
+  {
+   "i": 29,
+   "t": 410.926,
+   "id": "g:pro1-029",
+   "mr": "मला हे नवीन शिकायचंय आहे.",
+   "hi": "मुझे यह नया सीखना है",
+   "en": "शिकायचंय आहे — saying you want to learn it",
+   "type": "sentence",
+   "seconds": 12.458,
+   "beats": {
+    "i": 29,
+    "start": 410.926,
+    "listen": 0.5,
+    "gloss": 4.284,
+    "turn": 7.41,
+    "shadow": 11.158,
+    "turn2": 11.158,
+    "reveal": 11.158,
+    "seconds": 12.458
+   }
+  },
+  {
+   "i": 30,
+   "t": 423.384,
+   "id": "g:pro1-030",
+   "mr": "मी स्वतःला सुधारतोय.",
+   "hi": "मैं स्वयं को सुधारता हूँ",
+   "en": "स्वतः + ला — working on yourself",
+   "type": "sentence",
+   "seconds": 12.23,
+   "beats": {
+    "i": 30,
+    "start": 423.384,
+    "listen": 0.5,
+    "gloss": 3.876,
+    "turn": 7.362,
+    "shadow": 10.93,
+    "turn2": 10.93,
+    "reveal": 10.93,
+    "seconds": 12.23
+   }
+  },
+  {
+   "i": 31,
+   "t": 435.614,
+   "id": "g:pro1-031",
+   "mr": "माझ्यात नेतृत्वाची क्षमता आहे.",
+   "hi": "मुझ में नेतृत्व की क्षमता है",
+   "en": "नेतृत्व — leadership, in the abstract-noun register",
+   "type": "sentence",
+   "seconds": 13.058,
+   "beats": {
+    "i": 31,
+    "start": 435.614,
+    "listen": 0.5,
+    "gloss": 4.5,
+    "turn": 7.914,
+    "shadow": 11.758,
+    "turn2": 11.758,
+    "reveal": 11.758,
+    "seconds": 13.058
+   }
+  },
+  {
+   "i": 32,
+   "t": 448.672,
+   "id": "g:pro1-032",
+   "mr": "आमचा संवाद चांगला आहे.",
+   "hi": "हमारा संवाद अच्छा है",
+   "en": "संवाद — communication between people at work",
+   "type": "sentence",
+   "seconds": 12.038,
+   "beats": {
+    "i": 32,
+    "start": 448.672,
+    "listen": 0.5,
+    "gloss": 4.044,
+    "turn": 7.098,
+    "shadow": 10.738,
+    "turn2": 10.738,
+    "reveal": 10.738,
+    "seconds": 12.038
+   }
+  },
+  {
+   "i": 33,
+   "t": 460.71,
+   "id": "g:pro1-033",
+   "mr": "आम्ही संयुक्तपणे काम करतो.",
+   "hi": "हम संयुक्त रूप से काम करते हैं",
+   "en": "संयुक्त काम — working together",
+   "type": "sentence",
+   "seconds": 12.926,
+   "beats": {
+    "i": 33,
+    "start": 460.71,
+    "listen": 0.5,
+    "gloss": 4.26,
+    "turn": 7.89,
+    "shadow": 11.626,
+    "turn2": 11.626,
+    "reveal": 11.626,
+    "seconds": 12.926
+   }
+  },
+  {
+   "i": 34,
+   "t": 473.636,
+   "id": "g:pro1-034",
+   "mr": "ही जबाबदारी माझ्यावर आहे.",
+   "hi": "यह जिम्मेदारी मुझ पर है",
+   "en": "जबाबदारी + -वर — responsibility that sits on you",
+   "type": "sentence",
+   "seconds": 12.23,
+   "beats": {
+    "i": 34,
+    "start": 473.636,
+    "listen": 0.5,
+    "gloss": 4.14,
+    "turn": 7.242,
+    "shadow": 10.93,
+    "turn2": 10.93,
+    "reveal": 10.93,
+    "seconds": 12.23
+   }
+  },
+  {
+   "i": 35,
+   "t": 485.866,
+   "id": "g:pro1-035",
+   "mr": "आम्ही कामवाटणी केलीय.",
+   "hi": "हमने काम की बंटवारा कर ली",
+   "en": "कामवाटणी — dividing the work among the team",
+   "type": "sentence",
+   "seconds": 11.798,
+   "beats": {
+    "i": 35,
+    "start": 485.866,
+    "listen": 0.5,
+    "gloss": 3.708,
+    "turn": 7.002,
+    "shadow": 10.498,
+    "turn2": 10.498,
+    "reveal": 10.498,
+    "seconds": 11.798
+   }
+  },
+  {
+   "i": 36,
+   "t": 497.664,
+   "id": "g:pro1-036",
+   "mr": "मी काम वेळेवर पूर्ण केलंय.",
+   "hi": "मैंने काम समय पर पूरा किया",
+   "en": "वेळेवर पूर्ण — finishing on time",
+   "type": "sentence",
+   "seconds": 12.506,
+   "beats": {
+    "i": 36,
+    "start": 497.664,
+    "listen": 0.5,
+    "gloss": 4.116,
+    "turn": 7.53,
+    "shadow": 11.206,
+    "turn2": 11.206,
+    "reveal": 11.206,
+    "seconds": 12.506
+   }
+  },
+  {
+   "i": 37,
+   "t": 510.17,
+   "id": "g:pro1-037",
+   "mr": "मी प्रामाणिक राहतो.",
+   "hi": "मैं ईमानदार रहता हूँ",
+   "en": "प्रामाणिक — honest, as a workplace habit",
+   "type": "sentence",
+   "seconds": 16.698,
+   "beats": {
+    "i": 37,
+    "start": 510.17,
+    "listen": 0.5,
+    "gloss": 3.444,
+    "turn": 6.594,
+    "shadow": 9.97,
+    "turn2": 12.622,
+    "reveal": 15.398,
+    "seconds": 16.698
+   }
+  },
+  {
+   "i": 38,
+   "t": 526.868,
+   "id": "g:pro1-038",
+   "mr": "मला वाढीव जबाबदारी मिळाली.",
+   "hi": "मुझे बढ़ी हुई जिम्मेदारी मिली",
+   "en": "वाढीव — increased, the register word for a promotion",
+   "type": "sentence",
+   "seconds": 12.818,
+   "beats": {
+    "i": 38,
+    "start": 526.868,
+    "listen": 0.5,
+    "gloss": 4.236,
+    "turn": 7.794,
+    "shadow": 11.518,
+    "turn2": 11.518,
+    "reveal": 11.518,
+    "seconds": 12.818
+   }
+  },
+  {
+   "i": 39,
+   "t": 539.686,
+   "id": "g:pro1-039",
+   "mr": "मी ही माहिती टीमसोबत शेअर करतो.",
+   "hi": "मैं यह जानकारी टीम के साथ शेयर करता हूँ",
+   "en": "शेअर करणे — sharing information with the team",
+   "type": "sentence",
+   "seconds": 14.51,
+   "beats": {
+    "i": 39,
+    "start": 539.686,
+    "listen": 0.5,
+    "gloss": 4.692,
+    "turn": 9.282,
+    "shadow": 13.21,
+    "turn2": 13.21,
+    "reveal": 13.21,
+    "seconds": 14.51
+   }
+  }
+ ]
+}

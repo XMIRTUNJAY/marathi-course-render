@@ -1,0 +1,1072 @@
+{
+ "schema": 2,
+ "deck": "L30-D2",
+ "theme": "Debate & Persuade",
+ "lesson": "L30",
+ "themed": true,
+ "cards": 40,
+ "seconds": 633.132,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\dhyana_research\\bol_marathi_engine\\longform\\course\\L30-D2\\hf",
+ "pack": "marathi",
+ "layout": "stack",
+ "blocks": [
+  {
+   "id": "intro",
+   "start": 0.0,
+   "seconds": 15
+  },
+  {
+   "id": "c000",
+   "start": 15.0,
+   "seconds": 15.57
+  },
+  {
+   "id": "c001",
+   "start": 30.57,
+   "seconds": 16.674
+  },
+  {
+   "id": "c002",
+   "start": 47.244,
+   "seconds": 16.482
+  },
+  {
+   "id": "c003",
+   "start": 63.726,
+   "seconds": 12.662
+  },
+  {
+   "id": "c004",
+   "start": 76.388,
+   "seconds": 16.914
+  },
+  {
+   "id": "c005",
+   "start": 93.302,
+   "seconds": 11.774
+  },
+  {
+   "id": "c006",
+   "start": 105.076,
+   "seconds": 11.966
+  },
+  {
+   "id": "c007",
+   "start": 117.042,
+   "seconds": 17.154
+  },
+  {
+   "id": "c008",
+   "start": 134.196,
+   "seconds": 16.074
+  },
+  {
+   "id": "c009",
+   "start": 150.27,
+   "seconds": 15.162
+  },
+  {
+   "id": "c010",
+   "start": 165.432,
+   "seconds": 13.842
+  },
+  {
+   "id": "c011",
+   "start": 179.274,
+   "seconds": 14.49
+  },
+  {
+   "id": "c012",
+   "start": 193.764,
+   "seconds": 17.298
+  },
+  {
+   "id": "c013",
+   "start": 211.062,
+   "seconds": 12.506
+  },
+  {
+   "id": "c014",
+   "start": 223.568,
+   "seconds": 11.75
+  },
+  {
+   "id": "c015",
+   "start": 235.318,
+   "seconds": 12.518
+  },
+  {
+   "id": "c016",
+   "start": 247.836,
+   "seconds": 17.49
+  },
+  {
+   "id": "c017",
+   "start": 265.326,
+   "seconds": 17.106
+  },
+  {
+   "id": "c018",
+   "start": 282.432,
+   "seconds": 13.502
+  },
+  {
+   "id": "c019",
+   "start": 295.934,
+   "seconds": 12.002
+  },
+  {
+   "id": "c020",
+   "start": 307.936,
+   "seconds": 17.058
+  },
+  {
+   "id": "c021",
+   "start": 324.994,
+   "seconds": 15.258
+  },
+  {
+   "id": "c022",
+   "start": 340.252,
+   "seconds": 14.994
+  },
+  {
+   "id": "c023",
+   "start": 355.246,
+   "seconds": 14.154
+  },
+  {
+   "id": "c024",
+   "start": 369.4,
+   "seconds": 14.418
+  },
+  {
+   "id": "c025",
+   "start": 383.818,
+   "seconds": 16.938
+  },
+  {
+   "id": "c026",
+   "start": 400.756,
+   "seconds": 12.83
+  },
+  {
+   "id": "c027",
+   "start": 413.586,
+   "seconds": 16.674
+  },
+  {
+   "id": "c028",
+   "start": 430.26,
+   "seconds": 14.418
+  },
+  {
+   "id": "c029",
+   "start": 444.678,
+   "seconds": 12.266
+  },
+  {
+   "id": "c030",
+   "start": 456.944,
+   "seconds": 14.634
+  },
+  {
+   "id": "c031",
+   "start": 471.578,
+   "seconds": 15.978
+  },
+  {
+   "id": "c032",
+   "start": 487.556,
+   "seconds": 15.378
+  },
+  {
+   "id": "c033",
+   "start": 502.934,
+   "seconds": 14.634
+  },
+  {
+   "id": "c034",
+   "start": 517.568,
+   "seconds": 14.634
+  },
+  {
+   "id": "c035",
+   "start": 532.202,
+   "seconds": 14.442
+  },
+  {
+   "id": "c036",
+   "start": 546.644,
+   "seconds": 15.714
+  },
+  {
+   "id": "c037",
+   "start": 562.358,
+   "seconds": 16.482
+  },
+  {
+   "id": "c038",
+   "start": 578.84,
+   "seconds": 12.278
+  },
+  {
+   "id": "c039",
+   "start": 591.118,
+   "seconds": 12.014
+  },
+  {
+   "id": "recap",
+   "start": 603.132,
+   "seconds": 15.0
+  },
+  {
+   "id": "cta",
+   "start": 618.132,
+   "seconds": 15.0
+  }
+ ],
+ "timeline": [
+  {
+   "i": 0,
+   "t": 15.0,
+   "id": "g:debate-000",
+   "mr": "माझ्या मते",
+   "hi": "मेरे मत में — मेरी राय में",
+   "en": "माझ्या मते — opening a view without claiming it is the truth",
+   "type": "sentence",
+   "seconds": 15.57,
+   "beats": {
+    "i": 0,
+    "start": 15.0,
+    "listen": 0.5,
+    "gloss": 2.868,
+    "turn": 6.426,
+    "shadow": 9.562,
+    "turn2": 11.734,
+    "reveal": 14.27,
+    "seconds": 15.57
+   }
+  },
+  {
+   "i": 1,
+   "t": 30.57,
+   "id": "g:debate-001",
+   "mr": "मला असं वाटतं की…",
+   "hi": "मुझे ऐसा लगता है कि…",
+   "en": "मला असं वाटतं — presenting the view as an impression",
+   "type": "sentence",
+   "seconds": 16.674,
+   "beats": {
+    "i": 1,
+    "start": 30.57,
+    "listen": 0.5,
+    "gloss": 3.468,
+    "turn": 6.522,
+    "shadow": 9.91,
+    "turn2": 12.586,
+    "reveal": 15.374,
+    "seconds": 16.674
+   }
+  },
+  {
+   "i": 2,
+   "t": 47.244,
+   "id": "g:debate-002",
+   "mr": "मी असा मानतो की…",
+   "hi": "मैं ऐसा मानता हूँ कि…",
+   "en": "मी … मानतो — the verb of considering and believing",
+   "type": "sentence",
+   "seconds": 16.482,
+   "beats": {
+    "i": 2,
+    "start": 47.244,
+    "listen": 0.5,
+    "gloss": 3.444,
+    "turn": 6.378,
+    "shadow": 9.754,
+    "turn2": 12.406,
+    "reveal": 15.182,
+    "seconds": 16.482
+   }
+  },
+  {
+   "i": 3,
+   "t": 63.726,
+   "id": "g:debate-003",
+   "mr": "माझा असा विश्वास आहे की…",
+   "hi": "मेरा ऐसा विश्वास है कि…",
+   "en": "माझा विश्वास आहे — stating a conviction, the strongest view-opener",
+   "type": "sentence",
+   "seconds": 12.662,
+   "beats": {
+    "i": 3,
+    "start": 63.726,
+    "listen": 0.5,
+    "gloss": 4.236,
+    "turn": 7.626,
+    "shadow": 11.362,
+    "turn2": 11.362,
+    "reveal": 11.362,
+    "seconds": 12.662
+   }
+  },
+  {
+   "i": 4,
+   "t": 76.388,
+   "id": "g:debate-004",
+   "mr": "मला हे योग्य वाटते",
+   "hi": "मुझे यह ठीक लगता है",
+   "en": "योग्य वाटणे — approving a proposal inside the discussion",
+   "type": "sentence",
+   "seconds": 16.914,
+   "beats": {
+    "i": 4,
+    "start": 76.388,
+    "listen": 0.5,
+    "gloss": 3.588,
+    "turn": 6.522,
+    "shadow": 9.97,
+    "turn2": 12.766,
+    "reveal": 15.614,
+    "seconds": 16.914
+   }
+  },
+  {
+   "i": 5,
+   "t": 93.302,
+   "id": "g:debate-005",
+   "mr": "याचे कारण असं आहे की…",
+   "hi": "इसका कारण ऐसा है कि…",
+   "en": "कारण — giving the reason that carries your view",
+   "type": "sentence",
+   "seconds": 11.774,
+   "beats": {
+    "i": 5,
+    "start": 93.302,
+    "listen": 0.5,
+    "gloss": 3.876,
+    "turn": 6.906,
+    "shadow": 10.474,
+    "turn2": 10.474,
+    "reveal": 10.474,
+    "seconds": 11.774
+   }
+  },
+  {
+   "i": 6,
+   "t": 105.076,
+   "id": "g:debate-006",
+   "mr": "मला याचा आधार दिसतो",
+   "hi": "मुझे इसका आधार दिखता है",
+   "en": "आधार — pointing at the basis behind your point",
+   "type": "sentence",
+   "seconds": 11.966,
+   "beats": {
+    "i": 6,
+    "start": 105.076,
+    "listen": 0.5,
+    "gloss": 3.828,
+    "turn": 7.122,
+    "shadow": 10.666,
+    "turn2": 10.666,
+    "reveal": 10.666,
+    "seconds": 11.966
+   }
+  },
+  {
+   "i": 7,
+   "t": 117.042,
+   "id": "g:debate-007",
+   "mr": "उदाहरण देऊन सांगतो",
+   "hi": "उदाहरण देकर कहता हूँ",
+   "en": "उदाहरण देऊन — backing the view with an example",
+   "type": "sentence",
+   "seconds": 17.154,
+   "beats": {
+    "i": 7,
+    "start": 117.042,
+    "listen": 0.5,
+    "gloss": 3.588,
+    "turn": 6.81,
+    "shadow": 10.246,
+    "turn2": 13.018,
+    "reveal": 15.854,
+    "seconds": 17.154
+   }
+  },
+  {
+   "i": 8,
+   "t": 134.196,
+   "id": "g:debate-008",
+   "mr": "तुम्हाला कसं दिसतं?",
+   "hi": "आपको कैसा लगता है?",
+   "en": "तुम्हाला कसं दिसतं — handing the floor to the other person",
+   "type": "sentence",
+   "seconds": 16.074,
+   "beats": {
+    "i": 8,
+    "start": 134.196,
+    "listen": 0.5,
+    "gloss": 3.324,
+    "turn": 6.21,
+    "shadow": 9.526,
+    "turn2": 12.058,
+    "reveal": 14.774,
+    "seconds": 16.074
+   }
+  },
+  {
+   "i": 9,
+   "t": 150.27,
+   "id": "g:debate-009",
+   "mr": "हे खरं आहे का?",
+   "hi": "क्या यह सच है?",
+   "en": "खरं आहे का — questioning a claim without accusing",
+   "type": "sentence",
+   "seconds": 15.162,
+   "beats": {
+    "i": 9,
+    "start": 150.27,
+    "listen": 0.5,
+    "gloss": 3.156,
+    "turn": 5.538,
+    "shadow": 8.794,
+    "turn2": 11.206,
+    "reveal": 13.862,
+    "seconds": 15.162
+   }
+  },
+  {
+   "i": 10,
+   "t": 165.432,
+   "id": "g:debate-010",
+   "mr": "पाहा, …",
+   "hi": "देखिए…",
+   "en": "पाहा — calling attention to your next point",
+   "type": "sentence",
+   "seconds": 13.842,
+   "beats": {
+    "i": 10,
+    "start": 165.432,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.698,
+    "shadow": 7.834,
+    "turn2": 10.006,
+    "reveal": 12.542,
+    "seconds": 13.842
+   }
+  },
+  {
+   "i": 11,
+   "t": 179.274,
+   "id": "g:debate-011",
+   "mr": "विचार करा",
+   "hi": "विचार कीजिए",
+   "en": "विचार करा — the polite request to consider",
+   "type": "sentence",
+   "seconds": 14.49,
+   "beats": {
+    "i": 11,
+    "start": 179.274,
+    "listen": 0.5,
+    "gloss": 2.844,
+    "turn": 5.346,
+    "shadow": 8.482,
+    "turn2": 10.654,
+    "reveal": 13.19,
+    "seconds": 14.49
+   }
+  },
+  {
+   "i": 12,
+   "t": 193.764,
+   "id": "g:debate-012",
+   "mr": "मी एक गोष्ट सांगतो",
+   "hi": "मैं एक बात कहता हूँ",
+   "en": "एक गोष्ट — announcing your point before you make it",
+   "type": "sentence",
+   "seconds": 17.298,
+   "beats": {
+    "i": 12,
+    "start": 193.764,
+    "listen": 0.5,
+    "gloss": 3.612,
+    "turn": 6.858,
+    "shadow": 10.318,
+    "turn2": 13.138,
+    "reveal": 15.998,
+    "seconds": 17.298
+   }
+  },
+  {
+   "i": 13,
+   "t": 211.062,
+   "id": "g:debate-013",
+   "mr": "मी तुमच्याशी सहमत नाही",
+   "hi": "मैं आपसे सहमत नहीं हूँ",
+   "en": "सहमत नाही — the direct 'I don't agree'",
+   "type": "sentence",
+   "seconds": 12.506,
+   "beats": {
+    "i": 13,
+    "start": 211.062,
+    "listen": 0.5,
+    "gloss": 3.972,
+    "turn": 7.602,
+    "shadow": 11.206,
+    "turn2": 11.206,
+    "reveal": 11.206,
+    "seconds": 12.506
+   }
+  },
+  {
+   "i": 14,
+   "t": 223.568,
+   "id": "g:debate-014",
+   "mr": "मला थोडं वेगळं मत आहे",
+   "hi": "मुझे थोड़ा अलग मत है",
+   "en": "मला वेगळं मत आहे — the soft disagreement",
+   "type": "sentence",
+   "seconds": 11.75,
+   "beats": {
+    "i": 14,
+    "start": 223.568,
+    "listen": 0.5,
+    "gloss": 3.876,
+    "turn": 6.882,
+    "shadow": 10.45,
+    "turn2": 10.45,
+    "reveal": 10.45,
+    "seconds": 11.75
+   }
+  },
+  {
+   "i": 15,
+   "t": 235.318,
+   "id": "g:debate-015",
+   "mr": "तुम्ही बरोबर आहात, पण…",
+   "hi": "आप बिलकुल सही हैं, लेकिन…",
+   "en": "बरोबर आहात, पण — agreeing first, then turning",
+   "type": "sentence",
+   "seconds": 12.518,
+   "beats": {
+    "i": 15,
+    "start": 235.318,
+    "listen": 0.5,
+    "gloss": 3.972,
+    "turn": 7.602,
+    "shadow": 11.218,
+    "turn2": 11.218,
+    "reveal": 11.218,
+    "seconds": 12.518
+   }
+  },
+  {
+   "i": 16,
+   "t": 247.836,
+   "id": "g:debate-016",
+   "mr": "दुसरी बाजू पाहिली तर…",
+   "hi": "दूसरी तरफ़ देखी तो…",
+   "en": "दुसरी बाजू — 'if you look at the other side'",
+   "type": "sentence",
+   "seconds": 17.49,
+   "beats": {
+    "i": 16,
+    "start": 247.836,
+    "listen": 0.5,
+    "gloss": 3.756,
+    "turn": 6.81,
+    "shadow": 10.33,
+    "turn2": 13.27,
+    "reveal": 16.19,
+    "seconds": 17.49
+   }
+  },
+  {
+   "i": 17,
+   "t": 265.326,
+   "id": "g:debate-017",
+   "mr": "मला हे समजत नाही",
+   "hi": "यह मुझे समझ नहीं आता",
+   "en": "मला समजत नाही — the mildest 'no'",
+   "type": "sentence",
+   "seconds": 17.106,
+   "beats": {
+    "i": 17,
+    "start": 265.326,
+    "listen": 0.5,
+    "gloss": 3.588,
+    "turn": 6.714,
+    "shadow": 10.162,
+    "turn2": 12.958,
+    "reveal": 15.806,
+    "seconds": 17.106
+   }
+  },
+  {
+   "i": 18,
+   "t": 282.432,
+   "id": "g:debate-018",
+   "mr": "हे खरं नाही असं मला वाटतं",
+   "hi": "मुझे ऐसा लगता है कि यह सच नहीं है",
+   "en": "असं मला वाटतं — disagreement at one remove",
+   "type": "sentence",
+   "seconds": 13.502,
+   "beats": {
+    "i": 18,
+    "start": 282.432,
+    "listen": 0.5,
+    "gloss": 4.212,
+    "turn": 8.49,
+    "shadow": 12.202,
+    "turn2": 12.202,
+    "reveal": 12.202,
+    "seconds": 13.502
+   }
+  },
+  {
+   "i": 19,
+   "t": 295.934,
+   "id": "g:debate-019",
+   "mr": "आपण दोन्ही बाजू पाहावी",
+   "hi": "हम दोनों तरफ़ देखें",
+   "en": "पाहावी — 'we should look at both sides'",
+   "type": "sentence",
+   "seconds": 12.002,
+   "beats": {
+    "i": 19,
+    "start": 295.934,
+    "listen": 0.5,
+    "gloss": 4.068,
+    "turn": 7.05,
+    "shadow": 10.702,
+    "turn2": 10.702,
+    "reveal": 10.702,
+    "seconds": 12.002
+   }
+  },
+  {
+   "i": 20,
+   "t": 307.936,
+   "id": "g:debate-020",
+   "mr": "यावर चर्चा करावी",
+   "hi": "इस पर चर्चा करनी चाहिए",
+   "en": "यावर चर्चा करावी — 'this needs discussion'",
+   "type": "sentence",
+   "seconds": 17.058,
+   "beats": {
+    "i": 20,
+    "start": 307.936,
+    "listen": 0.5,
+    "gloss": 3.588,
+    "turn": 6.714,
+    "shadow": 10.15,
+    "turn2": 12.922,
+    "reveal": 15.758,
+    "seconds": 17.058
+   }
+  },
+  {
+   "i": 21,
+   "t": 324.994,
+   "id": "g:debate-021",
+   "mr": "मतभेद",
+   "hi": "मतभेद — राय का अंतर",
+   "en": "मतभेद — a difference of opinion",
+   "type": "sentence",
+   "seconds": 15.258,
+   "beats": {
+    "i": 21,
+    "start": 324.994,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 6.114,
+    "shadow": 9.25,
+    "turn2": 11.422,
+    "reveal": 13.958,
+    "seconds": 15.258
+   }
+  },
+  {
+   "i": 22,
+   "t": 340.252,
+   "id": "g:debate-022",
+   "mr": "वाद",
+   "hi": "वाद-विवाद / बहस",
+   "en": "वाद — argument, debate; also a legal case",
+   "type": "sentence",
+   "seconds": 14.994,
+   "beats": {
+    "i": 22,
+    "start": 340.252,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 5.85,
+    "shadow": 8.986,
+    "turn2": 11.158,
+    "reveal": 13.694,
+    "seconds": 14.994
+   }
+  },
+  {
+   "i": 23,
+   "t": 355.246,
+   "id": "g:debate-023",
+   "mr": "असं म्हणणे",
+   "hi": "ऐसा कहना",
+   "en": "असं म्हणणे — 'to say such a thing'",
+   "type": "sentence",
+   "seconds": 14.154,
+   "beats": {
+    "i": 23,
+    "start": 355.246,
+    "listen": 0.5,
+    "gloss": 2.748,
+    "turn": 5.01,
+    "shadow": 8.146,
+    "turn2": 10.318,
+    "reveal": 12.854,
+    "seconds": 14.154
+   }
+  },
+  {
+   "i": 24,
+   "t": 369.4,
+   "id": "g:debate-024",
+   "mr": "सहमत होणे",
+   "hi": "सहमत होना",
+   "en": "सहमत होणे — to agree; agreeing without conceding",
+   "type": "sentence",
+   "seconds": 14.418,
+   "beats": {
+    "i": 24,
+    "start": 369.4,
+    "listen": 0.5,
+    "gloss": 2.916,
+    "turn": 5.226,
+    "shadow": 8.374,
+    "turn2": 10.57,
+    "reveal": 13.118,
+    "seconds": 14.418
+   }
+  },
+  {
+   "i": 25,
+   "t": 383.818,
+   "id": "g:debate-025",
+   "mr": "मला याचा विरोध आहे",
+   "hi": "मुझे इसका विरोध है",
+   "en": "विरोध — stating opposition formally",
+   "type": "sentence",
+   "seconds": 16.938,
+   "beats": {
+    "i": 25,
+    "start": 383.818,
+    "listen": 0.5,
+    "gloss": 3.66,
+    "turn": 6.45,
+    "shadow": 9.922,
+    "turn2": 12.766,
+    "reveal": 15.638,
+    "seconds": 16.938
+   }
+  },
+  {
+   "i": 26,
+   "t": 400.756,
+   "id": "g:debate-026",
+   "mr": "वाद नको, चर्चा करूया",
+   "hi": "वाद नहीं, चर्चा करें",
+   "en": "वाद नको — cooling a heated exchange",
+   "type": "sentence",
+   "seconds": 12.83,
+   "beats": {
+    "i": 26,
+    "start": 400.756,
+    "listen": 0.5,
+    "gloss": 4.14,
+    "turn": 7.842,
+    "shadow": 11.53,
+    "turn2": 11.53,
+    "reveal": 11.53,
+    "seconds": 12.83
+   }
+  },
+  {
+   "i": 27,
+   "t": 413.586,
+   "id": "g:debate-027",
+   "mr": "थोडक्यात सांगायचे तर…",
+   "hi": "थोड़े में कहना हो तो…",
+   "en": "थोडक्यात — 'in short', the summary marker",
+   "type": "sentence",
+   "seconds": 16.674,
+   "beats": {
+    "i": 27,
+    "start": 413.586,
+    "listen": 0.5,
+    "gloss": 3.564,
+    "turn": 6.33,
+    "shadow": 9.766,
+    "turn2": 12.538,
+    "reveal": 15.374,
+    "seconds": 16.674
+   }
+  },
+  {
+   "i": 28,
+   "t": 430.26,
+   "id": "g:debate-028",
+   "mr": "म्हणजे",
+   "hi": "यानी / मतलब",
+   "en": "म्हणजे — 'that is to say', the clarifying linker",
+   "type": "sentence",
+   "seconds": 14.418,
+   "beats": {
+    "i": 28,
+    "start": 430.26,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 5.274,
+    "shadow": 8.41,
+    "turn2": 10.582,
+    "reveal": 13.118,
+    "seconds": 14.418
+   }
+  },
+  {
+   "i": 29,
+   "t": 444.678,
+   "id": "g:debate-029",
+   "mr": "याचा फायदा असा आहे की…",
+   "hi": "इसका फायदा ऐसा है कि…",
+   "en": "याचा फायदा — spelling out the benefit",
+   "type": "sentence",
+   "seconds": 12.266,
+   "beats": {
+    "i": 29,
+    "start": 444.678,
+    "listen": 0.5,
+    "gloss": 4.116,
+    "turn": 7.29,
+    "shadow": 10.966,
+    "turn2": 10.966,
+    "reveal": 10.966,
+    "seconds": 12.266
+   }
+  },
+  {
+   "i": 30,
+   "t": 456.944,
+   "id": "g:debate-030",
+   "mr": "तर योग्य काय?",
+   "hi": "तो सही क्या है?",
+   "en": "तर योग्य काय — 'so what is right?', complaint into proposal",
+   "type": "sentence",
+   "seconds": 14.634,
+   "beats": {
+    "i": 30,
+    "start": 456.944,
+    "listen": 0.5,
+    "gloss": 2.988,
+    "turn": 5.346,
+    "shadow": 8.518,
+    "turn2": 10.762,
+    "reveal": 13.334,
+    "seconds": 14.634
+   }
+  },
+  {
+   "i": 31,
+   "t": 471.578,
+   "id": "g:debate-031",
+   "mr": "मी सुचवतो की…",
+   "hi": "मैं सुझाव देता हूँ कि…",
+   "en": "मी सुचवतो — making a suggestion",
+   "type": "sentence",
+   "seconds": 15.978,
+   "beats": {
+    "i": 31,
+    "start": 471.578,
+    "listen": 0.5,
+    "gloss": 3.204,
+    "turn": 6.258,
+    "shadow": 9.538,
+    "turn2": 11.998,
+    "reveal": 14.678,
+    "seconds": 15.978
+   }
+  },
+  {
+   "i": 32,
+   "t": 487.556,
+   "id": "g:debate-032",
+   "mr": "आपण करूया",
+   "hi": "आप कर लें / चलिए करें",
+   "en": "आपण करूया — the 'let us' proposal ending",
+   "type": "sentence",
+   "seconds": 15.378,
+   "beats": {
+    "i": 32,
+    "start": 487.556,
+    "listen": 0.5,
+    "gloss": 2.892,
+    "turn": 6.234,
+    "shadow": 9.37,
+    "turn2": 11.542,
+    "reveal": 14.078,
+    "seconds": 15.378
+   }
+  },
+  {
+   "i": 33,
+   "t": 502.934,
+   "id": "g:debate-033",
+   "mr": "शेवटी",
+   "hi": "आखिर में / अंत में",
+   "en": "शेवटी — 'finally', the wrap-up marker",
+   "type": "sentence",
+   "seconds": 14.634,
+   "beats": {
+    "i": 33,
+    "start": 502.934,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 5.49,
+    "shadow": 8.626,
+    "turn2": 10.798,
+    "reveal": 13.334,
+    "seconds": 14.634
+   }
+  },
+  {
+   "i": 34,
+   "t": 517.568,
+   "id": "g:debate-034",
+   "mr": "म्हणून",
+   "hi": "इसलिए / इस कारण",
+   "en": "म्हणून — 'therefore', the reasoning connector",
+   "type": "sentence",
+   "seconds": 14.634,
+   "beats": {
+    "i": 34,
+    "start": 517.568,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 5.49,
+    "shadow": 8.626,
+    "turn2": 10.798,
+    "reveal": 13.334,
+    "seconds": 14.634
+   }
+  },
+  {
+   "i": 35,
+   "t": 532.202,
+   "id": "g:debate-035",
+   "mr": "आपण ठरवू",
+   "hi": "आप तय कर लें",
+   "en": "ठरवणे — 'let's decide', closing an open discussion",
+   "type": "sentence",
+   "seconds": 14.442,
+   "beats": {
+    "i": 35,
+    "start": 532.202,
+    "listen": 0.5,
+    "gloss": 2.868,
+    "turn": 5.298,
+    "shadow": 8.434,
+    "turn2": 10.606,
+    "reveal": 13.142,
+    "seconds": 14.442
+   }
+  },
+  {
+   "i": 36,
+   "t": 546.644,
+   "id": "g:debate-036",
+   "mr": "मी पुन्हा सांगतो",
+   "hi": "मैं फिर कहता हूँ",
+   "en": "पुन्हा — 'again', marking a restated point",
+   "type": "sentence",
+   "seconds": 15.714,
+   "beats": {
+    "i": 36,
+    "start": 546.644,
+    "listen": 0.5,
+    "gloss": 3.204,
+    "turn": 5.994,
+    "shadow": 9.274,
+    "turn2": 11.734,
+    "reveal": 14.414,
+    "seconds": 15.714
+   }
+  },
+  {
+   "i": 37,
+   "t": 562.358,
+   "id": "g:debate-037",
+   "mr": "मला हे छान वाटतं",
+   "hi": "मुझे यह अच्छा लगता है",
+   "en": "छान — the everyday word for 'good' in a discussion",
+   "type": "sentence",
+   "seconds": 16.482,
+   "beats": {
+    "i": 37,
+    "start": 562.358,
+    "listen": 0.5,
+    "gloss": 3.444,
+    "turn": 6.378,
+    "shadow": 9.754,
+    "turn2": 12.406,
+    "reveal": 15.182,
+    "seconds": 16.482
+   }
+  },
+  {
+   "i": 38,
+   "t": 578.84,
+   "id": "g:debate-038",
+   "mr": "एक क्षण, मी सांगतो",
+   "hi": "एक पल, मैं कहता हूँ",
+   "en": "एक क्षण — buying your turn politely",
+   "type": "sentence",
+   "seconds": 12.278,
+   "beats": {
+    "i": 38,
+    "start": 578.84,
+    "listen": 0.5,
+    "gloss": 3.78,
+    "turn": 7.458,
+    "shadow": 10.978,
+    "turn2": 10.978,
+    "reveal": 10.978,
+    "seconds": 12.278
+   }
+  },
+  {
+   "i": 39,
+   "t": 591.118,
+   "id": "g:debate-039",
+   "mr": "यावर आपण काय करायचं?",
+   "hi": "इस पर हमें क्या करना चाहिए?",
+   "en": "-आयचं — 'should we', handing over the action",
+   "type": "sentence",
+   "seconds": 12.014,
+   "beats": {
+    "i": 39,
+    "start": 591.118,
+    "listen": 0.5,
+    "gloss": 3.876,
+    "turn": 7.146,
+    "shadow": 10.714,
+    "turn2": 10.714,
+    "reveal": 10.714,
+    "seconds": 12.014
+   }
+  }
+ ]
+}

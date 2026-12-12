@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face { font-family:'Mukta'; src:url('assets/fonts/Mukta-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'Mukta'; src:url('assets/fonts/Mukta-Bold.ttf'); font-weight:700; }
+@font-face { font-family:'NotoDeva'; src:url('assets/fonts/NotoSansDevanagari-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'NotoSans'; src:url('assets/fonts/NotoSans-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'NotoSans'; src:url('assets/fonts/NotoSans-Bold.ttf'); font-weight:700; }
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1920px; height:1080px; overflow:hidden;
+  background:hsl(33, 58%, 92%); }
+#root { position:relative; width:1920px; height:1080px; overflow:hidden;
+  font-family:'NotoSans', sans-serif; color:#1C1A17; }
+
+#wrap { position:absolute; inset:0; padding:110px 110px 90px; }
+h1 { font-family:'Mukta',sans-serif; font-size:60px; color:#1C1A17; }
+h1 small { display:block; font-family:'NotoSans'; font-size:22px;
+  letter-spacing:3px; text-transform:uppercase; color:hsl(33, 16%, 38%);
+  margin-top:6px; }
+.hint { position:absolute; right:110px; top:126px; font-family:'Mukta',sans-serif;
+  font-weight:700; font-size:30px; color:hsl(5.0, 56.0%, 36.0%); border:2px solid hsl(5.0, 56.0%, 36.0%);
+  border-radius:999px; padding:10px 26px; opacity:0; }
+.grid { display:grid; grid-template-columns:repeat(4, 1fr);
+  grid-template-rows:repeat(2, 1fr); gap:20px; margin-top:36px;
+  height:648px; }
+.cell { position:relative; background:hsl(5.0, 36.0%, 98.2%); border-radius:26px;
+  padding:26px 26px 20px; display:flex; flex-direction:column;
+  justify-content:center; border:2px solid rgba(45,27,21,.07); opacity:0; }
+.cell .q { font-family:'Mukta',sans-serif; font-size:44px; line-height:1.2;
+  color:#1C1A17; }
+.cell .a { position:absolute; left:26px; right:26px; top:50%;
+  transform:translateY(-50%);
+  font-family:'Mukta',sans-serif; font-weight:700; font-size:40px;
+  line-height:1.15; color:hsl(5.0, 56.0%, 36.0%); opacity:0; }
+.cell .t { position:absolute; left:26px; right:26px; bottom:22px;
+  font-size:20px; color:hsl(33, 16%, 38%); }
+.bar { height:8px; background:hsl(5.0, 56.0%, 36.0%); border-radius:8px; margin-top:26px;
+  width:180px; }
+.wash { position:absolute; inset:0;
+  background:linear-gradient(131deg, hsl(33, 62%, 88%) 0%, transparent 68%); }
+</style></head>
+<body><div id="root" data-composition-id="recap" data-width="1920" data-height="1080">
+  <div class="wash"></div>
+  <div id="wrap">
+    <h1>आज क्या सीखा<small>recall it before the answer turns over</small></h1>
+    <div class="bar"></div>
+    <div class="grid"><div class="cell"><div class="q">किरायानामा — भाडे का लिखित अनुबंध</div><div class="a">भाडेकरार</div><div class="t">the rent agreement — the written contract that fixes your भाडे</div></div><div class="cell"><div class="q">देखभाल खर्च — मेंटेनंस का खर्च</div><div class="a">देखभाल खर्च</div><div class="t">maintenance fee — the monthly upkeep charge, paid over and above भाडे</div></div><div class="cell"><div class="q">आवेदन — अर्ज</div><div class="a">अर्ज</div><div class="t">the application — what every certificate begins with</div></div><div class="cell"><div class="q">पंचायत — ग्राम पंचायत</div><div class="a">पंचायत</div><div class="t">the village council — the rural office</div></div><div class="cell"><div class="q">पते का प्रमाण — पत्ता पुरावा</div><div class="a">पत्ता पुरावा</div><div class="t">address proof — the document that nails down where you live</div></div><div class="cell"><div class="q">आवेदन भरो — अर्ज भरा।</div><div class="a">अर्ज भरा.</div><div class="t">fill in the application — the clerk's first instruction</div></div><div class="cell"><div class="q">फीस कितनी है?</div><div class="a">फी किती आहे?</div><div class="t">how much is the fee?</div></div><div class="cell"><div class="q">शिकायत कहाँ दर्ज करनी है?</div><div class="a">तक्रार कोठे नोंदवायची?</div><div class="t">where do I lodge a complaint?</div></div></div>
+  </div>
+  <div class="hint">मराठी याद कीजिए</div>
+</div>
+<script>
+(function () {
+  var tl = gsap.timeline({ paused: true });
+  tl.fromTo("h1", { opacity: 0, y: 18 },
+            { opacity: 1, y: 0, duration: .4, ease: "power2.out" }, .1);
+  tl.fromTo(".bar", { scaleX: 0, transformOrigin: "0 50%" },
+            { scaleX: 1, duration: .35 }, .45);
+  tl.to(".hint", { opacity: 1, duration: .3 }, .6);
+  tl.to(".cell", { opacity: 1, duration: .22, stagger: .08 }, .6);
+  // the answers hold until 9 s: that is the recall window, spoken by the
+  // narrator, not just a slide change
+  tl.to(".cell .q", { opacity: 0, duration: .3, stagger: .09 }, 9.0);
+  tl.to(".cell .a", { opacity: 1, duration: .3, stagger: .09,
+                       ease: "power2.out" }, 9.05);
+  tl.to(".hint", { opacity: 0, duration: .2 }, 9.0);
+  window.__timelines = window.__timelines || {};
+  window.__timelines["recap"] = tl;
+  tl.seek(0);
+})();
+</script></body></html>

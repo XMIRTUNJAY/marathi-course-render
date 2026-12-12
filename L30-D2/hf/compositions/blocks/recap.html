@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face { font-family:'Mukta'; src:url('assets/fonts/Mukta-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'Mukta'; src:url('assets/fonts/Mukta-Bold.ttf'); font-weight:700; }
+@font-face { font-family:'NotoDeva'; src:url('assets/fonts/NotoSansDevanagari-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'NotoSans'; src:url('assets/fonts/NotoSans-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'NotoSans'; src:url('assets/fonts/NotoSans-Bold.ttf'); font-weight:700; }
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1920px; height:1080px; overflow:hidden;
+  background:hsl(329, 58%, 92%); }
+#root { position:relative; width:1920px; height:1080px; overflow:hidden;
+  font-family:'NotoSans', sans-serif; color:#1C1A17; }
+
+#wrap { position:absolute; inset:0; padding:110px 110px 90px; }
+h1 { font-family:'Mukta',sans-serif; font-size:60px; color:#1C1A17; }
+h1 small { display:block; font-family:'NotoSans'; font-size:22px;
+  letter-spacing:3px; text-transform:uppercase; color:hsl(329, 16%, 38%);
+  margin-top:6px; }
+.hint { position:absolute; right:110px; top:126px; font-family:'Mukta',sans-serif;
+  font-weight:700; font-size:30px; color:hsl(301.0, 56.0%, 36.0%); border:2px solid hsl(301.0, 56.0%, 36.0%);
+  border-radius:999px; padding:10px 26px; opacity:0; }
+.grid { display:grid; grid-template-columns:repeat(4, 1fr);
+  grid-template-rows:repeat(2, 1fr); gap:20px; margin-top:36px;
+  height:648px; }
+.cell { position:relative; background:hsl(301.0, 36.0%, 98.2%); border-radius:26px;
+  padding:26px 26px 20px; display:flex; flex-direction:column;
+  justify-content:center; border:2px solid rgba(45,27,21,.07); opacity:0; }
+.cell .q { font-family:'Mukta',sans-serif; font-size:44px; line-height:1.2;
+  color:#1C1A17; }
+.cell .a { position:absolute; left:26px; right:26px; top:50%;
+  transform:translateY(-50%);
+  font-family:'Mukta',sans-serif; font-weight:700; font-size:40px;
+  line-height:1.15; color:hsl(301.0, 56.0%, 36.0%); opacity:0; }
+.cell .t { position:absolute; left:26px; right:26px; bottom:22px;
+  font-size:20px; color:hsl(329, 16%, 38%); }
+.bar { height:8px; background:hsl(301.0, 56.0%, 36.0%); border-radius:8px; margin-top:26px;
+  width:180px; }
+.wash { position:absolute; inset:0;
+  background:conic-gradient(from 131deg at 76% 14%, hsl(329, 62%, 88%) 0deg, transparent 150deg); }
+</style></head>
+<body><div id="root" data-composition-id="recap" data-width="1920" data-height="1080">
+  <div class="wash"></div>
+  <div id="wrap">
+    <h1>आज क्या सीखा<small>recall it before the answer turns over</small></h1>
+    <div class="bar"></div>
+    <div class="grid"><div class="cell"><div class="q">मेरे मत में — मेरी राय में</div><div class="a">माझ्या मते</div><div class="t">माझ्या मते — opening a view without claiming it is the truth</div></div><div class="cell"><div class="q">मुझे इसका आधार दिखता है</div><div class="a">मला याचा आधार दिसतो</div><div class="t">आधार — pointing at the basis behind your point</div></div><div class="cell"><div class="q">विचार कीजिए</div><div class="a">विचार करा</div><div class="t">विचार करा — the polite request to consider</div></div><div class="cell"><div class="q">यह मुझे समझ नहीं आता</div><div class="a">मला हे समजत नाही</div><div class="t">मला समजत नाही — the mildest 'no'</div></div><div class="cell"><div class="q">वाद-विवाद / बहस</div><div class="a">वाद</div><div class="t">वाद — argument, debate; also a legal case</div></div><div class="cell"><div class="q">यानी / मतलब</div><div class="a">म्हणजे</div><div class="t">म्हणजे — 'that is to say', the clarifying linker</div></div><div class="cell"><div class="q">आखिर में / अंत में</div><div class="a">शेवटी</div><div class="t">शेवटी — 'finally', the wrap-up marker</div></div><div class="cell"><div class="q">इस पर हमें क्या करना चाहिए?</div><div class="a">यावर आपण काय करायचं?</div><div class="t">-आयचं — 'should we', handing over the action</div></div></div>
+  </div>
+  <div class="hint">मराठी याद कीजिए</div>
+</div>
+<script>
+(function () {
+  var tl = gsap.timeline({ paused: true });
+  tl.fromTo("h1", { opacity: 0, y: 18 },
+            { opacity: 1, y: 0, duration: .4, ease: "power2.out" }, .1);
+  tl.fromTo(".bar", { scaleX: 0, transformOrigin: "0 50%" },
+            { scaleX: 1, duration: .35 }, .45);
+  tl.to(".hint", { opacity: 1, duration: .3 }, .6);
+  tl.to(".cell", { opacity: 1, duration: .22, stagger: .08 }, .6);
+  // the answers hold until 9 s: that is the recall window, spoken by the
+  // narrator, not just a slide change
+  tl.to(".cell .q", { opacity: 0, duration: .3, stagger: .09 }, 9.0);
+  tl.to(".cell .a", { opacity: 1, duration: .3, stagger: .09,
+                       ease: "power2.out" }, 9.05);
+  tl.to(".hint", { opacity: 0, duration: .2 }, 9.0);
+  window.__timelines = window.__timelines || {};
+  window.__timelines["recap"] = tl;
+  tl.seek(0);
+})();
+</script></body></html>
