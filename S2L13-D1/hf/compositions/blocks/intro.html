@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face { font-family:'Mukta'; src:url('assets/fonts/Mukta-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'Mukta'; src:url('assets/fonts/Mukta-Bold.ttf'); font-weight:700; }
+@font-face { font-family:'NotoDeva'; src:url('assets/fonts/NotoSansDevanagari-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'NotoSans'; src:url('assets/fonts/NotoSans-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'NotoSans'; src:url('assets/fonts/NotoSans-Bold.ttf'); font-weight:700; }
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1920px; height:1080px; overflow:hidden;
+  background:hsl(343, 58%, 92%); }
+#root { position:relative; width:1920px; height:1080px; overflow:hidden;
+  font-family:'NotoSans', sans-serif; color:#1C1A17; }
+
+#wrap { position:absolute; inset:0; display:flex; flex-direction:column;
+  justify-content:center; align-items:center; padding:0 140px; }
+.eyebrow { font-family:'Mukta',sans-serif; font-weight:700; font-size:34px;
+  letter-spacing:8px; text-transform:uppercase; color:hsl(343.0, 62.0%, 42.0%); opacity:0; }
+#theme { font-family:'Mukta',sans-serif; font-weight:700; font-size:96px;
+  line-height:1.08; text-align:center; margin-top:26px; color:#1C1A17;
+  max-width:1500px; opacity:0; }
+.lede { font-size:34px; color:hsl(343, 16%, 38%); margin-top:22px; opacity:0; }
+.steps { display:flex; gap:26px; margin-top:64px; }
+.step { background:hsl(343.0, 30.0%, 99.2%); border:2px solid rgba(45,27,21,.08);
+  border-radius:28px; padding:26px 40px; min-width:300px; text-align:center;
+  opacity:0; transform:translateY(24px); }
+.step b { display:block; font-family:'Mukta',sans-serif; font-size:46px;
+  color:hsl(343.0, 62.0%, 42.0%); }
+.step span { font-size:22px; letter-spacing:3px; text-transform:uppercase;
+  color:hsl(343, 16%, 38%); }
+.num { display:inline-block; width:38px; height:38px; line-height:34px;
+  border-radius:50%; background:hsl(343.0, 62.0%, 42.0%); color:#fff; font-size:22px;
+  font-weight:700; margin-bottom:10px; }
+.brandbar { position:absolute; left:64px; top:56px; font-family:'Mukta',sans-serif;
+  font-weight:700; font-size:40px; }
+.wash { position:absolute; inset:0;
+  background:conic-gradient(from 118deg at 76% 14%, hsl(343, 62%, 88%) 0deg, transparent 150deg); }
+.brandbar small { font-family:'NotoSans'; font-weight:400; font-size:22px;
+  letter-spacing:2px; color:hsl(343, 16%, 38%); margin-left:18px;
+  text-transform:uppercase; }
+</style></head>
+<body><div id="root" data-composition-id="intro" data-width="1920" data-height="1080">
+  <div class="wash"></div>
+  <div class="brandbar">बोल मराठी<small>S2L13 · Workplace & Roles</small></div>
+  <div id="wrap">
+    <div class="eyebrow">इस पाठ में</div>
+    <div id="theme">Workplace & Roles</div>
+    <div class="lede">४० शब्द · १० मिनट</div>
+    <div class="steps">
+      <div class="step"><div class="num">१</div><b>सुनिए</b><span>listen</span></div>
+      <div class="step"><div class="num">२</div><b>बोलिए</b><span>your turn</span></div>
+      <div class="step"><div class="num">३</div><b>बिना देखे बोलिए</b><span>no peeking</span></div>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  var tl = gsap.timeline({ paused: true });
+  tl.to(".eyebrow", { opacity: 1, duration: .4 }, .1);
+  tl.to("#theme", { opacity: 1, y: -6, duration: .5, ease: "power2.out" }, .35);
+  tl.to(".lede", { opacity: 1, duration: .35 }, .8);
+  tl.to(".step", { opacity: 1, y: 0, duration: .45, stagger: .13,
+                    ease: "back.out(1.3)" }, 1.1);
+  // no fade to empty: the intro cuts straight into card 1, whose chassis is
+  // already the thing the eye is resting on.
+  window.__timelines = window.__timelines || {};
+  window.__timelines["intro"] = tl;
+  tl.seek(0);
+})();
+</script></body></html>

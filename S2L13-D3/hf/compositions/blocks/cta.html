@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face { font-family:'Mukta'; src:url('assets/fonts/Mukta-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'Mukta'; src:url('assets/fonts/Mukta-Bold.ttf'); font-weight:700; }
+@font-face { font-family:'NotoDeva'; src:url('assets/fonts/NotoSansDevanagari-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'NotoSans'; src:url('assets/fonts/NotoSans-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'NotoSans'; src:url('assets/fonts/NotoSans-Bold.ttf'); font-weight:700; }
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1920px; height:1080px; overflow:hidden;
+  background:hsl(11, 58%, 92%); }
+#root { position:relative; width:1920px; height:1080px; overflow:hidden;
+  font-family:'NotoSans', sans-serif; color:#1C1A17; }
+
+#wrap { position:absolute; inset:0; display:flex; flex-direction:column;
+  justify-content:center; align-items:center; }
+h1 { font-family:'Mukta',sans-serif; font-size:110px; font-weight:700;
+  color:#1C1A17; opacity:0; }
+p { font-size:36px; color:hsl(11, 16%, 38%); margin-top:18px; opacity:0; }
+.sub { display:flex; align-items:center; gap:18px; margin-top:56px;
+  background:hsl(11, 74%, 42%); color:#fff; font-weight:700; font-size:44px;
+  padding:24px 60px; border-radius:999px; opacity:0; }
+.sub .dot { width:26px; height:26px; border-radius:50%; background:#fff;
+  clip-path:polygon(0 0, 100% 50%, 0 100%); }
+.url { margin-top:46px; font-family:'Mukta',sans-serif; font-weight:700;
+  font-size:52px; color:hsl(343.0, 56.0%, 36.0%); opacity:0; }
+.next { position:absolute; left:64px; right:64px; bottom:56px;
+  font-size:26px; letter-spacing:3px;
+  text-transform:uppercase; color:hsl(11, 16%, 38%); opacity:0; }
+.wash { position:absolute; inset:0;
+  background:conic-gradient(from 144deg at 76% 14%, hsl(343.0, 36.0%, 98.2%) 0deg, transparent 150deg); }
+</style></head>
+<body><div id="root" data-composition-id="cta" data-width="1920" data-height="1080">
+  <div class="wash"></div>
+  <div id="wrap">
+    <h1>पसंद आया?</h1>
+    <p>अगला पाठ कल — सब्सक्राइब करें और जुड़े रहें।</p>
+    <div class="sub"><span class="dot"></span>सब्सक्राइब</div>
+    <div class="url">emanisha.in/learn-marathi</div>
+  </div>
+  <div class="next">बोल मराठी · S2L13 · Money & Banking</div>
+</div>
+<script>
+(function () {
+  var tl = gsap.timeline({ paused: true });
+  tl.to("h1", { opacity: 1, y: -8, duration: .5, ease: "back.out(1.4)" }, .1);
+  tl.to("p", { opacity: 1, duration: .35 }, .5);
+  tl.to(".sub", { opacity: 1, scale: 1, duration: .45, ease: "back.out(1.6)" }, .9);
+  tl.to(".url", { opacity: 1, duration: .4 }, 1.5);
+  tl.to(".next", { opacity: 1, duration: .4 }, 2.0);
+  // no fade-out: the last frame of the deck is the last frame of the ask.
+  window.__timelines = window.__timelines || {};
+  window.__timelines["cta"] = tl;
+  tl.seek(0);
+})();
+</script></body></html>

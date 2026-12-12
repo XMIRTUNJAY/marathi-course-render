@@ -1,0 +1,1072 @@
+{
+ "schema": 2,
+ "deck": "S2L13-D3",
+ "theme": "Money & Banking",
+ "lesson": "S2L13",
+ "themed": true,
+ "cards": 40,
+ "seconds": 613.368,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\AppData\\Local\\Temp\\opencode\\course-work\\S2L13-D3\\hf",
+ "pack": "marathi",
+ "layout": "stack",
+ "blocks": [
+  {
+   "id": "intro",
+   "start": 0.0,
+   "seconds": 15
+  },
+  {
+   "id": "c000",
+   "start": 15.0,
+   "seconds": 13.818
+  },
+  {
+   "id": "c001",
+   "start": 28.818,
+   "seconds": 13.818
+  },
+  {
+   "id": "c002",
+   "start": 42.636,
+   "seconds": 13.818
+  },
+  {
+   "id": "c003",
+   "start": 56.454,
+   "seconds": 13.818
+  },
+  {
+   "id": "c004",
+   "start": 70.272,
+   "seconds": 13.818
+  },
+  {
+   "id": "c005",
+   "start": 84.09,
+   "seconds": 13.818
+  },
+  {
+   "id": "c006",
+   "start": 97.908,
+   "seconds": 13.818
+  },
+  {
+   "id": "c007",
+   "start": 111.726,
+   "seconds": 13.89
+  },
+  {
+   "id": "c008",
+   "start": 125.616,
+   "seconds": 13.866
+  },
+  {
+   "id": "c009",
+   "start": 139.482,
+   "seconds": 13.938
+  },
+  {
+   "id": "c010",
+   "start": 153.42,
+   "seconds": 13.818
+  },
+  {
+   "id": "c011",
+   "start": 167.238,
+   "seconds": 13.818
+  },
+  {
+   "id": "c012",
+   "start": 181.056,
+   "seconds": 13.818
+  },
+  {
+   "id": "c013",
+   "start": 194.874,
+   "seconds": 13.818
+  },
+  {
+   "id": "c014",
+   "start": 208.692,
+   "seconds": 13.962
+  },
+  {
+   "id": "c015",
+   "start": 222.654,
+   "seconds": 13.818
+  },
+  {
+   "id": "c016",
+   "start": 236.472,
+   "seconds": 13.89
+  },
+  {
+   "id": "c017",
+   "start": 250.362,
+   "seconds": 13.818
+  },
+  {
+   "id": "c018",
+   "start": 264.18,
+   "seconds": 13.818
+  },
+  {
+   "id": "c019",
+   "start": 277.998,
+   "seconds": 13.818
+  },
+  {
+   "id": "c020",
+   "start": 291.816,
+   "seconds": 13.818
+  },
+  {
+   "id": "c021",
+   "start": 305.634,
+   "seconds": 13.818
+  },
+  {
+   "id": "c022",
+   "start": 319.452,
+   "seconds": 13.818
+  },
+  {
+   "id": "c023",
+   "start": 333.27,
+   "seconds": 15.042
+  },
+  {
+   "id": "c024",
+   "start": 348.312,
+   "seconds": 14.37
+  },
+  {
+   "id": "c025",
+   "start": 362.682,
+   "seconds": 14.322
+  },
+  {
+   "id": "c026",
+   "start": 377.004,
+   "seconds": 14.178
+  },
+  {
+   "id": "c027",
+   "start": 391.182,
+   "seconds": 15.162
+  },
+  {
+   "id": "c028",
+   "start": 406.344,
+   "seconds": 16.938
+  },
+  {
+   "id": "c029",
+   "start": 423.282,
+   "seconds": 14.37
+  },
+  {
+   "id": "c030",
+   "start": 437.652,
+   "seconds": 14.346
+  },
+  {
+   "id": "c031",
+   "start": 451.998,
+   "seconds": 15.618
+  },
+  {
+   "id": "c032",
+   "start": 467.616,
+   "seconds": 15.978
+  },
+  {
+   "id": "c033",
+   "start": 483.594,
+   "seconds": 14.178
+  },
+  {
+   "id": "c034",
+   "start": 497.772,
+   "seconds": 14.346
+  },
+  {
+   "id": "c035",
+   "start": 512.118,
+   "seconds": 13.818
+  },
+  {
+   "id": "c036",
+   "start": 525.936,
+   "seconds": 14.106
+  },
+  {
+   "id": "c037",
+   "start": 540.042,
+   "seconds": 13.818
+  },
+  {
+   "id": "c038",
+   "start": 553.86,
+   "seconds": 14.418
+  },
+  {
+   "id": "c039",
+   "start": 568.278,
+   "seconds": 15.09
+  },
+  {
+   "id": "recap",
+   "start": 583.368,
+   "seconds": 15.0
+  },
+  {
+   "id": "cta",
+   "start": 598.368,
+   "seconds": 15.0
+  }
+ ],
+ "timeline": [
+  {
+   "i": 0,
+   "t": 15.0,
+   "id": "g:biz-081",
+   "mr": "पैशा",
+   "hi": "पैसा",
+   "en": "money",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 0,
+    "start": 15.0,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 1,
+   "t": 28.818,
+   "id": "g:biz-082",
+   "mr": "नोट",
+   "hi": "नोट",
+   "en": "banknote",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 1,
+    "start": 28.818,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 2,
+   "t": 42.636,
+   "id": "g:biz-083",
+   "mr": "रुपये",
+   "hi": "रुपये",
+   "en": "rupees",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 2,
+    "start": 42.636,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 3,
+   "t": 56.454,
+   "id": "g:biz-084",
+   "mr": "दर",
+   "hi": "दर",
+   "en": "rate",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 3,
+    "start": 56.454,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 4,
+   "t": 70.272,
+   "id": "g:biz-085",
+   "mr": "खर्च",
+   "hi": "खर्च",
+   "en": "expense",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 4,
+    "start": 70.272,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 5,
+   "t": 84.09,
+   "id": "g:biz-086",
+   "mr": "उत्पन्न",
+   "hi": "आय",
+   "en": "income",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 5,
+    "start": 84.09,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 6,
+   "t": 97.908,
+   "id": "g:biz-087",
+   "mr": "नफा",
+   "hi": "लाभ",
+   "en": "profit",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 6,
+    "start": 97.908,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 7,
+   "t": 111.726,
+   "id": "g:biz-088",
+   "mr": "तोटा",
+   "hi": "नुकसान",
+   "en": "loss",
+   "type": "sentence",
+   "seconds": 13.89,
+   "beats": {
+    "i": 7,
+    "start": 111.726,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.746,
+    "shadow": 7.882,
+    "turn2": 10.054,
+    "reveal": 12.59,
+    "seconds": 13.89
+   }
+  },
+  {
+   "i": 8,
+   "t": 125.616,
+   "id": "g:biz-089",
+   "mr": "बचत",
+   "hi": "बचत",
+   "en": "savings",
+   "type": "sentence",
+   "seconds": 13.866,
+   "beats": {
+    "i": 8,
+    "start": 125.616,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.722,
+    "shadow": 7.858,
+    "turn2": 10.03,
+    "reveal": 12.566,
+    "seconds": 13.866
+   }
+  },
+  {
+   "i": 9,
+   "t": 139.482,
+   "id": "g:biz-090",
+   "mr": "गुंतवणूक",
+   "hi": "निवेश",
+   "en": "investment",
+   "type": "sentence",
+   "seconds": 13.938,
+   "beats": {
+    "i": 9,
+    "start": 139.482,
+    "listen": 0.5,
+    "gloss": 2.772,
+    "turn": 4.794,
+    "shadow": 7.93,
+    "turn2": 10.102,
+    "reveal": 12.638,
+    "seconds": 13.938
+   }
+  },
+  {
+   "i": 10,
+   "t": 153.42,
+   "id": "g:biz-091",
+   "mr": "कर्ज",
+   "hi": "क़र्ज़",
+   "en": "loan",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 10,
+    "start": 153.42,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 11,
+   "t": 167.238,
+   "id": "g:biz-092",
+   "mr": "व्याज",
+   "hi": "ब्याज",
+   "en": "interest",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 11,
+    "start": 167.238,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 12,
+   "t": 181.056,
+   "id": "g:biz-093",
+   "mr": "बँक",
+   "hi": "बैंक",
+   "en": "bank",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 12,
+    "start": 181.056,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 13,
+   "t": 194.874,
+   "id": "g:biz-094",
+   "mr": "खाते",
+   "hi": "खाता",
+   "en": "account",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 13,
+    "start": 194.874,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 14,
+   "t": 208.692,
+   "id": "g:biz-095",
+   "mr": "पासबुक",
+   "hi": "पासबुक",
+   "en": "passbook",
+   "type": "sentence",
+   "seconds": 13.962,
+   "beats": {
+    "i": 14,
+    "start": 208.692,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.818,
+    "shadow": 7.954,
+    "turn2": 10.126,
+    "reveal": 12.662,
+    "seconds": 13.962
+   }
+  },
+  {
+   "i": 15,
+   "t": 222.654,
+   "id": "g:biz-096",
+   "mr": "परतफेड",
+   "hi": "चेक",
+   "en": "cheque",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 15,
+    "start": 222.654,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 16,
+   "t": 236.472,
+   "id": "g:biz-097",
+   "mr": "देणी",
+   "hi": "देनदारी",
+   "en": "debt",
+   "type": "sentence",
+   "seconds": 13.89,
+   "beats": {
+    "i": 16,
+    "start": 236.472,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.746,
+    "shadow": 7.882,
+    "turn2": 10.054,
+    "reveal": 12.59,
+    "seconds": 13.89
+   }
+  },
+  {
+   "i": 17,
+   "t": 250.362,
+   "id": "g:biz-098",
+   "mr": "बिल",
+   "hi": "बिल",
+   "en": "bill",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 17,
+    "start": 250.362,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 18,
+   "t": 264.18,
+   "id": "g:biz-099",
+   "mr": "पावती",
+   "hi": "रसीद",
+   "en": "receipt",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 18,
+    "start": 264.18,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 19,
+   "t": 277.998,
+   "id": "g:biz-100",
+   "mr": "कर",
+   "hi": "कर",
+   "en": "tax",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 19,
+    "start": 277.998,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 20,
+   "t": 291.816,
+   "id": "g:biz-101",
+   "mr": "जमा",
+   "hi": "जमा",
+   "en": "deposit",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 20,
+    "start": 291.816,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 21,
+   "t": 305.634,
+   "id": "g:biz-102",
+   "mr": "रोख",
+   "hi": "नकद",
+   "en": "cash",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 21,
+    "start": 305.634,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 22,
+   "t": 319.452,
+   "id": "g:biz-103",
+   "mr": "कार्ड",
+   "hi": "कार्ड",
+   "en": "card",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 22,
+    "start": 319.452,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 23,
+   "t": 333.27,
+   "id": "g:biz-104",
+   "mr": "ऑनलाइन पेमेंट",
+   "hi": "ऑनलाइन भुगतान",
+   "en": "online payment",
+   "type": "sentence",
+   "seconds": 15.042,
+   "beats": {
+    "i": 23,
+    "start": 333.27,
+    "listen": 0.5,
+    "gloss": 3.06,
+    "turn": 5.61,
+    "shadow": 8.818,
+    "turn2": 11.134,
+    "reveal": 13.742,
+    "seconds": 15.042
+   }
+  },
+  {
+   "i": 24,
+   "t": 348.312,
+   "id": "g:biz-105",
+   "mr": "माझं खाते",
+   "hi": "मेरा खाता",
+   "en": "my account",
+   "type": "sentence",
+   "seconds": 14.37,
+   "beats": {
+    "i": 24,
+    "start": 348.312,
+    "listen": 0.5,
+    "gloss": 2.916,
+    "turn": 5.178,
+    "shadow": 8.326,
+    "turn2": 10.522,
+    "reveal": 13.07,
+    "seconds": 14.37
+   }
+  },
+  {
+   "i": 25,
+   "t": 362.682,
+   "id": "g:biz-106",
+   "mr": "पैसे काढ",
+   "hi": "पैसे निकालो",
+   "en": "withdraw money",
+   "type": "sentence",
+   "seconds": 14.322,
+   "beats": {
+    "i": 25,
+    "start": 362.682,
+    "listen": 0.5,
+    "gloss": 2.748,
+    "turn": 5.178,
+    "shadow": 8.314,
+    "turn2": 10.486,
+    "reveal": 13.022,
+    "seconds": 14.322
+   }
+  },
+  {
+   "i": 26,
+   "t": 377.004,
+   "id": "g:biz-107",
+   "mr": "पैसे टाक",
+   "hi": "पैसे डालो",
+   "en": "put money in",
+   "type": "sentence",
+   "seconds": 14.178,
+   "beats": {
+    "i": 26,
+    "start": 377.004,
+    "listen": 0.5,
+    "gloss": 2.724,
+    "turn": 5.034,
+    "shadow": 8.17,
+    "turn2": 10.342,
+    "reveal": 12.878,
+    "seconds": 14.178
+   }
+  },
+  {
+   "i": 27,
+   "t": 391.182,
+   "id": "g:biz-108",
+   "mr": "महिन्याचा खर्च",
+   "hi": "महीने का खर्च",
+   "en": "monthly expense",
+   "type": "sentence",
+   "seconds": 15.162,
+   "beats": {
+    "i": 27,
+    "start": 391.182,
+    "listen": 0.5,
+    "gloss": 3.156,
+    "turn": 5.586,
+    "shadow": 8.83,
+    "turn2": 11.218,
+    "reveal": 13.862,
+    "seconds": 15.162
+   }
+  },
+  {
+   "i": 28,
+   "t": 406.344,
+   "id": "g:biz-109",
+   "mr": "खात्यात पैसे आहेत का?",
+   "hi": "खाते में पैसे हैं?",
+   "en": "is there money in the account?",
+   "type": "sentence",
+   "seconds": 16.938,
+   "beats": {
+    "i": 28,
+    "start": 406.344,
+    "listen": 0.5,
+    "gloss": 3.732,
+    "turn": 6.306,
+    "shadow": 9.814,
+    "turn2": 12.73,
+    "reveal": 15.638,
+    "seconds": 16.938
+   }
+  },
+  {
+   "i": 29,
+   "t": 423.282,
+   "id": "g:biz-110",
+   "mr": "व्याज किती?",
+   "hi": "ब्याज कितना?",
+   "en": "how much interest?",
+   "type": "sentence",
+   "seconds": 14.37,
+   "beats": {
+    "i": 29,
+    "start": 423.282,
+    "listen": 0.5,
+    "gloss": 2.916,
+    "turn": 5.178,
+    "shadow": 8.326,
+    "turn2": 10.522,
+    "reveal": 13.07,
+    "seconds": 14.37
+   }
+  },
+  {
+   "i": 30,
+   "t": 437.652,
+   "id": "g:biz-111",
+   "mr": "कर्ज किती?",
+   "hi": "क़र्ज़ कितना?",
+   "en": "how much is the loan?",
+   "type": "sentence",
+   "seconds": 14.346,
+   "beats": {
+    "i": 30,
+    "start": 437.652,
+    "listen": 0.5,
+    "gloss": 2.82,
+    "turn": 5.202,
+    "shadow": 8.338,
+    "turn2": 10.51,
+    "reveal": 13.046,
+    "seconds": 14.346
+   }
+  },
+  {
+   "i": 31,
+   "t": 451.998,
+   "id": "g:biz-112",
+   "mr": "मला कर्ज हवं",
+   "hi": "मुझे क़र्ज़ चाहिए",
+   "en": "I need a loan",
+   "type": "sentence",
+   "seconds": 15.618,
+   "beats": {
+    "i": 31,
+    "start": 451.998,
+    "listen": 0.5,
+    "gloss": 3.156,
+    "turn": 5.994,
+    "shadow": 9.25,
+    "turn2": 11.662,
+    "reveal": 14.318,
+    "seconds": 15.618
+   }
+  },
+  {
+   "i": 32,
+   "t": 467.616,
+   "id": "g:biz-113",
+   "mr": "बचत कशी करावी?",
+   "hi": "बचत कैसे करें?",
+   "en": "how do I save?",
+   "type": "sentence",
+   "seconds": 15.978,
+   "beats": {
+    "i": 32,
+    "start": 467.616,
+    "listen": 0.5,
+    "gloss": 3.372,
+    "turn": 5.97,
+    "shadow": 9.322,
+    "turn2": 11.926,
+    "reveal": 14.678,
+    "seconds": 15.978
+   }
+  },
+  {
+   "i": 33,
+   "t": 483.594,
+   "id": "g:biz-114",
+   "mr": "नफा झाला",
+   "hi": "लाभ हुआ",
+   "en": "a profit was made",
+   "type": "sentence",
+   "seconds": 14.178,
+   "beats": {
+    "i": 33,
+    "start": 483.594,
+    "listen": 0.5,
+    "gloss": 2.868,
+    "turn": 5.034,
+    "shadow": 8.17,
+    "turn2": 10.342,
+    "reveal": 12.878,
+    "seconds": 14.178
+   }
+  },
+  {
+   "i": 34,
+   "t": 497.772,
+   "id": "g:biz-115",
+   "mr": "तोटा झाला",
+   "hi": "नुकसान हुआ",
+   "en": "a loss was made",
+   "type": "sentence",
+   "seconds": 14.346,
+   "beats": {
+    "i": 34,
+    "start": 497.772,
+    "listen": 0.5,
+    "gloss": 2.796,
+    "turn": 5.202,
+    "shadow": 8.338,
+    "turn2": 10.51,
+    "reveal": 13.046,
+    "seconds": 14.346
+   }
+  },
+  {
+   "i": 35,
+   "t": 512.118,
+   "id": "g:biz-116",
+   "mr": "बिल द्या",
+   "hi": "बिल दो",
+   "en": "give the bill",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 35,
+    "start": 512.118,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 36,
+   "t": 525.936,
+   "id": "g:biz-117",
+   "mr": "पावती द्या",
+   "hi": "रसीद दो",
+   "en": "give the receipt",
+   "type": "sentence",
+   "seconds": 14.106,
+   "beats": {
+    "i": 36,
+    "start": 525.936,
+    "listen": 0.5,
+    "gloss": 2.748,
+    "turn": 4.962,
+    "shadow": 8.098,
+    "turn2": 10.27,
+    "reveal": 12.806,
+    "seconds": 14.106
+   }
+  },
+  {
+   "i": 37,
+   "t": 540.042,
+   "id": "g:biz-118",
+   "mr": "कर भरा",
+   "hi": "कर भरो",
+   "en": "pay the tax",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 37,
+    "start": 540.042,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 38,
+   "t": 553.86,
+   "id": "g:biz-119",
+   "mr": "पगार मिळाला",
+   "hi": "तनख्वाह मिली",
+   "en": "the salary arrived",
+   "type": "sentence",
+   "seconds": 14.418,
+   "beats": {
+    "i": 38,
+    "start": 553.86,
+    "listen": 0.5,
+    "gloss": 2.916,
+    "turn": 5.226,
+    "shadow": 8.374,
+    "turn2": 10.57,
+    "reveal": 13.118,
+    "seconds": 14.418
+   }
+  },
+  {
+   "i": 39,
+   "t": 568.278,
+   "id": "g:biz-120",
+   "mr": "खर्च कमी करा",
+   "hi": "खर्च कम करें",
+   "en": "cut the expense",
+   "type": "sentence",
+   "seconds": 15.09,
+   "beats": {
+    "i": 39,
+    "start": 568.278,
+    "listen": 0.5,
+    "gloss": 3.108,
+    "turn": 5.562,
+    "shadow": 8.794,
+    "turn2": 11.158,
+    "reveal": 13.79,
+    "seconds": 15.09
+   }
+  }
+ ]
+}

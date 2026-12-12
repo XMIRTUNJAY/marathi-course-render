@@ -1,0 +1,1072 @@
+{
+ "schema": 2,
+ "deck": "S2L13-D2",
+ "theme": "Meetings & Communication",
+ "lesson": "S2L13",
+ "themed": true,
+ "cards": 40,
+ "seconds": 625.536,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\AppData\\Local\\Temp\\opencode\\course-work\\S2L13-D2\\hf",
+ "pack": "marathi",
+ "layout": "wide",
+ "blocks": [
+  {
+   "id": "intro",
+   "start": 0.0,
+   "seconds": 15
+  },
+  {
+   "id": "c000",
+   "start": 15.0,
+   "seconds": 13.89
+  },
+  {
+   "id": "c001",
+   "start": 28.89,
+   "seconds": 14.058
+  },
+  {
+   "id": "c002",
+   "start": 42.948,
+   "seconds": 13.866
+  },
+  {
+   "id": "c003",
+   "start": 56.814,
+   "seconds": 13.914
+  },
+  {
+   "id": "c004",
+   "start": 70.728,
+   "seconds": 14.13
+  },
+  {
+   "id": "c005",
+   "start": 84.858,
+   "seconds": 13.818
+  },
+  {
+   "id": "c006",
+   "start": 98.676,
+   "seconds": 14.106
+  },
+  {
+   "id": "c007",
+   "start": 112.782,
+   "seconds": 13.866
+  },
+  {
+   "id": "c008",
+   "start": 126.648,
+   "seconds": 13.89
+  },
+  {
+   "id": "c009",
+   "start": 140.538,
+   "seconds": 13.962
+  },
+  {
+   "id": "c010",
+   "start": 154.5,
+   "seconds": 13.818
+  },
+  {
+   "id": "c011",
+   "start": 168.318,
+   "seconds": 13.818
+  },
+  {
+   "id": "c012",
+   "start": 182.136,
+   "seconds": 13.938
+  },
+  {
+   "id": "c013",
+   "start": 196.074,
+   "seconds": 13.818
+  },
+  {
+   "id": "c014",
+   "start": 209.892,
+   "seconds": 13.818
+  },
+  {
+   "id": "c015",
+   "start": 223.71,
+   "seconds": 13.818
+  },
+  {
+   "id": "c016",
+   "start": 237.528,
+   "seconds": 14.106
+  },
+  {
+   "id": "c017",
+   "start": 251.634,
+   "seconds": 13.818
+  },
+  {
+   "id": "c018",
+   "start": 265.452,
+   "seconds": 13.89
+  },
+  {
+   "id": "c019",
+   "start": 279.342,
+   "seconds": 13.818
+  },
+  {
+   "id": "c020",
+   "start": 293.16,
+   "seconds": 13.818
+  },
+  {
+   "id": "c021",
+   "start": 306.978,
+   "seconds": 13.818
+  },
+  {
+   "id": "c022",
+   "start": 320.796,
+   "seconds": 13.818
+  },
+  {
+   "id": "c023",
+   "start": 334.614,
+   "seconds": 13.89
+  },
+  {
+   "id": "c024",
+   "start": 348.504,
+   "seconds": 14.058
+  },
+  {
+   "id": "c025",
+   "start": 362.562,
+   "seconds": 13.938
+  },
+  {
+   "id": "c026",
+   "start": 376.5,
+   "seconds": 15.762
+  },
+  {
+   "id": "c027",
+   "start": 392.262,
+   "seconds": 16.41
+  },
+  {
+   "id": "c028",
+   "start": 408.672,
+   "seconds": 16.194
+  },
+  {
+   "id": "c029",
+   "start": 424.866,
+   "seconds": 15.498
+  },
+  {
+   "id": "c030",
+   "start": 440.364,
+   "seconds": 14.322
+  },
+  {
+   "id": "c031",
+   "start": 454.686,
+   "seconds": 15.978
+  },
+  {
+   "id": "c032",
+   "start": 470.664,
+   "seconds": 15.354
+  },
+  {
+   "id": "c033",
+   "start": 486.018,
+   "seconds": 15.906
+  },
+  {
+   "id": "c034",
+   "start": 501.924,
+   "seconds": 16.29
+  },
+  {
+   "id": "c035",
+   "start": 518.214,
+   "seconds": 15.474
+  },
+  {
+   "id": "c036",
+   "start": 533.688,
+   "seconds": 14.946
+  },
+  {
+   "id": "c037",
+   "start": 548.634,
+   "seconds": 15.858
+  },
+  {
+   "id": "c038",
+   "start": 564.492,
+   "seconds": 16.65
+  },
+  {
+   "id": "c039",
+   "start": 581.142,
+   "seconds": 14.394
+  },
+  {
+   "id": "recap",
+   "start": 595.536,
+   "seconds": 15.0
+  },
+  {
+   "id": "cta",
+   "start": 610.536,
+   "seconds": 15.0
+  }
+ ],
+ "timeline": [
+  {
+   "i": 0,
+   "t": 15.0,
+   "id": "g:biz-041",
+   "mr": "बैठक",
+   "hi": "बैठक",
+   "en": "meeting",
+   "type": "sentence",
+   "seconds": 13.89,
+   "beats": {
+    "i": 0,
+    "start": 15.0,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.746,
+    "shadow": 7.882,
+    "turn2": 10.054,
+    "reveal": 12.59,
+    "seconds": 13.89
+   }
+  },
+  {
+   "i": 1,
+   "t": 28.89,
+   "id": "g:biz-042",
+   "mr": "कार्यक्रम",
+   "hi": "कार्यसूची",
+   "en": "agenda",
+   "type": "sentence",
+   "seconds": 14.058,
+   "beats": {
+    "i": 1,
+    "start": 28.89,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.914,
+    "shadow": 8.05,
+    "turn2": 10.222,
+    "reveal": 12.758,
+    "seconds": 14.058
+   }
+  },
+  {
+   "i": 2,
+   "t": 42.948,
+   "id": "g:biz-043",
+   "mr": "मसुदा",
+   "hi": "मसौदा",
+   "en": "draft",
+   "type": "sentence",
+   "seconds": 13.866,
+   "beats": {
+    "i": 2,
+    "start": 42.948,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.722,
+    "shadow": 7.858,
+    "turn2": 10.03,
+    "reveal": 12.566,
+    "seconds": 13.866
+   }
+  },
+  {
+   "i": 3,
+   "t": 56.814,
+   "id": "g:biz-044",
+   "mr": "प्रस्ताव",
+   "hi": "प्रस्ताव",
+   "en": "proposal",
+   "type": "sentence",
+   "seconds": 13.914,
+   "beats": {
+    "i": 3,
+    "start": 56.814,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.77,
+    "shadow": 7.906,
+    "turn2": 10.078,
+    "reveal": 12.614,
+    "seconds": 13.914
+   }
+  },
+  {
+   "i": 4,
+   "t": 70.728,
+   "id": "g:biz-045",
+   "mr": "मंजूर",
+   "hi": "स्वीकृत",
+   "en": "approved",
+   "type": "sentence",
+   "seconds": 14.13,
+   "beats": {
+    "i": 4,
+    "start": 70.728,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.986,
+    "shadow": 8.122,
+    "turn2": 10.294,
+    "reveal": 12.83,
+    "seconds": 14.13
+   }
+  },
+  {
+   "i": 5,
+   "t": 84.858,
+   "id": "g:biz-046",
+   "mr": "निर्णय",
+   "hi": "निर्णय",
+   "en": "decision",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 5,
+    "start": 84.858,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 6,
+   "t": 98.676,
+   "id": "g:biz-047",
+   "mr": "कार्यवाही",
+   "hi": "कार्यवाही",
+   "en": "procedure",
+   "type": "sentence",
+   "seconds": 14.106,
+   "beats": {
+    "i": 6,
+    "start": 98.676,
+    "listen": 0.5,
+    "gloss": 2.772,
+    "turn": 4.962,
+    "shadow": 8.098,
+    "turn2": 10.27,
+    "reveal": 12.806,
+    "seconds": 14.106
+   }
+  },
+  {
+   "i": 7,
+   "t": 112.782,
+   "id": "g:biz-048",
+   "mr": "घोषणा",
+   "hi": "घोषणा",
+   "en": "announcement",
+   "type": "sentence",
+   "seconds": 13.866,
+   "beats": {
+    "i": 7,
+    "start": 112.782,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.722,
+    "shadow": 7.858,
+    "turn2": 10.03,
+    "reveal": 12.566,
+    "seconds": 13.866
+   }
+  },
+  {
+   "i": 8,
+   "t": 126.648,
+   "id": "g:biz-049",
+   "mr": "अहवाल",
+   "hi": "रिपोर्ट",
+   "en": "report",
+   "type": "sentence",
+   "seconds": 13.89,
+   "beats": {
+    "i": 8,
+    "start": 126.648,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.746,
+    "shadow": 7.882,
+    "turn2": 10.054,
+    "reveal": 12.59,
+    "seconds": 13.89
+   }
+  },
+  {
+   "i": 9,
+   "t": 140.538,
+   "id": "g:biz-050",
+   "mr": "आकडेवारी",
+   "hi": "आँकड़े",
+   "en": "figures, statistics",
+   "type": "sentence",
+   "seconds": 13.962,
+   "beats": {
+    "i": 9,
+    "start": 140.538,
+    "listen": 0.5,
+    "gloss": 2.796,
+    "turn": 4.818,
+    "shadow": 7.954,
+    "turn2": 10.126,
+    "reveal": 12.662,
+    "seconds": 13.962
+   }
+  },
+  {
+   "i": 10,
+   "t": 154.5,
+   "id": "g:biz-051",
+   "mr": "मेल",
+   "hi": "ईमेल",
+   "en": "email",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 10,
+    "start": 154.5,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 11,
+   "t": 168.318,
+   "id": "g:biz-052",
+   "mr": "पत्र",
+   "hi": "पत्र",
+   "en": "letter",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 11,
+    "start": 168.318,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 12,
+   "t": 182.136,
+   "id": "g:biz-053",
+   "mr": "संदेश",
+   "hi": "संदेश",
+   "en": "message",
+   "type": "sentence",
+   "seconds": 13.938,
+   "beats": {
+    "i": 12,
+    "start": 182.136,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.794,
+    "shadow": 7.93,
+    "turn2": 10.102,
+    "reveal": 12.638,
+    "seconds": 13.938
+   }
+  },
+  {
+   "i": 13,
+   "t": 196.074,
+   "id": "g:biz-054",
+   "mr": "फोन",
+   "hi": "फोन",
+   "en": "phone",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 13,
+    "start": 196.074,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 14,
+   "t": 209.892,
+   "id": "g:biz-055",
+   "mr": "पाठव",
+   "hi": "भेजो",
+   "en": "send",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 14,
+    "start": 209.892,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 15,
+   "t": 223.71,
+   "id": "g:biz-056",
+   "mr": "मिळालं",
+   "hi": "मिला",
+   "en": "received",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 15,
+    "start": 223.71,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 16,
+   "t": 237.528,
+   "id": "g:biz-057",
+   "mr": "उत्तर दे",
+   "hi": "जवाब दो",
+   "en": "reply",
+   "type": "sentence",
+   "seconds": 14.106,
+   "beats": {
+    "i": 16,
+    "start": 237.528,
+    "listen": 0.5,
+    "gloss": 2.7,
+    "turn": 4.962,
+    "shadow": 8.098,
+    "turn2": 10.27,
+    "reveal": 12.806,
+    "seconds": 14.106
+   }
+  },
+  {
+   "i": 17,
+   "t": 251.634,
+   "id": "g:biz-058",
+   "mr": "कृपया",
+   "hi": "कृपया",
+   "en": "please",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 17,
+    "start": 251.634,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 18,
+   "t": 265.452,
+   "id": "g:biz-059",
+   "mr": "विनंती",
+   "hi": "विनती",
+   "en": "request",
+   "type": "sentence",
+   "seconds": 13.89,
+   "beats": {
+    "i": 18,
+    "start": 265.452,
+    "listen": 0.5,
+    "gloss": 2.724,
+    "turn": 4.746,
+    "shadow": 7.882,
+    "turn2": 10.054,
+    "reveal": 12.59,
+    "seconds": 13.89
+   }
+  },
+  {
+   "i": 19,
+   "t": 279.342,
+   "id": "g:biz-060",
+   "mr": "क्षमा",
+   "hi": "क्षमा",
+   "en": "apologies",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 19,
+    "start": 279.342,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 20,
+   "t": 293.16,
+   "id": "g:biz-061",
+   "mr": "प्रश्न",
+   "hi": "प्रश्न",
+   "en": "question",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 20,
+    "start": 293.16,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 21,
+   "t": 306.978,
+   "id": "g:biz-062",
+   "mr": "शंका",
+   "hi": "शंका",
+   "en": "doubt",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 21,
+    "start": 306.978,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 22,
+   "t": 320.796,
+   "id": "g:biz-063",
+   "mr": "तपास",
+   "hi": "जाँच",
+   "en": "check",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 22,
+    "start": 320.796,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 23,
+   "t": 334.614,
+   "id": "g:biz-064",
+   "mr": "प्रतीक्षा",
+   "hi": "प्रतीक्षा",
+   "en": "wait",
+   "type": "sentence",
+   "seconds": 13.89,
+   "beats": {
+    "i": 23,
+    "start": 334.614,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.746,
+    "shadow": 7.882,
+    "turn2": 10.054,
+    "reveal": 12.59,
+    "seconds": 13.89
+   }
+  },
+  {
+   "i": 24,
+   "t": 348.504,
+   "id": "g:biz-065",
+   "mr": "अधिकृत",
+   "hi": "आधिकारिक",
+   "en": "official",
+   "type": "sentence",
+   "seconds": 14.058,
+   "beats": {
+    "i": 24,
+    "start": 348.504,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.914,
+    "shadow": 8.05,
+    "turn2": 10.222,
+    "reveal": 12.758,
+    "seconds": 14.058
+   }
+  },
+  {
+   "i": 25,
+   "t": 362.562,
+   "id": "g:biz-066",
+   "mr": "माहिती",
+   "hi": "जानकारी",
+   "en": "information",
+   "type": "sentence",
+   "seconds": 13.938,
+   "beats": {
+    "i": 25,
+    "start": 362.562,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.794,
+    "shadow": 7.93,
+    "turn2": 10.102,
+    "reveal": 12.638,
+    "seconds": 13.938
+   }
+  },
+  {
+   "i": 26,
+   "t": 376.5,
+   "id": "g:biz-067",
+   "mr": "बैठक सुरू झाली",
+   "hi": "बैठक शुरू हुई",
+   "en": "the meeting has started",
+   "type": "sentence",
+   "seconds": 15.762,
+   "beats": {
+    "i": 26,
+    "start": 376.5,
+    "listen": 0.5,
+    "gloss": 3.324,
+    "turn": 5.898,
+    "shadow": 9.214,
+    "turn2": 11.746,
+    "reveal": 14.462,
+    "seconds": 15.762
+   }
+  },
+  {
+   "i": 27,
+   "t": 392.262,
+   "id": "g:biz-068",
+   "mr": "मी मेल पाठवतो",
+   "hi": "मैं ईमेल भेजता हूँ",
+   "en": "I send the email",
+   "type": "sentence",
+   "seconds": 16.41,
+   "beats": {
+    "i": 27,
+    "start": 392.262,
+    "listen": 0.5,
+    "gloss": 3.324,
+    "turn": 6.546,
+    "shadow": 9.862,
+    "turn2": 12.394,
+    "reveal": 15.11,
+    "seconds": 16.41
+   }
+  },
+  {
+   "i": 28,
+   "t": 408.672,
+   "id": "g:biz-069",
+   "mr": "आपला मेल तपासा",
+   "hi": "अपना ईमेल जाँचें",
+   "en": "check your email",
+   "type": "sentence",
+   "seconds": 16.194,
+   "beats": {
+    "i": 28,
+    "start": 408.672,
+    "listen": 0.5,
+    "gloss": 3.348,
+    "turn": 6.234,
+    "shadow": 9.574,
+    "turn2": 12.154,
+    "reveal": 14.894,
+    "seconds": 16.194
+   }
+  },
+  {
+   "i": 29,
+   "t": 424.866,
+   "id": "g:biz-070",
+   "mr": "मंजूर झाले का?",
+   "hi": "क्या स्वीकृत हुआ?",
+   "en": "is it approved?",
+   "type": "sentence",
+   "seconds": 15.498,
+   "beats": {
+    "i": 29,
+    "start": 424.866,
+    "listen": 0.5,
+    "gloss": 3.228,
+    "turn": 5.778,
+    "shadow": 9.058,
+    "turn2": 11.518,
+    "reveal": 14.198,
+    "seconds": 15.498
+   }
+  },
+  {
+   "i": 30,
+   "t": 440.364,
+   "id": "g:biz-071",
+   "mr": "निर्णय झाला",
+   "hi": "निर्णय हुआ",
+   "en": "the decision is made",
+   "type": "sentence",
+   "seconds": 14.322,
+   "beats": {
+    "i": 30,
+    "start": 440.364,
+    "listen": 0.5,
+    "gloss": 2.916,
+    "turn": 5.13,
+    "shadow": 8.278,
+    "turn2": 10.474,
+    "reveal": 13.022,
+    "seconds": 14.322
+   }
+  },
+  {
+   "i": 31,
+   "t": 454.686,
+   "id": "g:biz-072",
+   "mr": "कार्यक्रम काय आहे?",
+   "hi": "कार्यसूची क्या है?",
+   "en": "what is the agenda?",
+   "type": "sentence",
+   "seconds": 15.978,
+   "beats": {
+    "i": 31,
+    "start": 454.686,
+    "listen": 0.5,
+    "gloss": 3.348,
+    "turn": 6.066,
+    "shadow": 9.394,
+    "turn2": 11.95,
+    "reveal": 14.678,
+    "seconds": 15.978
+   }
+  },
+  {
+   "i": 32,
+   "t": 470.664,
+   "id": "g:biz-073",
+   "mr": "मसुदा पाठवला",
+   "hi": "मसौदा भेजा",
+   "en": "I sent the draft",
+   "type": "sentence",
+   "seconds": 15.354,
+   "beats": {
+    "i": 32,
+    "start": 470.664,
+    "listen": 0.5,
+    "gloss": 3.18,
+    "turn": 5.682,
+    "shadow": 8.95,
+    "turn2": 11.386,
+    "reveal": 14.054,
+    "seconds": 15.354
+   }
+  },
+  {
+   "i": 33,
+   "t": 486.018,
+   "id": "g:biz-074",
+   "mr": "मला उत्तर मिळाले",
+   "hi": "मुझे जवाब मिला",
+   "en": "I got a reply",
+   "type": "sentence",
+   "seconds": 15.906,
+   "beats": {
+    "i": 33,
+    "start": 486.018,
+    "listen": 0.5,
+    "gloss": 3.348,
+    "turn": 5.994,
+    "shadow": 9.322,
+    "turn2": 11.878,
+    "reveal": 14.606,
+    "seconds": 15.906
+   }
+  },
+  {
+   "i": 34,
+   "t": 501.924,
+   "id": "g:biz-075",
+   "mr": "पत्रात सही करा",
+   "hi": "पत्र पर हस्ताक्षर करें",
+   "en": "sign the letter",
+   "type": "sentence",
+   "seconds": 16.29,
+   "beats": {
+    "i": 34,
+    "start": 501.924,
+    "listen": 0.5,
+    "gloss": 3.252,
+    "turn": 6.522,
+    "shadow": 9.814,
+    "turn2": 12.298,
+    "reveal": 14.99,
+    "seconds": 16.29
+   }
+  },
+  {
+   "i": 35,
+   "t": 518.214,
+   "id": "g:biz-076",
+   "mr": "फोनवर बोलतो",
+   "hi": "फोन पर बोलता हूँ",
+   "en": "I speak on the phone",
+   "type": "sentence",
+   "seconds": 15.474,
+   "beats": {
+    "i": 35,
+    "start": 518.214,
+    "listen": 0.5,
+    "gloss": 3.036,
+    "turn": 6.09,
+    "shadow": 9.286,
+    "turn2": 11.578,
+    "reveal": 14.174,
+    "seconds": 15.474
+   }
+  },
+  {
+   "i": 36,
+   "t": 533.688,
+   "id": "g:biz-077",
+   "mr": "पुढे कळवतो",
+   "hi": "आगे बताता हूँ",
+   "en": "I will let you know later",
+   "type": "sentence",
+   "seconds": 14.946,
+   "beats": {
+    "i": 36,
+    "start": 533.688,
+    "listen": 0.5,
+    "gloss": 2.94,
+    "turn": 5.706,
+    "shadow": 8.866,
+    "turn2": 11.086,
+    "reveal": 13.646,
+    "seconds": 14.946
+   }
+  },
+  {
+   "i": 37,
+   "t": 548.634,
+   "id": "g:biz-078",
+   "mr": "मेल पुन्हा पाठवा",
+   "hi": "ईमेल फिर भेजें",
+   "en": "send the email again",
+   "type": "sentence",
+   "seconds": 15.858,
+   "beats": {
+    "i": 37,
+    "start": 548.634,
+    "listen": 0.5,
+    "gloss": 3.324,
+    "turn": 5.946,
+    "shadow": 9.274,
+    "turn2": 11.83,
+    "reveal": 14.558,
+    "seconds": 15.858
+   }
+  },
+  {
+   "i": 38,
+   "t": 564.492,
+   "id": "g:biz-079",
+   "mr": "मी बैठकेत बोलतो",
+   "hi": "मैं बैठक में बोलता हूँ",
+   "en": "I speak in the meeting",
+   "type": "sentence",
+   "seconds": 16.65,
+   "beats": {
+    "i": 38,
+    "start": 564.492,
+    "listen": 0.5,
+    "gloss": 3.42,
+    "turn": 6.594,
+    "shadow": 9.958,
+    "turn2": 12.586,
+    "reveal": 15.35,
+    "seconds": 16.65
+   }
+  },
+  {
+   "i": 39,
+   "t": 581.142,
+   "id": "g:biz-080",
+   "mr": "कृपया कळवा",
+   "hi": "कृपया बताएँ",
+   "en": "please tell me",
+   "type": "sentence",
+   "seconds": 14.394,
+   "beats": {
+    "i": 39,
+    "start": 581.142,
+    "listen": 0.5,
+    "gloss": 2.892,
+    "turn": 5.25,
+    "shadow": 8.386,
+    "turn2": 10.558,
+    "reveal": 13.094,
+    "seconds": 14.394
+   }
+  }
+ ]
+}
