@@ -1,0 +1,1072 @@
+{
+ "schema": 2,
+ "deck": "S2L13-D4",
+ "theme": "Contracts, Prices & Terms",
+ "lesson": "S2L13",
+ "themed": true,
+ "cards": 40,
+ "seconds": 616.176,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\dhyana_research\\bol_marathi_engine\\longform\\course\\S2L13-D4\\hf",
+ "pack": "marathi",
+ "layout": "centre",
+ "blocks": [
+  {
+   "id": "intro",
+   "start": 0.0,
+   "seconds": 15
+  },
+  {
+   "id": "c000",
+   "start": 15.0,
+   "seconds": 13.818
+  },
+  {
+   "id": "c001",
+   "start": 28.818,
+   "seconds": 13.818
+  },
+  {
+   "id": "c002",
+   "start": 42.636,
+   "seconds": 13.818
+  },
+  {
+   "id": "c003",
+   "start": 56.454,
+   "seconds": 14.394
+  },
+  {
+   "id": "c004",
+   "start": 70.848,
+   "seconds": 14.01
+  },
+  {
+   "id": "c005",
+   "start": 84.858,
+   "seconds": 14.01
+  },
+  {
+   "id": "c006",
+   "start": 98.868,
+   "seconds": 13.818
+  },
+  {
+   "id": "c007",
+   "start": 112.686,
+   "seconds": 13.818
+  },
+  {
+   "id": "c008",
+   "start": 126.504,
+   "seconds": 13.842
+  },
+  {
+   "id": "c009",
+   "start": 140.346,
+   "seconds": 13.842
+  },
+  {
+   "id": "c010",
+   "start": 154.188,
+   "seconds": 13.938
+  },
+  {
+   "id": "c011",
+   "start": 168.126,
+   "seconds": 13.818
+  },
+  {
+   "id": "c012",
+   "start": 181.944,
+   "seconds": 13.89
+  },
+  {
+   "id": "c013",
+   "start": 195.834,
+   "seconds": 13.842
+  },
+  {
+   "id": "c014",
+   "start": 209.676,
+   "seconds": 14.418
+  },
+  {
+   "id": "c015",
+   "start": 224.094,
+   "seconds": 13.818
+  },
+  {
+   "id": "c016",
+   "start": 237.912,
+   "seconds": 13.962
+  },
+  {
+   "id": "c017",
+   "start": 251.874,
+   "seconds": 13.818
+  },
+  {
+   "id": "c018",
+   "start": 265.692,
+   "seconds": 13.866
+  },
+  {
+   "id": "c019",
+   "start": 279.558,
+   "seconds": 13.866
+  },
+  {
+   "id": "c020",
+   "start": 293.424,
+   "seconds": 13.818
+  },
+  {
+   "id": "c021",
+   "start": 307.242,
+   "seconds": 13.818
+  },
+  {
+   "id": "c022",
+   "start": 321.06,
+   "seconds": 13.818
+  },
+  {
+   "id": "c023",
+   "start": 334.878,
+   "seconds": 15.21
+  },
+  {
+   "id": "c024",
+   "start": 350.088,
+   "seconds": 14.082
+  },
+  {
+   "id": "c025",
+   "start": 364.17,
+   "seconds": 13.842
+  },
+  {
+   "id": "c026",
+   "start": 378.012,
+   "seconds": 14.01
+  },
+  {
+   "id": "c027",
+   "start": 392.022,
+   "seconds": 16.434
+  },
+  {
+   "id": "c028",
+   "start": 408.456,
+   "seconds": 15.81
+  },
+  {
+   "id": "c029",
+   "start": 424.266,
+   "seconds": 15.546
+  },
+  {
+   "id": "c030",
+   "start": 439.812,
+   "seconds": 14.562
+  },
+  {
+   "id": "c031",
+   "start": 454.374,
+   "seconds": 14.922
+  },
+  {
+   "id": "c032",
+   "start": 469.296,
+   "seconds": 14.682
+  },
+  {
+   "id": "c033",
+   "start": 483.978,
+   "seconds": 15.114
+  },
+  {
+   "id": "c034",
+   "start": 499.092,
+   "seconds": 14.826
+  },
+  {
+   "id": "c035",
+   "start": 513.918,
+   "seconds": 14.658
+  },
+  {
+   "id": "c036",
+   "start": 528.576,
+   "seconds": 14.85
+  },
+  {
+   "id": "c037",
+   "start": 543.426,
+   "seconds": 14.058
+  },
+  {
+   "id": "c038",
+   "start": 557.484,
+   "seconds": 14.874
+  },
+  {
+   "id": "c039",
+   "start": 572.358,
+   "seconds": 13.818
+  },
+  {
+   "id": "recap",
+   "start": 586.176,
+   "seconds": 15.0
+  },
+  {
+   "id": "cta",
+   "start": 601.176,
+   "seconds": 15.0
+  }
+ ],
+ "timeline": [
+  {
+   "i": 0,
+   "t": 15.0,
+   "id": "g:biz-121",
+   "mr": "करार",
+   "hi": "अनुबंध",
+   "en": "contract",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 0,
+    "start": 15.0,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 1,
+   "t": 28.818,
+   "id": "g:biz-122",
+   "mr": "अट",
+   "hi": "शर्त",
+   "en": "condition",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 1,
+    "start": 28.818,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 2,
+   "t": 42.636,
+   "id": "g:biz-123",
+   "mr": "अटी",
+   "hi": "शर्तें",
+   "en": "conditions",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 2,
+    "start": 42.636,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 3,
+   "t": 56.454,
+   "id": "g:biz-124",
+   "mr": "दस्तऐवज",
+   "hi": "दस्तावेज़",
+   "en": "document",
+   "type": "sentence",
+   "seconds": 14.394,
+   "beats": {
+    "i": 3,
+    "start": 56.454,
+    "listen": 0.5,
+    "gloss": 2.844,
+    "turn": 5.25,
+    "shadow": 8.386,
+    "turn2": 10.558,
+    "reveal": 13.094,
+    "seconds": 14.394
+   }
+  },
+  {
+   "i": 4,
+   "t": 70.848,
+   "id": "g:biz-125",
+   "mr": "कागदपत्र",
+   "hi": "कागज़",
+   "en": "paper",
+   "type": "sentence",
+   "seconds": 14.01,
+   "beats": {
+    "i": 4,
+    "start": 70.848,
+    "listen": 0.5,
+    "gloss": 2.844,
+    "turn": 4.866,
+    "shadow": 8.002,
+    "turn2": 10.174,
+    "reveal": 12.71,
+    "seconds": 14.01
+   }
+  },
+  {
+   "i": 5,
+   "t": 84.858,
+   "id": "g:biz-126",
+   "mr": "सही",
+   "hi": "हस्ताक्षर",
+   "en": "signature",
+   "type": "sentence",
+   "seconds": 14.01,
+   "beats": {
+    "i": 5,
+    "start": 84.858,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.866,
+    "shadow": 8.002,
+    "turn2": 10.174,
+    "reveal": 12.71,
+    "seconds": 14.01
+   }
+  },
+  {
+   "i": 6,
+   "t": 98.868,
+   "id": "g:biz-127",
+   "mr": "मुदत",
+   "hi": "अवधि",
+   "en": "term, period",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 6,
+    "start": 98.868,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 7,
+   "t": 112.686,
+   "id": "g:biz-128",
+   "mr": "सुरू",
+   "hi": "शुरू",
+   "en": "start",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 7,
+    "start": 112.686,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 8,
+   "t": 126.504,
+   "id": "g:biz-129",
+   "mr": "समाप्त",
+   "hi": "समाप्त",
+   "en": "end",
+   "type": "sentence",
+   "seconds": 13.842,
+   "beats": {
+    "i": 8,
+    "start": 126.504,
+    "listen": 0.5,
+    "gloss": 2.676,
+    "turn": 4.698,
+    "shadow": 7.834,
+    "turn2": 10.006,
+    "reveal": 12.542,
+    "seconds": 13.842
+   }
+  },
+  {
+   "i": 9,
+   "t": 140.346,
+   "id": "g:biz-130",
+   "mr": "सौदा",
+   "hi": "सौदा",
+   "en": "deal",
+   "type": "sentence",
+   "seconds": 13.842,
+   "beats": {
+    "i": 9,
+    "start": 140.346,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.698,
+    "shadow": 7.834,
+    "turn2": 10.006,
+    "reveal": 12.542,
+    "seconds": 13.842
+   }
+  },
+  {
+   "i": 10,
+   "t": 154.188,
+   "id": "g:biz-131",
+   "mr": "मोलभाव",
+   "hi": "मोल-भाव",
+   "en": "negotiation",
+   "type": "sentence",
+   "seconds": 13.938,
+   "beats": {
+    "i": 10,
+    "start": 154.188,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.794,
+    "shadow": 7.93,
+    "turn2": 10.102,
+    "reveal": 12.638,
+    "seconds": 13.938
+   }
+  },
+  {
+   "i": 11,
+   "t": 168.126,
+   "id": "g:biz-132",
+   "mr": "सूट",
+   "hi": "छूट",
+   "en": "discount",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 11,
+    "start": 168.126,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 12,
+   "t": 181.944,
+   "id": "g:biz-133",
+   "mr": "पुरवठा",
+   "hi": "आपूर्ति",
+   "en": "supply",
+   "type": "sentence",
+   "seconds": 13.89,
+   "beats": {
+    "i": 12,
+    "start": 181.944,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.746,
+    "shadow": 7.882,
+    "turn2": 10.054,
+    "reveal": 12.59,
+    "seconds": 13.89
+   }
+  },
+  {
+   "i": 13,
+   "t": 195.834,
+   "id": "g:biz-134",
+   "mr": "डिलिव्हरी",
+   "hi": "डिलिवरी",
+   "en": "delivery",
+   "type": "sentence",
+   "seconds": 13.842,
+   "beats": {
+    "i": 13,
+    "start": 195.834,
+    "listen": 0.5,
+    "gloss": 2.676,
+    "turn": 4.698,
+    "shadow": 7.834,
+    "turn2": 10.006,
+    "reveal": 12.542,
+    "seconds": 13.842
+   }
+  },
+  {
+   "i": 14,
+   "t": 209.676,
+   "id": "g:biz-135",
+   "mr": "वेळपत्रक",
+   "hi": "समय-सारिणी",
+   "en": "timetable",
+   "type": "sentence",
+   "seconds": 14.418,
+   "beats": {
+    "i": 14,
+    "start": 209.676,
+    "listen": 0.5,
+    "gloss": 2.796,
+    "turn": 5.274,
+    "shadow": 8.41,
+    "turn2": 10.582,
+    "reveal": 13.118,
+    "seconds": 14.418
+   }
+  },
+  {
+   "i": 15,
+   "t": 224.094,
+   "id": "g:biz-136",
+   "mr": "मुद्दा",
+   "hi": "बिंदु",
+   "en": "point at issue",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 15,
+    "start": 224.094,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 16,
+   "t": 237.912,
+   "id": "g:biz-137",
+   "mr": "बदल",
+   "hi": "बदलाव",
+   "en": "change",
+   "type": "sentence",
+   "seconds": 13.962,
+   "beats": {
+    "i": 16,
+    "start": 237.912,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.818,
+    "shadow": 7.954,
+    "turn2": 10.126,
+    "reveal": 12.662,
+    "seconds": 13.962
+   }
+  },
+  {
+   "i": 17,
+   "t": 251.874,
+   "id": "g:biz-138",
+   "mr": "तपासणी",
+   "hi": "जाँच",
+   "en": "inspection",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 17,
+    "start": 251.874,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 18,
+   "t": 265.692,
+   "id": "g:biz-139",
+   "mr": "गॅरंटी",
+   "hi": "गारंटी",
+   "en": "guarantee",
+   "type": "sentence",
+   "seconds": 13.866,
+   "beats": {
+    "i": 18,
+    "start": 265.692,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.722,
+    "shadow": 7.858,
+    "turn2": 10.03,
+    "reveal": 12.566,
+    "seconds": 13.866
+   }
+  },
+  {
+   "i": 19,
+   "t": 279.558,
+   "id": "g:biz-140",
+   "mr": "वॉरंटी",
+   "hi": "वारंटी",
+   "en": "warranty",
+   "type": "sentence",
+   "seconds": 13.866,
+   "beats": {
+    "i": 19,
+    "start": 279.558,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.722,
+    "shadow": 7.858,
+    "turn2": 10.03,
+    "reveal": 12.566,
+    "seconds": 13.866
+   }
+  },
+  {
+   "i": 20,
+   "t": 293.424,
+   "id": "g:biz-141",
+   "mr": "मर्यादा",
+   "hi": "सीमा",
+   "en": "limit",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 20,
+    "start": 293.424,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 21,
+   "t": 307.242,
+   "id": "g:biz-142",
+   "mr": "उल्लंघन",
+   "hi": "उल्लंघन",
+   "en": "violation",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 21,
+    "start": 307.242,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 22,
+   "t": 321.06,
+   "id": "g:biz-143",
+   "mr": "दंड",
+   "hi": "दंड",
+   "en": "penalty",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 22,
+    "start": 321.06,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  },
+  {
+   "i": 23,
+   "t": 334.878,
+   "id": "g:biz-144",
+   "mr": "कंपनीचे नियम",
+   "hi": "कंपनी के नियम",
+   "en": "company rules",
+   "type": "sentence",
+   "seconds": 15.21,
+   "beats": {
+    "i": 23,
+    "start": 334.878,
+    "listen": 0.5,
+    "gloss": 3.156,
+    "turn": 5.586,
+    "shadow": 8.842,
+    "turn2": 11.254,
+    "reveal": 13.91,
+    "seconds": 15.21
+   }
+  },
+  {
+   "i": 24,
+   "t": 350.088,
+   "id": "g:biz-145",
+   "mr": "लायसन्स",
+   "hi": "लाइसेंस",
+   "en": "license",
+   "type": "sentence",
+   "seconds": 14.082,
+   "beats": {
+    "i": 24,
+    "start": 350.088,
+    "listen": 0.5,
+    "gloss": 2.748,
+    "turn": 4.938,
+    "shadow": 8.074,
+    "turn2": 10.246,
+    "reveal": 12.782,
+    "seconds": 14.082
+   }
+  },
+  {
+   "i": 25,
+   "t": 364.17,
+   "id": "g:biz-146",
+   "mr": "परवाना",
+   "hi": "परमिट",
+   "en": "permit",
+   "type": "sentence",
+   "seconds": 13.842,
+   "beats": {
+    "i": 25,
+    "start": 364.17,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.698,
+    "shadow": 7.834,
+    "turn2": 10.006,
+    "reveal": 12.542,
+    "seconds": 13.842
+   }
+  },
+  {
+   "i": 26,
+   "t": 378.012,
+   "id": "g:biz-147",
+   "mr": "नोंदणी",
+   "hi": "पंजीकरण",
+   "en": "registration",
+   "type": "sentence",
+   "seconds": 14.01,
+   "beats": {
+    "i": 26,
+    "start": 378.012,
+    "listen": 0.5,
+    "gloss": 2.676,
+    "turn": 4.866,
+    "shadow": 8.002,
+    "turn2": 10.174,
+    "reveal": 12.71,
+    "seconds": 14.01
+   }
+  },
+  {
+   "i": 27,
+   "t": 392.022,
+   "id": "g:biz-148",
+   "mr": "आपली लायसन्स आहे?",
+   "hi": "आपकी लाइसेंस है?",
+   "en": "do you have a license?",
+   "type": "sentence",
+   "seconds": 16.434,
+   "beats": {
+    "i": 27,
+    "start": 392.022,
+    "listen": 0.5,
+    "gloss": 3.54,
+    "turn": 6.138,
+    "shadow": 9.562,
+    "turn2": 12.31,
+    "reveal": 15.134,
+    "seconds": 16.434
+   }
+  },
+  {
+   "i": 28,
+   "t": 408.456,
+   "id": "g:biz-149",
+   "mr": "करार करायचा आहे",
+   "hi": "अनुबंध करना है",
+   "en": "I want to make a contract",
+   "type": "sentence",
+   "seconds": 15.81,
+   "beats": {
+    "i": 28,
+    "start": 408.456,
+    "listen": 0.5,
+    "gloss": 3.348,
+    "turn": 5.85,
+    "shadow": 9.19,
+    "turn2": 11.77,
+    "reveal": 14.51,
+    "seconds": 15.81
+   }
+  },
+  {
+   "i": 29,
+   "t": 424.266,
+   "id": "g:biz-150",
+   "mr": "अटी मान्य करा",
+   "hi": "शर्तें स्वीकार करें",
+   "en": "accept the conditions",
+   "type": "sentence",
+   "seconds": 15.546,
+   "beats": {
+    "i": 29,
+    "start": 424.266,
+    "listen": 0.5,
+    "gloss": 3.084,
+    "turn": 6.066,
+    "shadow": 9.286,
+    "turn2": 11.626,
+    "reveal": 14.246,
+    "seconds": 15.546
+   }
+  },
+  {
+   "i": 30,
+   "t": 439.812,
+   "id": "g:biz-151",
+   "mr": "सही करा",
+   "hi": "हस्ताक्षर करें",
+   "en": "sign here",
+   "type": "sentence",
+   "seconds": 14.562,
+   "beats": {
+    "i": 30,
+    "start": 439.812,
+    "listen": 0.5,
+    "gloss": 2.796,
+    "turn": 5.418,
+    "shadow": 8.554,
+    "turn2": 10.726,
+    "reveal": 13.262,
+    "seconds": 14.562
+   }
+  },
+  {
+   "i": 31,
+   "t": 454.374,
+   "id": "g:biz-152",
+   "mr": "मुदत काय आहे?",
+   "hi": "अवधि क्या है?",
+   "en": "what is the term?",
+   "type": "sentence",
+   "seconds": 14.922,
+   "beats": {
+    "i": 31,
+    "start": 454.374,
+    "listen": 0.5,
+    "gloss": 3.132,
+    "turn": 5.394,
+    "shadow": 8.626,
+    "turn2": 10.99,
+    "reveal": 13.622,
+    "seconds": 14.922
+   }
+  },
+  {
+   "i": 32,
+   "t": 469.296,
+   "id": "g:biz-153",
+   "mr": "सूट मिळेल का?",
+   "hi": "छूट मिलेगी?",
+   "en": "will I get a discount?",
+   "type": "sentence",
+   "seconds": 14.682,
+   "beats": {
+    "i": 32,
+    "start": 469.296,
+    "listen": 0.5,
+    "gloss": 2.988,
+    "turn": 5.346,
+    "shadow": 8.53,
+    "turn2": 10.798,
+    "reveal": 13.382,
+    "seconds": 14.682
+   }
+  },
+  {
+   "i": 33,
+   "t": 483.978,
+   "id": "g:biz-154",
+   "mr": "पुरवठा वेळेवर",
+   "hi": "आपूर्ति समय पर",
+   "en": "supply on time",
+   "type": "sentence",
+   "seconds": 15.114,
+   "beats": {
+    "i": 33,
+    "start": 483.978,
+    "listen": 0.5,
+    "gloss": 3.06,
+    "turn": 5.682,
+    "shadow": 8.89,
+    "turn2": 11.206,
+    "reveal": 13.814,
+    "seconds": 15.114
+   }
+  },
+  {
+   "i": 34,
+   "t": 499.092,
+   "id": "g:biz-155",
+   "mr": "डिलिव्हरी कधी?",
+   "hi": "डिलिवरी कब?",
+   "en": "when is the delivery?",
+   "type": "sentence",
+   "seconds": 14.826,
+   "beats": {
+    "i": 34,
+    "start": 499.092,
+    "listen": 0.5,
+    "gloss": 3.084,
+    "turn": 5.346,
+    "shadow": 8.566,
+    "turn2": 10.906,
+    "reveal": 13.526,
+    "seconds": 14.826
+   }
+  },
+  {
+   "i": 35,
+   "t": 513.918,
+   "id": "g:biz-156",
+   "mr": "तपासणी करा",
+   "hi": "जाँच करें",
+   "en": "carry out the inspection",
+   "type": "sentence",
+   "seconds": 14.658,
+   "beats": {
+    "i": 35,
+    "start": 513.918,
+    "listen": 0.5,
+    "gloss": 2.988,
+    "turn": 5.322,
+    "shadow": 8.506,
+    "turn2": 10.774,
+    "reveal": 13.358,
+    "seconds": 14.658
+   }
+  },
+  {
+   "i": 36,
+   "t": 528.576,
+   "id": "g:biz-157",
+   "mr": "गॅरंटी किती?",
+   "hi": "गारंटी कितनी?",
+   "en": "how long is the guarantee?",
+   "type": "sentence",
+   "seconds": 14.85,
+   "beats": {
+    "i": 36,
+    "start": 528.576,
+    "listen": 0.5,
+    "gloss": 2.988,
+    "turn": 5.514,
+    "shadow": 8.698,
+    "turn2": 10.966,
+    "reveal": 13.55,
+    "seconds": 14.85
+   }
+  },
+  {
+   "i": 37,
+   "t": 543.426,
+   "id": "g:biz-158",
+   "mr": "नियम पाळा",
+   "hi": "नियम मानें",
+   "en": "follow the rules",
+   "type": "sentence",
+   "seconds": 14.058,
+   "beats": {
+    "i": 37,
+    "start": 543.426,
+    "listen": 0.5,
+    "gloss": 2.82,
+    "turn": 4.914,
+    "shadow": 8.05,
+    "turn2": 10.222,
+    "reveal": 12.758,
+    "seconds": 14.058
+   }
+  },
+  {
+   "i": 38,
+   "t": 557.484,
+   "id": "g:biz-159",
+   "mr": "मुदत संपली",
+   "hi": "अवधि समाप्त हुई",
+   "en": "the term has ended",
+   "type": "sentence",
+   "seconds": 14.874,
+   "beats": {
+    "i": 38,
+    "start": 557.484,
+    "listen": 0.5,
+    "gloss": 2.94,
+    "turn": 5.634,
+    "shadow": 8.794,
+    "turn2": 11.014,
+    "reveal": 13.574,
+    "seconds": 14.874
+   }
+  },
+  {
+   "i": 39,
+   "t": 572.358,
+   "id": "g:biz-160",
+   "mr": "दर काय?",
+   "hi": "दर क्या?",
+   "en": "what is the rate?",
+   "type": "sentence",
+   "seconds": 13.818,
+   "beats": {
+    "i": 39,
+    "start": 572.358,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.674,
+    "shadow": 7.81,
+    "turn2": 9.982,
+    "reveal": 12.518,
+    "seconds": 13.818
+   }
+  }
+ ]
+}
