@@ -1,0 +1,1072 @@
+{
+ "schema": 2,
+ "deck": "L27-D1",
+ "theme": "Proverbs You Will Hear",
+ "lesson": "L27",
+ "themed": true,
+ "cards": 40,
+ "seconds": 695.316,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\dhyana_research\\bol_marathi_engine\\longform\\course\\L27-D1\\hf",
+ "pack": "marathi",
+ "layout": "wide",
+ "blocks": [
+  {
+   "id": "intro",
+   "start": 0.0,
+   "seconds": 15
+  },
+  {
+   "id": "c000",
+   "start": 15.0,
+   "seconds": 14.654
+  },
+  {
+   "id": "c001",
+   "start": 29.654,
+   "seconds": 14.906
+  },
+  {
+   "id": "c002",
+   "start": 44.56,
+   "seconds": 12.158
+  },
+  {
+   "id": "c003",
+   "start": 56.718,
+   "seconds": 13.046
+  },
+  {
+   "id": "c004",
+   "start": 69.764,
+   "seconds": 12.302
+  },
+  {
+   "id": "c005",
+   "start": 82.066,
+   "seconds": 17.082
+  },
+  {
+   "id": "c006",
+   "start": 99.148,
+   "seconds": 13.694
+  },
+  {
+   "id": "c007",
+   "start": 112.842,
+   "seconds": 11.93
+  },
+  {
+   "id": "c008",
+   "start": 124.772,
+   "seconds": 17.178
+  },
+  {
+   "id": "c009",
+   "start": 141.95,
+   "seconds": 12.038
+  },
+  {
+   "id": "c010",
+   "start": 153.988,
+   "seconds": 12.29
+  },
+  {
+   "id": "c011",
+   "start": 166.278,
+   "seconds": 11.774
+  },
+  {
+   "id": "c012",
+   "start": 178.052,
+   "seconds": 11.786
+  },
+  {
+   "id": "c013",
+   "start": 189.838,
+   "seconds": 12.818
+  },
+  {
+   "id": "c014",
+   "start": 202.656,
+   "seconds": 12.482
+  },
+  {
+   "id": "c015",
+   "start": 215.138,
+   "seconds": 13.358
+  },
+  {
+   "id": "c016",
+   "start": 228.496,
+   "seconds": 19.614
+  },
+  {
+   "id": "c017",
+   "start": 248.11,
+   "seconds": 20.982
+  },
+  {
+   "id": "c018",
+   "start": 269.092,
+   "seconds": 18.174
+  },
+  {
+   "id": "c019",
+   "start": 287.266,
+   "seconds": 18.918
+  },
+  {
+   "id": "c020",
+   "start": 306.184,
+   "seconds": 18.006
+  },
+  {
+   "id": "c021",
+   "start": 324.19,
+   "seconds": 22.086
+  },
+  {
+   "id": "c022",
+   "start": 346.276,
+   "seconds": 17.286
+  },
+  {
+   "id": "c023",
+   "start": 363.562,
+   "seconds": 18.918
+  },
+  {
+   "id": "c024",
+   "start": 382.48,
+   "seconds": 18.294
+  },
+  {
+   "id": "c025",
+   "start": 400.774,
+   "seconds": 17.286
+  },
+  {
+   "id": "c026",
+   "start": 418.06,
+   "seconds": 22.902
+  },
+  {
+   "id": "c027",
+   "start": 440.962,
+   "seconds": 17.478
+  },
+  {
+   "id": "c028",
+   "start": 458.44,
+   "seconds": 20.646
+  },
+  {
+   "id": "c029",
+   "start": 479.086,
+   "seconds": 17.862
+  },
+  {
+   "id": "c030",
+   "start": 496.948,
+   "seconds": 17.646
+  },
+  {
+   "id": "c031",
+   "start": 514.594,
+   "seconds": 19.47
+  },
+  {
+   "id": "c032",
+   "start": 534.064,
+   "seconds": 17.406
+  },
+  {
+   "id": "c033",
+   "start": 551.47,
+   "seconds": 18.51
+  },
+  {
+   "id": "c034",
+   "start": 569.98,
+   "seconds": 15.446
+  },
+  {
+   "id": "c035",
+   "start": 585.426,
+   "seconds": 14.822
+  },
+  {
+   "id": "c036",
+   "start": 600.248,
+   "seconds": 16.83
+  },
+  {
+   "id": "c037",
+   "start": 617.078,
+   "seconds": 16.322
+  },
+  {
+   "id": "c038",
+   "start": 633.4,
+   "seconds": 15.606
+  },
+  {
+   "id": "c039",
+   "start": 649.006,
+   "seconds": 16.31
+  },
+  {
+   "id": "recap",
+   "start": 665.316,
+   "seconds": 15.0
+  },
+  {
+   "id": "cta",
+   "start": 680.316,
+   "seconds": 15.0
+  }
+ ],
+ "timeline": [
+  {
+   "i": 0,
+   "t": 15.0,
+   "id": "g:prov-000",
+   "mr": "लोकोक्ती",
+   "hi": "लोकोक्ती — मराठी की लोकसुभाषितें; मराठी में उन्हें 'म्हण' कहते हैं",
+   "en": "proverb — Marathi calls a whole-sentence saying a म्हण",
+   "type": "sentence",
+   "seconds": 14.654,
+   "beats": {
+    "i": 0,
+    "start": 15.0,
+    "listen": 0.5,
+    "gloss": 2.772,
+    "turn": 10.218,
+    "shadow": 13.354,
+    "turn2": 13.354,
+    "reveal": 13.354,
+    "seconds": 14.654
+   }
+  },
+  {
+   "i": 1,
+   "t": 29.654,
+   "id": "g:prov-001",
+   "mr": "म्हणतात ना, थेंबे थेंबे तळे साचे",
+   "hi": "कहते हैं ना, बूंद-बूंद से झरना भरता है",
+   "en": "the quoting frame: म्हणतात ना + proverb — 'as they say…'",
+   "type": "sentence",
+   "seconds": 14.906,
+   "beats": {
+    "i": 1,
+    "start": 29.654,
+    "listen": 0.5,
+    "gloss": 5.004,
+    "turn": 9.546,
+    "shadow": 13.606,
+    "turn2": 13.606,
+    "reveal": 13.606,
+    "seconds": 14.906
+   }
+  },
+  {
+   "i": 2,
+   "t": 44.56,
+   "id": "g:prov-002",
+   "mr": "थेंबे थेंबे तळे साचे",
+   "hi": "बूंद-बूंद से झरना भरता है",
+   "en": "drop and drop, the lake fills: small steady efforts add up to something big",
+   "type": "sentence",
+   "seconds": 12.158,
+   "beats": {
+    "i": 2,
+    "start": 44.56,
+    "listen": 0.5,
+    "gloss": 3.804,
+    "turn": 7.314,
+    "shadow": 10.858,
+    "turn2": 10.858,
+    "reveal": 10.858,
+    "seconds": 12.158
+   }
+  },
+  {
+   "i": 3,
+   "t": 56.718,
+   "id": "g:prov-003",
+   "mr": "नाचता येईना अंगण वाकडे",
+   "hi": "नाच नहीं आता तो आँगन टेढ़ा है",
+   "en": "can't dance, so the courtyard is crooked: blaming the setting for your own gap",
+   "type": "sentence",
+   "seconds": 13.046,
+   "beats": {
+    "i": 3,
+    "start": 56.718,
+    "listen": 0.5,
+    "gloss": 4.188,
+    "turn": 8.034,
+    "shadow": 11.746,
+    "turn2": 11.746,
+    "reveal": 11.746,
+    "seconds": 13.046
+   }
+  },
+  {
+   "i": 4,
+   "t": 69.764,
+   "id": "g:prov-004",
+   "mr": "उथळ पाण्याला खळखळाट फार",
+   "hi": "खाली बर्तन ज्यादा बजता है",
+   "en": "shallow water makes the most splash: the least learned boast the loudest",
+   "type": "sentence",
+   "seconds": 12.302,
+   "beats": {
+    "i": 4,
+    "start": 69.764,
+    "listen": 0.5,
+    "gloss": 4.044,
+    "turn": 7.362,
+    "shadow": 11.002,
+    "turn2": 11.002,
+    "reveal": 11.002,
+    "seconds": 12.302
+   }
+  },
+  {
+   "i": 5,
+   "t": 82.066,
+   "id": "g:prov-005",
+   "mr": "दुरून डोंगर साजरे",
+   "hi": "दूर के ढोल सुहावने ही",
+   "en": "from afar the mountain looks decorated: distance hides the problems",
+   "type": "sentence",
+   "seconds": 17.082,
+   "beats": {
+    "i": 5,
+    "start": 82.066,
+    "listen": 0.5,
+    "gloss": 3.516,
+    "turn": 6.834,
+    "shadow": 10.246,
+    "turn2": 12.97,
+    "reveal": 15.782,
+    "seconds": 17.082
+   }
+  },
+  {
+   "i": 6,
+   "t": 99.148,
+   "id": "g:prov-006",
+   "mr": "अति तेथे माती",
+   "hi": "अति सर्वत्र वर्जयेत — हर वस्तु में अतिरेक नुकसानदायक",
+   "en": "even too much earth (माती) harms: excess ruins anything, even the plainest good",
+   "type": "sentence",
+   "seconds": 13.694,
+   "beats": {
+    "i": 6,
+    "start": 99.148,
+    "listen": 0.5,
+    "gloss": 3.228,
+    "turn": 9.114,
+    "shadow": 12.394,
+    "turn2": 12.394,
+    "reveal": 12.394,
+    "seconds": 13.694
+   }
+  },
+  {
+   "i": 7,
+   "t": 112.842,
+   "id": "g:prov-007",
+   "mr": "जशी करणी तशी भरणी",
+   "hi": "जशी करणी वैसी भरणी",
+   "en": "as the deed, so the settling of accounts: you reap exactly what you sow",
+   "type": "sentence",
+   "seconds": 11.93,
+   "beats": {
+    "i": 7,
+    "start": 112.842,
+    "listen": 0.5,
+    "gloss": 3.852,
+    "turn": 7.074,
+    "shadow": 10.63,
+    "turn2": 10.63,
+    "reveal": 10.63,
+    "seconds": 11.93
+   }
+  },
+  {
+   "i": 8,
+   "t": 124.772,
+   "id": "g:prov-008",
+   "mr": "कष्टाशिवाय फळ नाही",
+   "hi": "मेहनत के बिना फल नहीं मिलता",
+   "en": "no fruit without toil: effort is the only price of the result",
+   "type": "sentence",
+   "seconds": 17.178,
+   "beats": {
+    "i": 8,
+    "start": 124.772,
+    "listen": 0.5,
+    "gloss": 3.588,
+    "turn": 6.834,
+    "shadow": 10.27,
+    "turn2": 13.042,
+    "reveal": 15.878,
+    "seconds": 17.178
+   }
+  },
+  {
+   "i": 9,
+   "t": 141.95,
+   "id": "g:prov-009",
+   "mr": "बुडत्याला काडीचा आधार",
+   "hi": "डूबते को तिनके का सहारा",
+   "en": "a stick to hold when you are drowning: small help means everything in a real crisis",
+   "type": "sentence",
+   "seconds": 12.038,
+   "beats": {
+    "i": 9,
+    "start": 141.95,
+    "listen": 0.5,
+    "gloss": 3.828,
+    "turn": 7.194,
+    "shadow": 10.738,
+    "turn2": 10.738,
+    "reveal": 10.738,
+    "seconds": 12.038
+   }
+  },
+  {
+   "i": 10,
+   "t": 153.988,
+   "id": "g:prov-010",
+   "mr": "तहान लागल्यावर विहीर खणणे",
+   "hi": "प्यास लगने पर कुआँ खोदना",
+   "en": "digging the well when the thirst arrives: acting only after the need is upon you",
+   "type": "sentence",
+   "seconds": 12.29,
+   "beats": {
+    "i": 10,
+    "start": 153.988,
+    "listen": 0.5,
+    "gloss": 4.068,
+    "turn": 7.338,
+    "shadow": 10.99,
+    "turn2": 10.99,
+    "reveal": 10.99,
+    "seconds": 12.29
+   }
+  },
+  {
+   "i": 11,
+   "t": 166.278,
+   "id": "g:prov-011",
+   "mr": "वासरात लंगडी गाय शहाणी",
+   "hi": "अंधों में काना राजा",
+   "en": "in a village of the limping, the lame cow is wise: a small talent looks big in a weak crowd",
+   "type": "sentence",
+   "seconds": 11.774,
+   "beats": {
+    "i": 11,
+    "start": 166.278,
+    "listen": 0.5,
+    "gloss": 4.116,
+    "turn": 6.81,
+    "shadow": 10.474,
+    "turn2": 10.474,
+    "reveal": 10.474,
+    "seconds": 11.774
+   }
+  },
+  {
+   "i": 12,
+   "t": 178.052,
+   "id": "g:prov-012",
+   "mr": "नाव मोठे लक्षण खोटे",
+   "hi": "नाम बड़ा दर्शन छोटा",
+   "en": "big name, small show: the famous place or person that doesn't deliver",
+   "type": "sentence",
+   "seconds": 11.786,
+   "beats": {
+    "i": 12,
+    "start": 178.052,
+    "listen": 0.5,
+    "gloss": 3.852,
+    "turn": 6.93,
+    "shadow": 10.486,
+    "turn2": 10.486,
+    "reveal": 10.486,
+    "seconds": 11.786
+   }
+  },
+  {
+   "i": 13,
+   "t": 189.838,
+   "id": "g:prov-013",
+   "mr": "एका हाताने टाळी वाजत नाही",
+   "hi": "एक हाथ से ताली नहीं बजती",
+   "en": "one hand can't clap: a quarrel or a job needs two hands — both sides own it",
+   "type": "sentence",
+   "seconds": 12.818,
+   "beats": {
+    "i": 13,
+    "start": 189.838,
+    "listen": 0.5,
+    "gloss": 4.332,
+    "turn": 7.746,
+    "shadow": 11.518,
+    "turn2": 11.518,
+    "reveal": 11.518,
+    "seconds": 12.818
+   }
+  },
+  {
+   "i": 14,
+   "t": 202.656,
+   "id": "g:prov-014",
+   "mr": "घरोघरी मातीच्या चुली",
+   "hi": "हर घर में कुछ न कुछ बिगड़ा होता है",
+   "en": "a clay stove in every home: every household has its own trouble quietly simmering",
+   "type": "sentence",
+   "seconds": 12.482,
+   "beats": {
+    "i": 14,
+    "start": 202.656,
+    "listen": 0.5,
+    "gloss": 3.852,
+    "turn": 7.626,
+    "shadow": 11.182,
+    "turn2": 11.182,
+    "reveal": 11.182,
+    "seconds": 12.482
+   }
+  },
+  {
+   "i": 15,
+   "t": 215.138,
+   "id": "g:prov-015",
+   "mr": "मिठात पडलेला उंदीर",
+   "hi": "नमक में फँसा चूहा — फँसकर चुप रहना पड़ना",
+   "en": "the rat fallen in the salt: stuck in a tight spot, unable to run or to speak",
+   "type": "sentence",
+   "seconds": 13.358,
+   "beats": {
+    "i": 15,
+    "start": 215.138,
+    "listen": 0.5,
+    "gloss": 3.588,
+    "turn": 8.61,
+    "shadow": 12.058,
+    "turn2": 12.058,
+    "reveal": 12.058,
+    "seconds": 13.358
+   }
+  },
+  {
+   "i": 16,
+   "t": 228.496,
+   "id": "g:prov-016",
+   "mr": "रोज वीस रुपये वाचवल्यास वर्षाला मोठी रक्कम जमते — थेंबे थेंबे तळे साचे।",
+   "hi": "रोज़ बीस रुपये बचाओ तो साल में मोटी रकम जम जाएगी — बूंद-बूंद से झरना भरता है।",
+   "en": "the proverb as the comment at the end of a sentence — the verdict, not the example",
+   "type": "sentence",
+   "seconds": 19.614,
+   "beats": {
+    "i": 16,
+    "start": 228.496,
+    "listen": 0.5,
+    "gloss": 8.196,
+    "turn": 16.314,
+    "shadow": 18.314,
+    "turn2": 18.314,
+    "reveal": 18.314,
+    "seconds": 19.614
+   }
+  },
+  {
+   "i": 17,
+   "t": 248.11,
+   "id": "g:prov-017",
+   "mr": "रोज दहा मिनिटं मराठी बोलल्यास एका वर्षात खूप चांगलं येईल — थेंबे थेंबे तळे साचे।",
+   "hi": "रोज़ दस मिनट मराठी बोलोगे तो एक साल में काफी अच्छा आ जाएगा — बूंद-बूंद से झरना भरता है।",
+   "en": "the proverb applied to language learning — ten minutes a day",
+   "type": "sentence",
+   "seconds": 20.982,
+   "beats": {
+    "i": 17,
+    "start": 248.11,
+    "listen": 0.5,
+    "gloss": 8.724,
+    "turn": 17.682,
+    "shadow": 19.682,
+    "turn2": 19.682,
+    "reveal": 19.682,
+    "seconds": 20.982
+   }
+  },
+  {
+   "i": 18,
+   "t": 269.092,
+   "id": "g:prov-018",
+   "mr": "नापास झाल्यावर तो शिक्षकांना दोष देतोय — नाचता येईना अंगण वाकडे।",
+   "hi": "नापास होने पर वह शिक्षकों को दोष देता है — नाच नहीं आता तो आँगन टेढ़ा है।",
+   "en": "the proverb as a verdict on someone else in the room",
+   "type": "sentence",
+   "seconds": 18.174,
+   "beats": {
+    "i": 18,
+    "start": 269.092,
+    "listen": 0.5,
+    "gloss": 7.524,
+    "turn": 14.874,
+    "shadow": 16.874,
+    "turn2": 16.874,
+    "reveal": 16.874,
+    "seconds": 18.174
+   }
+  },
+  {
+   "i": 19,
+   "t": 287.266,
+   "id": "g:prov-019",
+   "mr": "काम आधीच केलं नसताना त्याने वेळेस दोष दिला — नाचता येईना अंगण वाकडे।",
+   "hi": "काम पहले से नहीं किया था तो उसने वक़्त को दोष दिया — नाच नहीं आता तो आँगन टेढ़ा है।",
+   "en": "the proverb aimed at a work excuse — blaming time, tools, luck",
+   "type": "sentence",
+   "seconds": 18.918,
+   "beats": {
+    "i": 19,
+    "start": 287.266,
+    "listen": 0.5,
+    "gloss": 7.884,
+    "turn": 15.618,
+    "shadow": 17.618,
+    "turn2": 17.618,
+    "reveal": 17.618,
+    "seconds": 18.918
+   }
+  },
+  {
+   "i": 20,
+   "t": 306.184,
+   "id": "g:prov-020",
+   "mr": "थोडक्यात अभ्यास करून तो मोठेपणाने बोलतोय — उथळ पाण्याला खळखळाट फार।",
+   "hi": "थोड़ा सा अध्ययन करके वह घमंड से बोलता है — खाली बर्तन ज्यादा बजता है।",
+   "en": "the proverb about the loud, shallow talker — at a meeting, in class",
+   "type": "sentence",
+   "seconds": 18.006,
+   "beats": {
+    "i": 20,
+    "start": 306.184,
+    "listen": 0.5,
+    "gloss": 7.596,
+    "turn": 14.706,
+    "shadow": 16.706,
+    "turn2": 16.706,
+    "reveal": 16.706,
+    "seconds": 18.006
+   }
+  },
+  {
+   "i": 21,
+   "t": 324.19,
+   "id": "g:prov-021",
+   "mr": "नवीन शहर दुरून खूप सुंदर वाटलं, पण तिथे राहिल्यावर प्रॉब्लम कळलं — दुरून डोंगर साजरे।",
+   "hi": "नया शहर दूर से बहुत सुंदर लगता था, पर वहाँ रहने पर प्रॉबलम पता चली — दूर के ढोल सुहावने ही।",
+   "en": "the proverb for the place that glowed from far and disappointed up close",
+   "type": "sentence",
+   "seconds": 22.086,
+   "beats": {
+    "i": 21,
+    "start": 324.19,
+    "listen": 0.5,
+    "gloss": 9.348,
+    "turn": 18.786,
+    "shadow": 20.786,
+    "turn2": 20.786,
+    "reveal": 20.786,
+    "seconds": 22.086
+   }
+  },
+  {
+   "i": 22,
+   "t": 346.276,
+   "id": "g:prov-022",
+   "mr": "रोज बारा तास काम करून आरोग्य बिघडलं — अति तेथे माती।",
+   "hi": "रोज़ बारह घंटे काम करके सेहत बिगड़ गई — हर वस्तु में अतिरेक नुकसानदायक।",
+   "en": "the proverb for overwork — twelve-hour days",
+   "type": "sentence",
+   "seconds": 17.286,
+   "beats": {
+    "i": 22,
+    "start": 346.276,
+    "listen": 0.5,
+    "gloss": 6.612,
+    "turn": 13.986,
+    "shadow": 15.986,
+    "turn2": 15.986,
+    "reveal": 15.986,
+    "seconds": 17.286
+   }
+  },
+  {
+   "i": 23,
+   "t": 363.562,
+   "id": "g:prov-023",
+   "mr": "त्याने सगळ्यांना मदत केली म्हणून कठीण वेळी मदत मिळाली — जशी करणी तशी भरणी।",
+   "hi": "उसने सबकी मदद की इसलिए कठिन वक़्त में मदत मिली — जशी करणी वैसी भरणी।",
+   "en": "the proverb when the bill for good deeds arrives on time",
+   "type": "sentence",
+   "seconds": 18.918,
+   "beats": {
+    "i": 23,
+    "start": 363.562,
+    "listen": 0.5,
+    "gloss": 8.268,
+    "turn": 15.618,
+    "shadow": 17.618,
+    "turn2": 17.618,
+    "reveal": 17.618,
+    "seconds": 18.918
+   }
+  },
+  {
+   "i": 24,
+   "t": 382.48,
+   "id": "g:prov-024",
+   "mr": "प्रयत्न न करता यश अपेक्षा ठेवणे हरकतं आहे — जशी करणी तशी भरणी।",
+   "hi": "प्रयास न करके सफलता की अपेक्षा रखना हरकत है — जशी करणी वैसी भरणी।",
+   "en": "the proverb as the answer to someone hoping without trying",
+   "type": "sentence",
+   "seconds": 18.294,
+   "beats": {
+    "i": 24,
+    "start": 382.48,
+    "listen": 0.5,
+    "gloss": 7.596,
+    "turn": 14.994,
+    "shadow": 16.994,
+    "turn2": 16.994,
+    "reveal": 16.994,
+    "seconds": 18.294
+   }
+  },
+  {
+   "i": 25,
+   "t": 400.774,
+   "id": "g:prov-025",
+   "mr": "परीक्षा पास करून घ्यायची असेल तर रोज अभ्यास कर — कष्टाशिवाय फळ नाही।",
+   "hi": "परीक्षा पास करनी है तो रोज़ पढ़ाई कर — मेहनत के बिना फल नहीं मिलता।",
+   "en": "the proverb as advice: no fruit without toil",
+   "type": "sentence",
+   "seconds": 17.286,
+   "beats": {
+    "i": 25,
+    "start": 400.774,
+    "listen": 0.5,
+    "gloss": 7.572,
+    "turn": 13.986,
+    "shadow": 15.986,
+    "turn2": 15.986,
+    "reveal": 15.986,
+    "seconds": 17.286
+   }
+  },
+  {
+   "i": 26,
+   "t": 418.06,
+   "id": "g:prov-026",
+   "mr": "व्यापारात मोठा नुकसान झाला होता, मित्राने दिलेल्या थोड्या रकमेने प्राण बचावले — बुडत्याला काडीचा आधार।",
+   "hi": "व्यापार में मोटा नुकसान हुआ था, मित्र ने दी कम रकम से प्राण बच गए — डूबते को तिनके का सहारा।",
+   "en": "the proverb when a small loan saves a business",
+   "type": "sentence",
+   "seconds": 22.902,
+   "beats": {
+    "i": 26,
+    "start": 418.06,
+    "listen": 0.5,
+    "gloss": 10.428,
+    "turn": 19.602,
+    "shadow": 21.602,
+    "turn2": 21.602,
+    "reveal": 21.602,
+    "seconds": 22.902
+   }
+  },
+  {
+   "i": 27,
+   "t": 440.962,
+   "id": "g:prov-027",
+   "mr": "परीक्षेच्या आदल्या दिवशी अभ्यासाला बसणे म्हणजे तहान लागल्यावर विहीर खणणे।",
+   "hi": "परीक्षा के पहले दिन पढ़ाई बैठना मतलब प्यास लगने पर कुआँ खोदना।",
+   "en": "the proverb attached to a situation with म्हणजे — 'that is / that's just…'",
+   "type": "sentence",
+   "seconds": 17.478,
+   "beats": {
+    "i": 27,
+    "start": 440.962,
+    "listen": 0.5,
+    "gloss": 7.812,
+    "turn": 14.178,
+    "shadow": 16.178,
+    "turn2": 16.178,
+    "reveal": 16.178,
+    "seconds": 17.478
+   }
+  },
+  {
+   "i": 28,
+   "t": 458.44,
+   "id": "g:prov-028",
+   "mr": "आपल्या गावात तो खूप शहाणा मानला जातो, पण शहरात काहीच नाही — वासरात लंगडी गाय शहाणी।",
+   "hi": "अपने गाँव में वह बहुत शाणा माना जाता है, पर शहर में कुछ नहीं — अंधों में काना राजा।",
+   "en": "the proverb for the big fish of a small pond",
+   "type": "sentence",
+   "seconds": 20.646,
+   "beats": {
+    "i": 28,
+    "start": 458.44,
+    "listen": 0.5,
+    "gloss": 9.54,
+    "turn": 17.346,
+    "shadow": 19.346,
+    "turn2": 19.346,
+    "reveal": 19.346,
+    "seconds": 20.646
+   }
+  },
+  {
+   "i": 29,
+   "t": 479.086,
+   "id": "g:prov-029",
+   "mr": "रेस्टॉरंटचं नाव मोठं होतं पण जेवण साधारण होतं — नाव मोठे लक्षण खोटे।",
+   "hi": "रेस्टोरेंट का नाम बड़ा था पर खाना साधारण था — नाम बड़ा दर्शन छोटा।",
+   "en": "the proverb after a disappointing dinner — the line to keep for the meal that let you down",
+   "type": "sentence",
+   "seconds": 17.862,
+   "beats": {
+    "i": 29,
+    "start": 479.086,
+    "listen": 0.5,
+    "gloss": 7.74,
+    "turn": 14.562,
+    "shadow": 16.562,
+    "turn2": 16.562,
+    "reveal": 16.562,
+    "seconds": 17.862
+   }
+  },
+  {
+   "i": 30,
+   "t": 496.948,
+   "id": "g:prov-030",
+   "mr": "भांडणात एकट्याला दोष देता येत नाही — एका हाताने टाळी वाजत नाही।",
+   "hi": "झगड़े में अकेले को दोष नहीं दिया जा सकता — एक हाथ से ताली नहीं बजती।",
+   "en": "the proverb as fair verdict on a fight",
+   "type": "sentence",
+   "seconds": 17.646,
+   "beats": {
+    "i": 30,
+    "start": 496.948,
+    "listen": 0.5,
+    "gloss": 7.548,
+    "turn": 14.346,
+    "shadow": 16.346,
+    "turn2": 16.346,
+    "reveal": 16.346,
+    "seconds": 17.646
+   }
+  },
+  {
+   "i": 31,
+   "t": 514.594,
+   "id": "g:prov-031",
+   "mr": "एकट्याने हे काम होणार नाही, एकत्र मिळून करायचं — एका हाताने टाळी वाजत नाही।",
+   "hi": "अकेले से यह काम नहीं होगा, सब मिलकर करना होगा — एक हाथ से ताली नहीं बजती।",
+   "en": "the same proverb turned into a call for teamwork",
+   "type": "sentence",
+   "seconds": 19.47,
+   "beats": {
+    "i": 31,
+    "start": 514.594,
+    "listen": 0.5,
+    "gloss": 8.556,
+    "turn": 16.17,
+    "shadow": 18.17,
+    "turn2": 18.17,
+    "reveal": 18.17,
+    "seconds": 19.47
+   }
+  },
+  {
+   "i": 32,
+   "t": 534.064,
+   "id": "g:prov-032",
+   "mr": "आपल्याही घरात काहीतरी समस्या असते — घरोघरी मातीच्या चुली।",
+   "hi": "हमारे घर में भी कुछ न कुछ परेशानी होती है — हर घर में कुछ न कुछ बिगड़ा होता है।",
+   "en": "the proverb used to comfort or level with someone",
+   "type": "sentence",
+   "seconds": 17.406,
+   "beats": {
+    "i": 32,
+    "start": 534.064,
+    "listen": 0.5,
+    "gloss": 6.804,
+    "turn": 14.106,
+    "shadow": 16.106,
+    "turn2": 16.106,
+    "reveal": 16.106,
+    "seconds": 17.406
+   }
+  },
+  {
+   "i": 33,
+   "t": 551.47,
+   "id": "g:prov-033",
+   "mr": "प्रश्न आला म्हणून तो बैसून गेला, काहीही बोलत नाही — मिठात पडलेला उंदीर।",
+   "hi": "सवाल आया इसलिए वह बैठ गया, कुछ नहीं बोलता — नमक में फँसा चूहा।",
+   "en": "the proverb for the person gone mute under a question",
+   "type": "sentence",
+   "seconds": 18.51,
+   "beats": {
+    "i": 33,
+    "start": 551.47,
+    "listen": 0.5,
+    "gloss": 8.028,
+    "turn": 15.21,
+    "shadow": 17.21,
+    "turn2": 17.21,
+    "reveal": 17.21,
+    "seconds": 18.51
+   }
+  },
+  {
+   "i": 34,
+   "t": 569.98,
+   "id": "g:prov-034",
+   "mr": "तो म्हणाला, 'नाचता येईना अंगण वाकडे'।",
+   "hi": "उसने कहा, 'नाच नहीं आता तो आँगन टेढ़ा है'।",
+   "en": "reporting a proverb: तो म्हणाला + quoted म्हण",
+   "type": "sentence",
+   "seconds": 15.446,
+   "beats": {
+    "i": 34,
+    "start": 569.98,
+    "listen": 0.5,
+    "gloss": 5.172,
+    "turn": 10.002,
+    "shadow": 14.146,
+    "turn2": 14.146,
+    "reveal": 14.146,
+    "seconds": 15.446
+   }
+  },
+  {
+   "i": 35,
+   "t": 585.426,
+   "id": "g:prov-035",
+   "mr": "अगदी खरे — जशी करणी तशी भरणी।",
+   "hi": "बिल्कुल सही — जशी करणी वैसी भरणी।",
+   "en": "agreeing with a proverb: अगदी खरे + the म्हण",
+   "type": "sentence",
+   "seconds": 14.822,
+   "beats": {
+    "i": 35,
+    "start": 585.426,
+    "listen": 0.5,
+    "gloss": 4.908,
+    "turn": 9.498,
+    "shadow": 13.522,
+    "turn2": 13.522,
+    "reveal": 13.522,
+    "seconds": 14.822
+   }
+  },
+  {
+   "i": 36,
+   "t": 600.248,
+   "id": "g:prov-036",
+   "mr": "म्हण हे पूर्ण वाक्य असतं, तर वाक्प्रचार बोलण्यात वापरला जातो।",
+   "hi": "म्हण पूरा वाक्य होता है, जबकि वाक्प्रचार बोलने में इस्तेमाल होता है।",
+   "en": "the म्हण vs वाक्प्रचार line — what makes a proverb different from an idiom",
+   "type": "sentence",
+   "seconds": 16.83,
+   "beats": {
+    "i": 36,
+    "start": 600.248,
+    "listen": 0.5,
+    "gloss": 6.972,
+    "turn": 13.53,
+    "shadow": 15.53,
+    "turn2": 15.53,
+    "reveal": 15.53,
+    "seconds": 16.83
+   }
+  },
+  {
+   "i": 37,
+   "t": 617.078,
+   "id": "g:prov-037",
+   "mr": "आजी म्हणायची, 'घरोघरी मातीच्या चुली'।",
+   "hi": "दादी कहा करती थीं, 'हर घर में कुछ न कुछ बिगड़ा होता है'।",
+   "en": "attributing a proverb to an elder: आजी म्हणायची + quote",
+   "type": "sentence",
+   "seconds": 16.322,
+   "beats": {
+    "i": 37,
+    "start": 617.078,
+    "listen": 0.5,
+    "gloss": 5.196,
+    "turn": 10.866,
+    "shadow": 15.022,
+    "turn2": 15.022,
+    "reveal": 15.022,
+    "seconds": 16.322
+   }
+  },
+  {
+   "i": 38,
+   "t": 633.4,
+   "id": "g:prov-038",
+   "mr": "मी आज तीन म्हण शिकलो आणि आजच वापरून पाहिली।",
+   "hi": "मैंने आज तीन कहावटें सीखीं और आज ही इस्तेमाल करके देखीं।",
+   "en": "closing drill — three proverbs learned, tried the same day",
+   "type": "sentence",
+   "seconds": 15.606,
+   "beats": {
+    "i": 38,
+    "start": 633.4,
+    "listen": 0.5,
+    "gloss": 5.892,
+    "turn": 12.306,
+    "shadow": 14.306,
+    "turn2": 14.306,
+    "reveal": 14.306,
+    "seconds": 15.606
+   }
+  },
+  {
+   "i": 39,
+   "t": 649.006,
+   "id": "g:prov-039",
+   "mr": "म्हण शिकल्यावर मराठी बोलण्यात आता जीव आला।",
+   "hi": "कहावटें सीखने के बाद मराठी बोलने में अब जान आ गई है।",
+   "en": "closing card — the proverbs put life into your Marathi",
+   "type": "sentence",
+   "seconds": 16.31,
+   "beats": {
+    "i": 39,
+    "start": 649.006,
+    "listen": 0.5,
+    "gloss": 5.292,
+    "turn": 10.818,
+    "shadow": 15.01,
+    "turn2": 15.01,
+    "reveal": 15.01,
+    "seconds": 16.31
+   }
+  }
+ ]
+}

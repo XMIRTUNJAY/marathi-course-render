@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face { font-family:'Mukta'; src:url('assets/fonts/Mukta-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'Mukta'; src:url('assets/fonts/Mukta-Bold.ttf'); font-weight:700; }
+@font-face { font-family:'NotoDeva'; src:url('assets/fonts/NotoSansDevanagari-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'NotoSans'; src:url('assets/fonts/NotoSans-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'NotoSans'; src:url('assets/fonts/NotoSans-Bold.ttf'); font-weight:700; }
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1920px; height:1080px; overflow:hidden;
+  background:hsl(189, 58%, 92%); }
+#root { position:relative; width:1920px; height:1080px; overflow:hidden;
+  font-family:'NotoSans', sans-serif; color:#1C1A17; }
+
+#wrap { position:absolute; inset:0; padding:110px 110px 90px; }
+h1 { font-family:'Mukta',sans-serif; font-size:60px; color:#1C1A17; }
+h1 small { display:block; font-family:'NotoSans'; font-size:22px;
+  letter-spacing:3px; text-transform:uppercase; color:hsl(189, 16%, 38%);
+  margin-top:6px; }
+.hint { position:absolute; right:110px; top:126px; font-family:'Mukta',sans-serif;
+  font-weight:700; font-size:30px; color:hsl(161.0, 56.0%, 36.0%); border:2px solid hsl(161.0, 56.0%, 36.0%);
+  border-radius:999px; padding:10px 26px; opacity:0; }
+.grid { display:grid; grid-template-columns:repeat(4, 1fr);
+  grid-template-rows:repeat(2, 1fr); gap:20px; margin-top:36px;
+  height:648px; }
+.cell { position:relative; background:hsl(161.0, 36.0%, 98.2%); border-radius:26px;
+  padding:26px 26px 20px; display:flex; flex-direction:column;
+  justify-content:center; border:2px solid rgba(45,27,21,.07); opacity:0; }
+.cell .q { font-family:'Mukta',sans-serif; font-size:44px; line-height:1.2;
+  color:#1C1A17; }
+.cell .a { position:absolute; left:26px; right:26px; top:50%;
+  transform:translateY(-50%);
+  font-family:'Mukta',sans-serif; font-weight:700; font-size:40px;
+  line-height:1.15; color:hsl(161.0, 56.0%, 36.0%); opacity:0; }
+.cell .t { position:absolute; left:26px; right:26px; bottom:22px;
+  font-size:20px; color:hsl(189, 16%, 38%); }
+.bar { height:8px; background:hsl(161.0, 56.0%, 36.0%); border-radius:8px; margin-top:26px;
+  width:180px; }
+.wash { position:absolute; inset:0;
+  background:radial-gradient(circle at 42% 8%, hsl(189, 62%, 88%) 0%, transparent 66%); }
+</style></head>
+<body><div id="root" data-composition-id="recap" data-width="1920" data-height="1080">
+  <div class="wash"></div>
+  <div id="wrap">
+    <h1>आज क्या सीखा<small>recall it before the answer turns over</small></h1>
+    <div class="bar"></div>
+    <div class="grid"><div class="cell"><div class="q">लोकोक्ती — मराठी की लोकसुभाषितें; मराठी में उन्हें 'म्हण' कहते हैं</div><div class="a">लोकोक्ती</div><div class="t">proverb — Marathi calls a whole-sentence saying a म्हण</div></div><div class="cell"><div class="q">अति सर्वत्र वर्जयेत — हर वस्तु में अतिरेक नुकसानदायक</div><div class="a">अति तेथे माती</div><div class="t">even too much earth (माती) harms: excess ruins anything, even the plainest good</div></div><div class="cell"><div class="q">अंधों में काना राजा</div><div class="a">वासरात लंगडी गाय शहाणी</div><div class="t">in a village of the limping, the lame cow is wise: a small talent looks big in a weak crowd</div></div><div class="cell"><div class="q">रोज़ दस मिनट मराठी बोलोगे तो एक साल में काफी अच्छा आ जाएगा — बूंद-बूंद से झरना भरता है।</div><div class="a">रोज दहा मिनिटं मराठी बोलल्यास एका वर्षात खूप चांगलं येईल — थेंबे थेंबे तळे साचे।</div><div class="t">the proverb applied to language learning — ten minutes a day</div></div><div class="cell"><div class="q">रोज़ बारह घंटे काम करके सेहत बिगड़ गई — हर वस्तु में अतिरेक नुकसानदायक।</div><div class="a">रोज बारा तास काम करून आरोग्य बिघडलं — अति तेथे माती।</div><div class="t">the proverb for overwork — twelve-hour days</div></div><div class="cell"><div class="q">अपने गाँव में वह बहुत शाणा माना जाता है, पर शहर में कुछ नहीं — अंधों में काना राजा।</div><div class="a">आपल्या गावात तो खूप शहाणा मानला जातो, पण शहरात काहीच नाही — वासरात लंगडी गाय शहाणी।</div><div class="t">the proverb for the big fish of a small pond</div></div><div class="cell"><div class="q">सवाल आया इसलिए वह बैठ गया, कुछ नहीं बोलता — नमक में फँसा चूहा।</div><div class="a">प्रश्न आला म्हणून तो बैसून गेला, काहीही बोलत नाही — मिठात पडलेला उंदीर।</div><div class="t">the proverb for the person gone mute under a question</div></div><div class="cell"><div class="q">कहावटें सीखने के बाद मराठी बोलने में अब जान आ गई है।</div><div class="a">म्हण शिकल्यावर मराठी बोलण्यात आता जीव आला।</div><div class="t">closing card — the proverbs put life into your Marathi</div></div></div>
+  </div>
+  <div class="hint">मराठी याद कीजिए</div>
+</div>
+<script>
+(function () {
+  var tl = gsap.timeline({ paused: true });
+  tl.fromTo("h1", { opacity: 0, y: 18 },
+            { opacity: 1, y: 0, duration: .4, ease: "power2.out" }, .1);
+  tl.fromTo(".bar", { scaleX: 0, transformOrigin: "0 50%" },
+            { scaleX: 1, duration: .35 }, .45);
+  tl.to(".hint", { opacity: 1, duration: .3 }, .6);
+  tl.to(".cell", { opacity: 1, duration: .22, stagger: .08 }, .6);
+  // the answers hold until 9 s: that is the recall window, spoken by the
+  // narrator, not just a slide change
+  tl.to(".cell .q", { opacity: 0, duration: .3, stagger: .09 }, 9.0);
+  tl.to(".cell .a", { opacity: 1, duration: .3, stagger: .09,
+                       ease: "power2.out" }, 9.05);
+  tl.to(".hint", { opacity: 0, duration: .2 }, 9.0);
+  window.__timelines = window.__timelines || {};
+  window.__timelines["recap"] = tl;
+  tl.seek(0);
+})();
+</script></body></html>
