@@ -1,0 +1,1072 @@
+{
+ "schema": 2,
+ "deck": "L28-D3",
+ "theme": "Reading Notices & Forms",
+ "lesson": "L28",
+ "themed": true,
+ "cards": 40,
+ "seconds": 636.628,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\AppData\\Local\\Temp\\opencode\\course-work\\L28-D3\\hf",
+ "pack": "marathi",
+ "layout": "stack",
+ "blocks": [
+  {
+   "id": "intro",
+   "start": 0.0,
+   "seconds": 15
+  },
+  {
+   "id": "c000",
+   "start": 15.0,
+   "seconds": 17.01
+  },
+  {
+   "id": "c001",
+   "start": 32.01,
+   "seconds": 13.73
+  },
+  {
+   "id": "c002",
+   "start": 45.74,
+   "seconds": 16.026
+  },
+  {
+   "id": "c003",
+   "start": 61.766,
+   "seconds": 15.738
+  },
+  {
+   "id": "c004",
+   "start": 77.504,
+   "seconds": 16.842
+  },
+  {
+   "id": "c005",
+   "start": 94.346,
+   "seconds": 15.282
+  },
+  {
+   "id": "c006",
+   "start": 109.628,
+   "seconds": 13.49
+  },
+  {
+   "id": "c007",
+   "start": 123.118,
+   "seconds": 15.45
+  },
+  {
+   "id": "c008",
+   "start": 138.568,
+   "seconds": 16.17
+  },
+  {
+   "id": "c009",
+   "start": 154.738,
+   "seconds": 15.09
+  },
+  {
+   "id": "c010",
+   "start": 169.828,
+   "seconds": 14.874
+  },
+  {
+   "id": "c011",
+   "start": 184.702,
+   "seconds": 15.378
+  },
+  {
+   "id": "c012",
+   "start": 200.08,
+   "seconds": 15.33
+  },
+  {
+   "id": "c013",
+   "start": 215.41,
+   "seconds": 15.09
+  },
+  {
+   "id": "c014",
+   "start": 230.5,
+   "seconds": 14.394
+  },
+  {
+   "id": "c015",
+   "start": 244.894,
+   "seconds": 14.01
+  },
+  {
+   "id": "c016",
+   "start": 258.904,
+   "seconds": 15.018
+  },
+  {
+   "id": "c017",
+   "start": 273.922,
+   "seconds": 14.73
+  },
+  {
+   "id": "c018",
+   "start": 288.652,
+   "seconds": 15.69
+  },
+  {
+   "id": "c019",
+   "start": 304.342,
+   "seconds": 16.146
+  },
+  {
+   "id": "c020",
+   "start": 320.488,
+   "seconds": 14.058
+  },
+  {
+   "id": "c021",
+   "start": 334.546,
+   "seconds": 14.13
+  },
+  {
+   "id": "c022",
+   "start": 348.676,
+   "seconds": 15.018
+  },
+  {
+   "id": "c023",
+   "start": 363.694,
+   "seconds": 15.33
+  },
+  {
+   "id": "c024",
+   "start": 379.024,
+   "seconds": 14.706
+  },
+  {
+   "id": "c025",
+   "start": 393.73,
+   "seconds": 15.282
+  },
+  {
+   "id": "c026",
+   "start": 409.012,
+   "seconds": 16.53
+  },
+  {
+   "id": "c027",
+   "start": 425.542,
+   "seconds": 14.558
+  },
+  {
+   "id": "c028",
+   "start": 440.1,
+   "seconds": 12.242
+  },
+  {
+   "id": "c029",
+   "start": 452.342,
+   "seconds": 14.306
+  },
+  {
+   "id": "c030",
+   "start": 466.648,
+   "seconds": 13.73
+  },
+  {
+   "id": "c031",
+   "start": 480.378,
+   "seconds": 13.502
+  },
+  {
+   "id": "c032",
+   "start": 493.88,
+   "seconds": 16.766
+  },
+  {
+   "id": "c033",
+   "start": 510.646,
+   "seconds": 15.174
+  },
+  {
+   "id": "c034",
+   "start": 525.82,
+   "seconds": 12.254
+  },
+  {
+   "id": "c035",
+   "start": 538.074,
+   "seconds": 14.018
+  },
+  {
+   "id": "c036",
+   "start": 552.092,
+   "seconds": 12.65
+  },
+  {
+   "id": "c037",
+   "start": 564.742,
+   "seconds": 13.334
+  },
+  {
+   "id": "c038",
+   "start": 578.076,
+   "seconds": 13.238
+  },
+  {
+   "id": "c039",
+   "start": 591.314,
+   "seconds": 15.314
+  },
+  {
+   "id": "recap",
+   "start": 606.628,
+   "seconds": 15.0
+  },
+  {
+   "id": "cta",
+   "start": 621.628,
+   "seconds": 15.0
+  }
+ ],
+ "timeline": [
+  {
+   "i": 0,
+   "t": 15.0,
+   "id": "g:notice-000",
+   "mr": "सूचना",
+   "hi": "सूचना — कार्यालय/शासन की औपचारिक सूचना",
+   "en": "notice — the word a printed notice or a board outside an office door starts with",
+   "type": "sentence",
+   "seconds": 17.01,
+   "beats": {
+    "i": 0,
+    "start": 15.0,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 7.866,
+    "shadow": 11.002,
+    "turn2": 13.174,
+    "reveal": 15.71,
+    "seconds": 17.01
+   }
+  },
+  {
+   "i": 1,
+   "t": 32.01,
+   "id": "g:notice-001",
+   "mr": "सार्वजनिक सूचना",
+   "hi": "सार्वजनिक सूचना — जनता के लिए छपाई हुई सूचना",
+   "en": "public notice — सार्वजनिक (public) + सूचना",
+   "type": "sentence",
+   "seconds": 13.73,
+   "beats": {
+    "i": 1,
+    "start": 32.01,
+    "listen": 0.5,
+    "gloss": 3.42,
+    "turn": 9.066,
+    "shadow": 12.43,
+    "turn2": 12.43,
+    "reveal": 12.43,
+    "seconds": 13.73
+   }
+  },
+  {
+   "i": 2,
+   "t": 45.74,
+   "id": "g:notice-002",
+   "mr": "जाहिरात",
+   "hi": "जाहिरात — विज्ञापन/घोषित बात",
+   "en": "advertisement / public notice — the printed जाहिरात",
+   "type": "sentence",
+   "seconds": 16.026,
+   "beats": {
+    "i": 2,
+    "start": 45.74,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 6.882,
+    "shadow": 10.018,
+    "turn2": 12.19,
+    "reveal": 14.726,
+    "seconds": 16.026
+   }
+  },
+  {
+   "i": 3,
+   "t": 61.766,
+   "id": "g:notice-003",
+   "mr": "घोषणा",
+   "hi": "घोषणा — प्राधिकरण की घोषणा",
+   "en": "announcement / declaration — the authority's घोषणा",
+   "type": "sentence",
+   "seconds": 15.738,
+   "beats": {
+    "i": 3,
+    "start": 61.766,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 6.594,
+    "shadow": 9.73,
+    "turn2": 11.902,
+    "reveal": 14.438,
+    "seconds": 15.738
+   }
+  },
+  {
+   "i": 4,
+   "t": 77.504,
+   "id": "g:notice-004",
+   "mr": "अधिसूचना",
+   "hi": "अधिसूचना — शासन की आधिकारिक अधिसूचना",
+   "en": "official notification, gazette order — अधि + सूचना",
+   "type": "sentence",
+   "seconds": 16.842,
+   "beats": {
+    "i": 4,
+    "start": 77.504,
+    "listen": 0.5,
+    "gloss": 2.82,
+    "turn": 7.698,
+    "shadow": 10.834,
+    "turn2": 13.006,
+    "reveal": 15.542,
+    "seconds": 16.842
+   }
+  },
+  {
+   "i": 5,
+   "t": 94.346,
+   "id": "g:notice-005",
+   "mr": "नोंद",
+   "hi": "नोंद — दर्ज की गई बात",
+   "en": "note / entry recorded — the noun at the heart of the official passive",
+   "type": "sentence",
+   "seconds": 15.282,
+   "beats": {
+    "i": 5,
+    "start": 94.346,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 6.138,
+    "shadow": 9.274,
+    "turn2": 11.446,
+    "reveal": 13.982,
+    "seconds": 15.282
+   }
+  },
+  {
+   "i": 6,
+   "t": 109.628,
+   "id": "g:notice-006",
+   "mr": "नोंद घेतली जाते",
+   "hi": "नोंद की जाती है — सरकारी भाषा का निष्क्रिय रूप",
+   "en": "the passive of official notices: नोंद घेतली जाते — 'it is noted / it is recorded'",
+   "type": "sentence",
+   "seconds": 13.49,
+   "beats": {
+    "i": 6,
+    "start": 109.628,
+    "listen": 0.5,
+    "gloss": 3.42,
+    "turn": 8.826,
+    "shadow": 12.19,
+    "turn2": 12.19,
+    "reveal": 12.19,
+    "seconds": 13.49
+   }
+  },
+  {
+   "i": 7,
+   "t": 123.118,
+   "id": "g:notice-007",
+   "mr": "कृपया लक्षात घ्या",
+   "hi": "कृपया ध्यान दें",
+   "en": "please note — the polite imperative that opens a notice",
+   "type": "sentence",
+   "seconds": 15.45,
+   "beats": {
+    "i": 7,
+    "start": 123.118,
+    "listen": 0.5,
+    "gloss": 3.228,
+    "turn": 5.73,
+    "shadow": 9.01,
+    "turn2": 11.47,
+    "reveal": 14.15,
+    "seconds": 15.45
+   }
+  },
+  {
+   "i": 8,
+   "t": 138.568,
+   "id": "g:notice-008",
+   "mr": "प्राधिकार",
+   "hi": "प्राधिकार — अधिकार रखने वाली संस्था",
+   "en": "authority — the office that issues the order",
+   "type": "sentence",
+   "seconds": 16.17,
+   "beats": {
+    "i": 8,
+    "start": 138.568,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 7.026,
+    "shadow": 10.162,
+    "turn2": 12.334,
+    "reveal": 14.87,
+    "seconds": 16.17
+   }
+  },
+  {
+   "i": 9,
+   "t": 154.738,
+   "id": "g:notice-009",
+   "mr": "अधिकृत",
+   "hi": "अधिकृत — आधिकारिक",
+   "en": "official — अधिकृत as in an official document or letterhead",
+   "type": "sentence",
+   "seconds": 15.09,
+   "beats": {
+    "i": 9,
+    "start": 154.738,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 5.946,
+    "shadow": 9.082,
+    "turn2": 11.254,
+    "reveal": 13.79,
+    "seconds": 15.09
+   }
+  },
+  {
+   "i": 10,
+   "t": 169.828,
+   "id": "g:notice-010",
+   "mr": "नियमांनुसार",
+   "hi": "नियमों के अनुसार",
+   "en": "according to the rules — the standard 'as per rules' of official Marathi",
+   "type": "sentence",
+   "seconds": 14.874,
+   "beats": {
+    "i": 10,
+    "start": 169.828,
+    "listen": 0.5,
+    "gloss": 2.94,
+    "turn": 5.634,
+    "shadow": 8.794,
+    "turn2": 11.014,
+    "reveal": 13.574,
+    "seconds": 14.874
+   }
+  },
+  {
+   "i": 11,
+   "t": 184.702,
+   "id": "g:notice-011",
+   "mr": "लागू",
+   "hi": "लागू — मान्य/चलने वाला",
+   "en": "applicable / in force — बंधन लागू आहे, the condition applies",
+   "type": "sentence",
+   "seconds": 15.378,
+   "beats": {
+    "i": 11,
+    "start": 184.702,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 6.234,
+    "shadow": 9.37,
+    "turn2": 11.542,
+    "reveal": 14.078,
+    "seconds": 15.378
+   }
+  },
+  {
+   "i": 12,
+   "t": 200.08,
+   "id": "g:notice-012",
+   "mr": "बंधन",
+   "hi": "शर्त — लागू होना ज़रूरी",
+   "en": "condition / binding restriction",
+   "type": "sentence",
+   "seconds": 15.33,
+   "beats": {
+    "i": 12,
+    "start": 200.08,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 6.186,
+    "shadow": 9.322,
+    "turn2": 11.494,
+    "reveal": 14.03,
+    "seconds": 15.33
+   }
+  },
+  {
+   "i": 13,
+   "t": 215.41,
+   "id": "g:notice-013",
+   "mr": "मुदत",
+   "hi": "मुदत — निर्धारित अवधि",
+   "en": "term / deadline — the window a notice gives you",
+   "type": "sentence",
+   "seconds": 15.09,
+   "beats": {
+    "i": 13,
+    "start": 215.41,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 5.946,
+    "shadow": 9.082,
+    "turn2": 11.254,
+    "reveal": 13.79,
+    "seconds": 15.09
+   }
+  },
+  {
+   "i": 14,
+   "t": 230.5,
+   "id": "g:notice-014",
+   "mr": "नाव",
+   "hi": "नाव — नाम",
+   "en": "name — the first field of every form",
+   "type": "sentence",
+   "seconds": 14.394,
+   "beats": {
+    "i": 14,
+    "start": 230.5,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 5.25,
+    "shadow": 8.386,
+    "turn2": 10.558,
+    "reveal": 13.094,
+    "seconds": 14.394
+   }
+  },
+  {
+   "i": 15,
+   "t": 244.894,
+   "id": "g:notice-015",
+   "mr": "पूर्ण नाव",
+   "hi": "पूरा नाम",
+   "en": "full name — no initials, no short forms",
+   "type": "sentence",
+   "seconds": 14.01,
+   "beats": {
+    "i": 15,
+    "start": 244.894,
+    "listen": 0.5,
+    "gloss": 2.676,
+    "turn": 4.866,
+    "shadow": 8.002,
+    "turn2": 10.174,
+    "reveal": 12.71,
+    "seconds": 14.01
+   }
+  },
+  {
+   "i": 16,
+   "t": 258.904,
+   "id": "g:notice-016",
+   "mr": "पत्ता",
+   "hi": "पता — निवासी पत्ता",
+   "en": "address — where the reply will be sent",
+   "type": "sentence",
+   "seconds": 15.018,
+   "beats": {
+    "i": 16,
+    "start": 258.904,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 5.874,
+    "shadow": 9.01,
+    "turn2": 11.182,
+    "reveal": 13.718,
+    "seconds": 15.018
+   }
+  },
+  {
+   "i": 17,
+   "t": 273.922,
+   "id": "g:notice-017",
+   "mr": "मोबाईल नंबर",
+   "hi": "मोबाइल नंबर",
+   "en": "mobile number — मोबाईल + नंबर, the digits-only field printed on a Marathi form",
+   "type": "sentence",
+   "seconds": 14.73,
+   "beats": {
+    "i": 17,
+    "start": 273.922,
+    "listen": 0.5,
+    "gloss": 3.012,
+    "turn": 5.394,
+    "shadow": 8.578,
+    "turn2": 10.846,
+    "reveal": 13.43,
+    "seconds": 14.73
+   }
+  },
+  {
+   "i": 18,
+   "t": 288.652,
+   "id": "g:notice-018",
+   "mr": "दूरध्वनी नंबर",
+   "hi": "टेलीफोन नंबर",
+   "en": "telephone number — दूरध्वनी, the formal word for a phone line",
+   "type": "sentence",
+   "seconds": 15.69,
+   "beats": {
+    "i": 18,
+    "start": 288.652,
+    "listen": 0.5,
+    "gloss": 3.324,
+    "turn": 5.826,
+    "shadow": 9.142,
+    "turn2": 11.674,
+    "reveal": 14.39,
+    "seconds": 15.69
+   }
+  },
+  {
+   "i": 19,
+   "t": 304.342,
+   "id": "g:notice-019",
+   "mr": "जन्मतारीख",
+   "hi": "जन्मतारीख़ — जन्म की तारीख़",
+   "en": "date of birth — जन्मतारीख, also written जन्मदिनांक",
+   "type": "sentence",
+   "seconds": 16.146,
+   "beats": {
+    "i": 19,
+    "start": 304.342,
+    "listen": 0.5,
+    "gloss": 2.868,
+    "turn": 7.002,
+    "shadow": 10.138,
+    "turn2": 12.31,
+    "reveal": 14.846,
+    "seconds": 16.146
+   }
+  },
+  {
+   "i": 20,
+   "t": 320.488,
+   "id": "g:notice-020",
+   "mr": "ई-मेल",
+   "hi": "ई-मेल पत्ता",
+   "en": "e-mail — the ई-मेल field on a Marathi form",
+   "type": "sentence",
+   "seconds": 14.058,
+   "beats": {
+    "i": 20,
+    "start": 320.488,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 4.914,
+    "shadow": 8.05,
+    "turn2": 10.222,
+    "reveal": 12.758,
+    "seconds": 14.058
+   }
+  },
+  {
+   "i": 21,
+   "t": 334.546,
+   "id": "g:notice-021",
+   "mr": "स्वाक्षरी",
+   "hi": "हस्ताक्षर",
+   "en": "signature — स्वाक्षरी is the formal word",
+   "type": "sentence",
+   "seconds": 14.13,
+   "beats": {
+    "i": 21,
+    "start": 334.546,
+    "listen": 0.5,
+    "gloss": 2.772,
+    "turn": 4.986,
+    "shadow": 8.122,
+    "turn2": 10.294,
+    "reveal": 12.83,
+    "seconds": 14.13
+   }
+  },
+  {
+   "i": 22,
+   "t": 348.676,
+   "id": "g:notice-022",
+   "mr": "तारीख",
+   "hi": "तारीख़ — दिनांक",
+   "en": "date — तारीख fills the last line of every form",
+   "type": "sentence",
+   "seconds": 15.018,
+   "beats": {
+    "i": 22,
+    "start": 348.676,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 5.874,
+    "shadow": 9.01,
+    "turn2": 11.182,
+    "reveal": 13.718,
+    "seconds": 15.018
+   }
+  },
+  {
+   "i": 23,
+   "t": 363.694,
+   "id": "g:notice-023",
+   "mr": "विभाग",
+   "hi": "विभाग — शाखा/कार्यालय",
+   "en": "department / section — विभाग on a form says which office you belong to",
+   "type": "sentence",
+   "seconds": 15.33,
+   "beats": {
+    "i": 23,
+    "start": 363.694,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 6.186,
+    "shadow": 9.322,
+    "turn2": 11.494,
+    "reveal": 14.03,
+    "seconds": 15.33
+   }
+  },
+  {
+   "i": 24,
+   "t": 379.024,
+   "id": "g:notice-024",
+   "mr": "भरावे",
+   "hi": "भरना है — ज़रूरी",
+   "en": "must be filled in — the instruction भरावे printed on a form",
+   "type": "sentence",
+   "seconds": 14.706,
+   "beats": {
+    "i": 24,
+    "start": 379.024,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 5.562,
+    "shadow": 8.698,
+    "turn2": 10.87,
+    "reveal": 13.406,
+    "seconds": 14.706
+   }
+  },
+  {
+   "i": 25,
+   "t": 393.73,
+   "id": "g:notice-025",
+   "mr": "रिकामी ठेवावे",
+   "hi": "खाली छोड़ना है",
+   "en": "leave blank — रिकामी ठेवावे, what a form says when a field is not for you",
+   "type": "sentence",
+   "seconds": 15.282,
+   "beats": {
+    "i": 25,
+    "start": 393.73,
+    "listen": 0.5,
+    "gloss": 3.18,
+    "turn": 5.658,
+    "shadow": 8.914,
+    "turn2": 11.326,
+    "reveal": 13.982,
+    "seconds": 15.282
+   }
+  },
+  {
+   "i": 26,
+   "t": 409.012,
+   "id": "g:notice-026",
+   "mr": "फक्त मोठ्या अक्षरात",
+   "hi": "सिर्फ बड़े अक्षरों में",
+   "en": "in capital letters only — फक्त मोठ्या अक्षरात लिहा",
+   "type": "sentence",
+   "seconds": 16.53,
+   "beats": {
+    "i": 26,
+    "start": 409.012,
+    "listen": 0.5,
+    "gloss": 3.468,
+    "turn": 6.378,
+    "shadow": 9.766,
+    "turn2": 12.442,
+    "reveal": 15.23,
+    "seconds": 16.53
+   }
+  },
+  {
+   "i": 27,
+   "t": 425.542,
+   "id": "g:notice-027",
+   "mr": "येथे असल्याची नोंद घेतली जाते की…",
+   "hi": "यहाँ इस बात का उल्लेख किया जाता है कि…",
+   "en": "the passive of official notices: नोंद घेतली जाते — 'it is recorded here that…'",
+   "type": "sentence",
+   "seconds": 14.558,
+   "beats": {
+    "i": 27,
+    "start": 425.542,
+    "listen": 0.5,
+    "gloss": 4.908,
+    "turn": 9.234,
+    "shadow": 13.258,
+    "turn2": 13.258,
+    "reveal": 13.258,
+    "seconds": 14.558
+   }
+  },
+  {
+   "i": 28,
+   "t": 440.1,
+   "id": "g:notice-028",
+   "mr": "कृपया लक्षात घ्यावयाची की…",
+   "hi": "कृपया ध्यान रखना चाहिए कि…",
+   "en": "please note that… — कृपया लक्षात घ्या in its longer official form घ्यावयाची",
+   "type": "sentence",
+   "seconds": 12.242,
+   "beats": {
+    "i": 28,
+    "start": 440.1,
+    "listen": 0.5,
+    "gloss": 3.9,
+    "turn": 7.362,
+    "shadow": 10.942,
+    "turn2": 10.942,
+    "reveal": 10.942,
+    "seconds": 12.242
+   }
+  },
+  {
+   "i": 29,
+   "t": 452.342,
+   "id": "g:notice-029",
+   "mr": "सर्व नागरकांना कळविण्यात येते की…",
+   "hi": "सभी नागरिकों को सूचित किया जाता है कि…",
+   "en": "all citizens are being informed that… — कळविण्यात येते, the notice's way of saying 'this is announced'",
+   "type": "sentence",
+   "seconds": 14.306,
+   "beats": {
+    "i": 29,
+    "start": 452.342,
+    "listen": 0.5,
+    "gloss": 4.74,
+    "turn": 9.066,
+    "shadow": 13.006,
+    "turn2": 13.006,
+    "reveal": 13.006,
+    "seconds": 14.306
+   }
+  },
+  {
+   "i": 30,
+   "t": 466.648,
+   "id": "g:notice-030",
+   "mr": "प्राधिकाराने ही घोषणा केली आहे.",
+   "hi": "प्राधिकारी ने यह घोषणा जारी की है।",
+   "en": "the authority has issued this announcement — प्राधिकार + णे (agent) + केली आहे (perfect)",
+   "type": "sentence",
+   "seconds": 13.73,
+   "beats": {
+    "i": 30,
+    "start": 466.648,
+    "listen": 0.5,
+    "gloss": 4.548,
+    "turn": 8.562,
+    "shadow": 12.43,
+    "turn2": 12.43,
+    "reveal": 12.43,
+    "seconds": 13.73
+   }
+  },
+  {
+   "i": 31,
+   "t": 480.378,
+   "id": "g:notice-031",
+   "mr": "नियमांनुसार हे बंधन लागू आहे.",
+   "hi": "नियमों के अनुसार यह शर्त लागू है।",
+   "en": "according to the rules, this condition applies — लागू आहे, 'is in force'",
+   "type": "sentence",
+   "seconds": 13.502,
+   "beats": {
+    "i": 31,
+    "start": 480.378,
+    "listen": 0.5,
+    "gloss": 4.524,
+    "turn": 8.346,
+    "shadow": 12.202,
+    "turn2": 12.202,
+    "reveal": 12.202,
+    "seconds": 13.502
+   }
+  },
+  {
+   "i": 32,
+   "t": 493.88,
+   "id": "g:notice-032",
+   "mr": "मुदत पूर्ण झाल्यानंतर अर्ज स्वीकारला जाणार नाही.",
+   "hi": "अवधि पूरी होने के बाद आवेदन स्वीकार नहीं किया जाएगा।",
+   "en": "after the term ends the application will not be accepted — the passive future स्वीकारला जाणार नाही",
+   "type": "sentence",
+   "seconds": 16.766,
+   "beats": {
+    "i": 32,
+    "start": 493.88,
+    "listen": 0.5,
+    "gloss": 5.844,
+    "turn": 11.034,
+    "shadow": 15.466,
+    "turn2": 15.466,
+    "reveal": 15.466,
+    "seconds": 16.766
+   }
+  },
+  {
+   "i": 33,
+   "t": 510.646,
+   "id": "g:notice-033",
+   "mr": "जाहिरातीत निर्धारित केलेली तारीख पाळली जाणे आवश्यक आहे.",
+   "hi": "विज्ञापन में निर्धारित तारीख़ का पालन करना आवश्यक है।",
+   "en": "the date fixed in the advertisement must be observed — पाळली जाणे आवश्यक आहे, 'must be kept'",
+   "type": "sentence",
+   "seconds": 15.174,
+   "beats": {
+    "i": 33,
+    "start": 510.646,
+    "listen": 0.5,
+    "gloss": 6.66,
+    "turn": 11.874,
+    "shadow": 13.874,
+    "turn2": 13.874,
+    "reveal": 13.874,
+    "seconds": 15.174
+   }
+  },
+  {
+   "i": 34,
+   "t": 525.82,
+   "id": "g:notice-034",
+   "mr": "अर्ज वेळेवर दाखल करावा.",
+   "hi": "आवेदन समय पर जमा करना है।",
+   "en": "submit the application on time — दाखल करावे/करावा, the office verb for filing",
+   "type": "sentence",
+   "seconds": 12.254,
+   "beats": {
+    "i": 34,
+    "start": 525.82,
+    "listen": 0.5,
+    "gloss": 3.924,
+    "turn": 7.362,
+    "shadow": 10.954,
+    "turn2": 10.954,
+    "reveal": 10.954,
+    "seconds": 12.254
+   }
+  },
+  {
+   "i": 35,
+   "t": 538.074,
+   "id": "g:notice-035",
+   "mr": "दाखल करण्याची शेवटची तारीख बघा.",
+   "hi": "जमा करने की आख़िरी तारीख़ देखें।",
+   "en": "check the last date for submission — शेवटची तारीख, the deadline line",
+   "type": "sentence",
+   "seconds": 14.018,
+   "beats": {
+    "i": 35,
+    "start": 538.074,
+    "listen": 0.5,
+    "gloss": 4.788,
+    "turn": 8.754,
+    "shadow": 12.718,
+    "turn2": 12.718,
+    "reveal": 12.718,
+    "seconds": 14.018
+   }
+  },
+  {
+   "i": 36,
+   "t": 552.092,
+   "id": "g:notice-036",
+   "mr": "तक्रार असल्यास संपर्क करा: …",
+   "hi": "शिकायत होने पर संपर्क करें: …",
+   "en": "if you have a complaint, contact: … — तक्रार असल्यास, the conditional of a notice",
+   "type": "sentence",
+   "seconds": 12.65,
+   "beats": {
+    "i": 36,
+    "start": 552.092,
+    "listen": 0.5,
+    "gloss": 4.02,
+    "turn": 7.722,
+    "shadow": 11.35,
+    "turn2": 11.35,
+    "reveal": 11.35,
+    "seconds": 12.65
+   }
+  },
+  {
+   "i": 37,
+   "t": 564.742,
+   "id": "g:notice-037",
+   "mr": "या तक्रारीचा तपास करण्यात येईल.",
+   "hi": "इस शिकायत की जाँच की जाएगी।",
+   "en": "this complaint will be investigated — the passive future तपास करण्यात येईल",
+   "type": "sentence",
+   "seconds": 13.334,
+   "beats": {
+    "i": 37,
+    "start": 564.742,
+    "listen": 0.5,
+    "gloss": 4.476,
+    "turn": 8.202,
+    "shadow": 12.034,
+    "turn2": 12.034,
+    "reveal": 12.034,
+    "seconds": 13.334
+   }
+  },
+  {
+   "i": 38,
+   "t": 578.076,
+   "id": "g:notice-038",
+   "mr": "स्वाक्षरी करा आणि तारीख लिहा.",
+   "hi": "हस्ताक्षर करें और तारीख़ लिखें।",
+   "en": "sign and write the date — the two imperatives at the bottom of every form",
+   "type": "sentence",
+   "seconds": 13.238,
+   "beats": {
+    "i": 38,
+    "start": 578.076,
+    "listen": 0.5,
+    "gloss": 4.308,
+    "turn": 8.178,
+    "shadow": 11.938,
+    "turn2": 11.938,
+    "reveal": 11.938,
+    "seconds": 13.238
+   }
+  },
+  {
+   "i": 39,
+   "t": 591.314,
+   "id": "g:notice-039",
+   "mr": "जी जागा लागू नाही, ती रिकामी ठेवावी.",
+   "hi": "जो जगह लागू नहीं है, वो खाली छोड़ें।",
+   "en": "whatever field does not apply, leave blank — रिकामी ठेवावी, the instruction forms end with",
+   "type": "sentence",
+   "seconds": 15.314,
+   "beats": {
+    "i": 39,
+    "start": 591.314,
+    "listen": 0.5,
+    "gloss": 5.364,
+    "turn": 9.786,
+    "shadow": 14.014,
+    "turn2": 14.014,
+    "reveal": 14.014,
+    "seconds": 15.314
+   }
+  }
+ ]
+}

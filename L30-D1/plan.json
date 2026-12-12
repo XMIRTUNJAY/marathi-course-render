@@ -1,0 +1,1072 @@
+{
+ "schema": 2,
+ "deck": "L30-D1",
+ "theme": "Humour, Sarcasm & Nuance",
+ "lesson": "L30",
+ "themed": true,
+ "cards": 40,
+ "seconds": 623.196,
+ "fps": 24,
+ "project": "C:\\Users\\kumar\\AppData\\Local\\Temp\\opencode\\course-work\\L30-D1\\hf",
+ "pack": "marathi",
+ "layout": "wide",
+ "blocks": [
+  {
+   "id": "intro",
+   "start": 0.0,
+   "seconds": 15
+  },
+  {
+   "id": "c000",
+   "start": 15.0,
+   "seconds": 15.81
+  },
+  {
+   "id": "c001",
+   "start": 30.81,
+   "seconds": 14.37
+  },
+  {
+   "id": "c002",
+   "start": 45.18,
+   "seconds": 16.866
+  },
+  {
+   "id": "c003",
+   "start": 62.046,
+   "seconds": 12.434
+  },
+  {
+   "id": "c004",
+   "start": 74.48,
+   "seconds": 17.226
+  },
+  {
+   "id": "c005",
+   "start": 91.706,
+   "seconds": 14.202
+  },
+  {
+   "id": "c006",
+   "start": 105.908,
+   "seconds": 11.942
+  },
+  {
+   "id": "c007",
+   "start": 117.85,
+   "seconds": 13.538
+  },
+  {
+   "id": "c008",
+   "start": 131.388,
+   "seconds": 13.214
+  },
+  {
+   "id": "c009",
+   "start": 144.602,
+   "seconds": 14.774
+  },
+  {
+   "id": "c010",
+   "start": 159.376,
+   "seconds": 13.466
+  },
+  {
+   "id": "c011",
+   "start": 172.842,
+   "seconds": 14.634
+  },
+  {
+   "id": "c012",
+   "start": 187.476,
+   "seconds": 14.61
+  },
+  {
+   "id": "c013",
+   "start": 202.086,
+   "seconds": 16.434
+  },
+  {
+   "id": "c014",
+   "start": 218.52,
+   "seconds": 16.434
+  },
+  {
+   "id": "c015",
+   "start": 234.954,
+   "seconds": 15.378
+  },
+  {
+   "id": "c016",
+   "start": 250.332,
+   "seconds": 14.73
+  },
+  {
+   "id": "c017",
+   "start": 265.062,
+   "seconds": 14.898
+  },
+  {
+   "id": "c018",
+   "start": 279.96,
+   "seconds": 14.906
+  },
+  {
+   "id": "c019",
+   "start": 294.866,
+   "seconds": 14.61
+  },
+  {
+   "id": "c020",
+   "start": 309.476,
+   "seconds": 17.346
+  },
+  {
+   "id": "c021",
+   "start": 326.822,
+   "seconds": 14.562
+  },
+  {
+   "id": "c022",
+   "start": 341.384,
+   "seconds": 16.602
+  },
+  {
+   "id": "c023",
+   "start": 357.986,
+   "seconds": 15.738
+  },
+  {
+   "id": "c024",
+   "start": 373.724,
+   "seconds": 17.226
+  },
+  {
+   "id": "c025",
+   "start": 390.95,
+   "seconds": 15.306
+  },
+  {
+   "id": "c026",
+   "start": 406.256,
+   "seconds": 13.886
+  },
+  {
+   "id": "c027",
+   "start": 420.142,
+   "seconds": 15.098
+  },
+  {
+   "id": "c028",
+   "start": 435.24,
+   "seconds": 12.662
+  },
+  {
+   "id": "c029",
+   "start": 447.902,
+   "seconds": 11.918
+  },
+  {
+   "id": "c030",
+   "start": 459.82,
+   "seconds": 11.87
+  },
+  {
+   "id": "c031",
+   "start": 471.69,
+   "seconds": 11.75
+  },
+  {
+   "id": "c032",
+   "start": 483.44,
+   "seconds": 12.098
+  },
+  {
+   "id": "c033",
+   "start": 495.538,
+   "seconds": 13.838
+  },
+  {
+   "id": "c034",
+   "start": 509.376,
+   "seconds": 14.234
+  },
+  {
+   "id": "c035",
+   "start": 523.61,
+   "seconds": 14.714
+  },
+  {
+   "id": "c036",
+   "start": 538.324,
+   "seconds": 13.106
+  },
+  {
+   "id": "c037",
+   "start": 551.43,
+   "seconds": 15.074
+  },
+  {
+   "id": "c038",
+   "start": 566.504,
+   "seconds": 13.034
+  },
+  {
+   "id": "c039",
+   "start": 579.538,
+   "seconds": 13.658
+  },
+  {
+   "id": "recap",
+   "start": 593.196,
+   "seconds": 15.0
+  },
+  {
+   "id": "cta",
+   "start": 608.196,
+   "seconds": 15.0
+  }
+ ],
+ "timeline": [
+  {
+   "i": 0,
+   "t": 15.0,
+   "id": "g:humor-000",
+   "mr": "छान आहे, ना?",
+   "hi": "अच्छा है, है ना?",
+   "en": "ना — the tag that turns a statement into a question, fishing for agreement",
+   "type": "sentence",
+   "seconds": 15.81,
+   "beats": {
+    "i": 0,
+    "start": 15.0,
+    "listen": 0.5,
+    "gloss": 3.276,
+    "turn": 5.994,
+    "shadow": 9.298,
+    "turn2": 11.806,
+    "reveal": 14.51,
+    "seconds": 15.81
+   }
+  },
+  {
+   "i": 1,
+   "t": 30.81,
+   "id": "g:humor-001",
+   "mr": "तू आलास का?",
+   "hi": "क्या तू आया?",
+   "en": "का — the yes/no particle, Marathi's क्या",
+   "type": "sentence",
+   "seconds": 14.37,
+   "beats": {
+    "i": 1,
+    "start": 30.81,
+    "listen": 0.5,
+    "gloss": 2.916,
+    "turn": 5.178,
+    "shadow": 8.326,
+    "turn2": 10.522,
+    "reveal": 13.07,
+    "seconds": 14.37
+   }
+  },
+  {
+   "i": 2,
+   "t": 45.18,
+   "id": "g:humor-002",
+   "mr": "मस्त आहे, ना रे?",
+   "hi": "मस्त है, है ना यार?",
+   "en": "ना रे? — the friendly tag; रे warms it into 'right, mate?'",
+   "type": "sentence",
+   "seconds": 16.866,
+   "beats": {
+    "i": 2,
+    "start": 45.18,
+    "listen": 0.5,
+    "gloss": 3.54,
+    "turn": 6.57,
+    "shadow": 9.994,
+    "turn2": 12.742,
+    "reveal": 15.566,
+    "seconds": 16.866
+   }
+  },
+  {
+   "i": 3,
+   "t": 62.046,
+   "id": "g:humor-003",
+   "mr": "अरे, उशिरा आलास रे!",
+   "hi": "अरे, देर से आ गया यार!",
+   "en": "रे — the warm 'mate/hey' tacked onto any sentence",
+   "type": "sentence",
+   "seconds": 12.434,
+   "beats": {
+    "i": 3,
+    "start": 62.046,
+    "listen": 0.5,
+    "gloss": 3.948,
+    "turn": 7.53,
+    "shadow": 11.134,
+    "turn2": 11.134,
+    "reveal": 11.134,
+    "seconds": 12.434
+   }
+  },
+  {
+   "i": 4,
+   "t": 74.48,
+   "id": "g:humor-004",
+   "mr": "अरे वा, असं नको!",
+   "hi": "अरे वाह, ऐसा मत करो!",
+   "en": "अरे वा — mild protest, a playful 'oh, don't!'",
+   "type": "sentence",
+   "seconds": 17.226,
+   "beats": {
+    "i": 4,
+    "start": 74.48,
+    "listen": 0.5,
+    "gloss": 3.588,
+    "turn": 6.882,
+    "shadow": 10.318,
+    "turn2": 13.09,
+    "reveal": 15.926,
+    "seconds": 17.226
+   }
+  },
+  {
+   "i": 5,
+   "t": 91.706,
+   "id": "g:humor-005",
+   "mr": "काम चललं?",
+   "hi": "काम हो गया क्या?",
+   "en": "चललं? — 'is it done / working?', checking a job or a deal",
+   "type": "sentence",
+   "seconds": 14.202,
+   "beats": {
+    "i": 5,
+    "start": 91.706,
+    "listen": 0.5,
+    "gloss": 2.652,
+    "turn": 5.058,
+    "shadow": 8.194,
+    "turn2": 10.366,
+    "reveal": 12.902,
+    "seconds": 14.202
+   }
+  },
+  {
+   "i": 6,
+   "t": 105.908,
+   "id": "g:humor-006",
+   "mr": "अरे बाप, इतकं उशीर!",
+   "hi": "अरे बाप, इतनी देर!",
+   "en": "अरे बाप — mild dismay, 'oh dear!'",
+   "type": "sentence",
+   "seconds": 11.942,
+   "beats": {
+    "i": 6,
+    "start": 105.908,
+    "listen": 0.5,
+    "gloss": 3.876,
+    "turn": 7.074,
+    "shadow": 10.642,
+    "turn2": 10.642,
+    "reveal": 10.642,
+    "seconds": 11.942
+   }
+  },
+  {
+   "i": 7,
+   "t": 117.85,
+   "id": "g:humor-007",
+   "mr": "अरे देवा! काय झालं?",
+   "hi": "अरे देवा! क्या हुआ?",
+   "en": "अरे देवा — 'oh God', dismay with a bigger sigh",
+   "type": "sentence",
+   "seconds": 13.538,
+   "beats": {
+    "i": 7,
+    "start": 117.85,
+    "listen": 0.5,
+    "gloss": 4.5,
+    "turn": 8.394,
+    "shadow": 12.238,
+    "turn2": 12.238,
+    "reveal": 12.238,
+    "seconds": 13.538
+   }
+  },
+  {
+   "i": 8,
+   "t": 131.388,
+   "id": "g:humor-008",
+   "mr": "अरेरे! चुकलं मला.",
+   "hi": "अरेरे! मेरी गलती।",
+   "en": "अरेरे — 'oops', a small stumble",
+   "type": "sentence",
+   "seconds": 13.214,
+   "beats": {
+    "i": 8,
+    "start": 131.388,
+    "listen": 0.5,
+    "gloss": 4.308,
+    "turn": 8.154,
+    "shadow": 11.914,
+    "turn2": 11.914,
+    "reveal": 11.914,
+    "seconds": 13.214
+   }
+  },
+  {
+   "i": 9,
+   "t": 144.602,
+   "id": "g:humor-009",
+   "mr": "आरया! इथे तू काय करतोयस?",
+   "hi": "आर्या! यहाँ तू क्या कर रहा है?",
+   "en": "आरया — the Marathi 'oh-ho!', pure surprise",
+   "type": "sentence",
+   "seconds": 14.774,
+   "beats": {
+    "i": 9,
+    "start": 144.602,
+    "listen": 0.5,
+    "gloss": 5.028,
+    "turn": 9.402,
+    "shadow": 13.474,
+    "turn2": 13.474,
+    "reveal": 13.474,
+    "seconds": 14.774
+   }
+  },
+  {
+   "i": 10,
+   "t": 159.376,
+   "id": "g:humor-010",
+   "mr": "बापरे! किती मोठं!",
+   "hi": "बापरे! कितना बड़ा!",
+   "en": "बापरे — 'goodness me / wow', mild wonder",
+   "type": "sentence",
+   "seconds": 13.466,
+   "beats": {
+    "i": 10,
+    "start": 159.376,
+    "listen": 0.5,
+    "gloss": 4.452,
+    "turn": 8.346,
+    "shadow": 12.166,
+    "turn2": 12.166,
+    "reveal": 12.166,
+    "seconds": 13.466
+   }
+  },
+  {
+   "i": 11,
+   "t": 172.842,
+   "id": "g:humor-011",
+   "mr": "हं, बरं.",
+   "hi": "हाँ, ठीक।",
+   "en": "हं — the filler 'uh-huh / yeah' while listening",
+   "type": "sentence",
+   "seconds": 14.634,
+   "beats": {
+    "i": 11,
+    "start": 172.842,
+    "listen": 0.5,
+    "gloss": 2.94,
+    "turn": 5.394,
+    "shadow": 8.554,
+    "turn2": 10.774,
+    "reveal": 13.334,
+    "seconds": 14.634
+   }
+  },
+  {
+   "i": 12,
+   "t": 187.476,
+   "id": "g:humor-012",
+   "mr": "हो, आई.",
+   "hi": "हाँ, आई।",
+   "en": "हो — the respectful 'yes' you give an elder",
+   "type": "sentence",
+   "seconds": 14.61,
+   "beats": {
+    "i": 12,
+    "start": 187.476,
+    "listen": 0.5,
+    "gloss": 2.916,
+    "turn": 5.418,
+    "shadow": 8.566,
+    "turn2": 10.762,
+    "reveal": 13.31,
+    "seconds": 14.61
+   }
+  },
+  {
+   "i": 13,
+   "t": 202.086,
+   "id": "g:humor-013",
+   "mr": "खूपच लवकर आलात!",
+   "hi": "बहुत जल्दी आ गए!",
+   "en": "sarcasm for a latecomer — 'came so early!'",
+   "type": "sentence",
+   "seconds": 16.434,
+   "beats": {
+    "i": 13,
+    "start": 202.086,
+    "listen": 0.5,
+    "gloss": 3.492,
+    "turn": 6.234,
+    "shadow": 9.634,
+    "turn2": 12.334,
+    "reveal": 15.134,
+    "seconds": 16.434
+   }
+  },
+  {
+   "i": 14,
+   "t": 218.52,
+   "id": "g:humor-014",
+   "mr": "तुम्ही मोठे लोक आहात!",
+   "hi": "आप बड़े लोग हैं!",
+   "en": "ironic respect — 'you're the big shots!'",
+   "type": "sentence",
+   "seconds": 16.434,
+   "beats": {
+    "i": 14,
+    "start": 218.52,
+    "listen": 0.5,
+    "gloss": 3.54,
+    "turn": 6.138,
+    "shadow": 9.562,
+    "turn2": 12.31,
+    "reveal": 15.134,
+    "seconds": 16.434
+   }
+  },
+  {
+   "i": 15,
+   "t": 234.954,
+   "id": "g:humor-015",
+   "mr": "आता काय करायचं?",
+   "hi": "अब क्या करना है?",
+   "en": "deadpan resignation — 'so now what's to be done?'",
+   "type": "sentence",
+   "seconds": 15.378,
+   "beats": {
+    "i": 15,
+    "start": 234.954,
+    "listen": 0.5,
+    "gloss": 3.204,
+    "turn": 5.658,
+    "shadow": 8.938,
+    "turn2": 11.398,
+    "reveal": 14.078,
+    "seconds": 15.378
+   }
+  },
+  {
+   "i": 16,
+   "t": 250.332,
+   "id": "g:humor-016",
+   "mr": "तू सुद्धा गेलास?",
+   "hi": "तू भी गया?",
+   "en": "सुद्धा — 'even / you too?', feigned betrayal",
+   "type": "sentence",
+   "seconds": 14.73,
+   "beats": {
+    "i": 16,
+    "start": 250.332,
+    "listen": 0.5,
+    "gloss": 3.108,
+    "turn": 5.202,
+    "shadow": 8.434,
+    "turn2": 10.798,
+    "reveal": 13.43,
+    "seconds": 14.73
+   }
+  },
+  {
+   "i": 17,
+   "t": 265.062,
+   "id": "g:humor-017",
+   "mr": "आता बरं झालं!",
+   "hi": "अब अच्छा हुआ!",
+   "en": "बरं झालं — 'that's settled'… relief or sarcasm, by tone",
+   "type": "sentence",
+   "seconds": 14.898,
+   "beats": {
+    "i": 17,
+    "start": 265.062,
+    "listen": 0.5,
+    "gloss": 3.06,
+    "turn": 5.466,
+    "shadow": 8.674,
+    "turn2": 10.99,
+    "reveal": 13.598,
+    "seconds": 14.898
+   }
+  },
+  {
+   "i": 18,
+   "t": 279.96,
+   "id": "g:humor-018",
+   "mr": "शाबाश! एकदम बरोबर करलं!",
+   "hi": "शाबाश! एकदम सही किया!",
+   "en": "शाबाश — 'bravo', applause that can be either real or ironic",
+   "type": "sentence",
+   "seconds": 14.906,
+   "beats": {
+    "i": 18,
+    "start": 279.96,
+    "listen": 0.5,
+    "gloss": 5.052,
+    "turn": 9.522,
+    "shadow": 13.606,
+    "turn2": 13.606,
+    "reveal": 13.606,
+    "seconds": 14.906
+   }
+  },
+  {
+   "i": 19,
+   "t": 294.866,
+   "id": "g:humor-019",
+   "mr": "तुला काय कळलं!",
+   "hi": "तुझे क्या पता!",
+   "en": "तुला काय कळलं — 'what do YOU know?', playful dismissal",
+   "type": "sentence",
+   "seconds": 14.61,
+   "beats": {
+    "i": 19,
+    "start": 294.866,
+    "listen": 0.5,
+    "gloss": 2.964,
+    "turn": 5.322,
+    "shadow": 8.494,
+    "turn2": 10.738,
+    "reveal": 13.31,
+    "seconds": 14.61
+   }
+  },
+  {
+   "i": 20,
+   "t": 309.476,
+   "id": "g:humor-020",
+   "mr": "बुद्धी खूप आहे तुझी!",
+   "hi": "बुद्धी बहुत है तेरी!",
+   "en": "sarcastic praise — 'very clever of you!'",
+   "type": "sentence",
+   "seconds": 17.346,
+   "beats": {
+    "i": 20,
+    "start": 309.476,
+    "listen": 0.5,
+    "gloss": 3.756,
+    "turn": 6.666,
+    "shadow": 10.186,
+    "turn2": 13.126,
+    "reveal": 16.046,
+    "seconds": 17.346
+   }
+  },
+  {
+   "i": 21,
+   "t": 326.822,
+   "id": "g:humor-021",
+   "mr": "एकदम बरोबर!",
+   "hi": "एकदम सही!",
+   "en": "एकदम बरोबर — 'exactly right!', endorsement or dry irony",
+   "type": "sentence",
+   "seconds": 14.562,
+   "beats": {
+    "i": 21,
+    "start": 326.822,
+    "listen": 0.5,
+    "gloss": 2.94,
+    "turn": 5.322,
+    "shadow": 8.482,
+    "turn2": 10.702,
+    "reveal": 13.262,
+    "seconds": 14.562
+   }
+  },
+  {
+   "i": 22,
+   "t": 341.384,
+   "id": "g:humor-022",
+   "mr": "तू मोठी बोल बोललास!",
+   "hi": "तू बड़ी बातें बोला!",
+   "en": "मोठी बोल — 'big talk', deflating a boast",
+   "type": "sentence",
+   "seconds": 16.602,
+   "beats": {
+    "i": 22,
+    "start": 341.384,
+    "listen": 0.5,
+    "gloss": 3.54,
+    "turn": 6.306,
+    "shadow": 9.73,
+    "turn2": 12.478,
+    "reveal": 15.302,
+    "seconds": 16.602
+   }
+  },
+  {
+   "i": 23,
+   "t": 357.986,
+   "id": "g:humor-023",
+   "mr": "आता मला समजलं!",
+   "hi": "अब मुझे समझ आया!",
+   "en": "the late 'oh, NOW I get it' — wry, teasing the slow",
+   "type": "sentence",
+   "seconds": 15.738,
+   "beats": {
+    "i": 23,
+    "start": 357.986,
+    "listen": 0.5,
+    "gloss": 3.276,
+    "turn": 5.922,
+    "shadow": 9.226,
+    "turn2": 11.734,
+    "reveal": 14.438,
+    "seconds": 15.738
+   }
+  },
+  {
+   "i": 24,
+   "t": 373.724,
+   "id": "g:humor-024",
+   "mr": "काय चमत्कार दाखवलास!",
+   "hi": "क्या चमत्कार दिखा दिया!",
+   "en": "काय चमत्कार — 'what a miracle!', heavy sarcasm",
+   "type": "sentence",
+   "seconds": 17.226,
+   "beats": {
+    "i": 24,
+    "start": 373.724,
+    "listen": 0.5,
+    "gloss": 3.684,
+    "turn": 6.69,
+    "shadow": 10.174,
+    "turn2": 13.042,
+    "reveal": 15.926,
+    "seconds": 17.226
+   }
+  },
+  {
+   "i": 25,
+   "t": 390.95,
+   "id": "g:humor-025",
+   "mr": "बरोबर सांगतेस!",
+   "hi": "सही कह रहे हो!",
+   "en": "बरोबर सांगतेस — 'you're telling the truth', warm agreement with a twist",
+   "type": "sentence",
+   "seconds": 15.306,
+   "beats": {
+    "i": 25,
+    "start": 390.95,
+    "listen": 0.5,
+    "gloss": 3.18,
+    "turn": 5.682,
+    "shadow": 8.938,
+    "turn2": 11.35,
+    "reveal": 14.006,
+    "seconds": 15.306
+   }
+  },
+  {
+   "i": 26,
+   "t": 406.256,
+   "id": "g:humor-026",
+   "mr": "मग… तुला सांगायचं ते…",
+   "hi": "तो… तुझे बताना है वो…",
+   "en": "मग — 'so… then…', the trail-off that keeps the floor",
+   "type": "sentence",
+   "seconds": 13.886,
+   "beats": {
+    "i": 26,
+    "start": 406.256,
+    "listen": 0.5,
+    "gloss": 4.572,
+    "turn": 8.706,
+    "shadow": 12.586,
+    "turn2": 12.586,
+    "reveal": 12.586,
+    "seconds": 13.886
+   }
+  },
+  {
+   "i": 27,
+   "t": 420.142,
+   "id": "g:humor-027",
+   "mr": "तो म्हणजे… खूप थकलेला आहे.",
+   "hi": "वो यानी… बहुत थका हुआ है।",
+   "en": "म्हणजे — 'that is… / I mean…', buying precision",
+   "type": "sentence",
+   "seconds": 15.098,
+   "beats": {
+    "i": 27,
+    "start": 420.142,
+    "listen": 0.5,
+    "gloss": 5.172,
+    "turn": 9.666,
+    "shadow": 13.798,
+    "turn2": 13.798,
+    "reveal": 13.798,
+    "seconds": 15.098
+   }
+  },
+  {
+   "i": 28,
+   "t": 435.24,
+   "id": "g:humor-028",
+   "mr": "काही हरकत नको, असो!",
+   "hi": "कोई शिकायत मत करो, चलो!",
+   "en": "असो — 'so be it / let it be', gentle concession",
+   "type": "sentence",
+   "seconds": 12.662,
+   "beats": {
+    "i": 28,
+    "start": 435.24,
+    "listen": 0.5,
+    "gloss": 3.972,
+    "turn": 7.746,
+    "shadow": 11.362,
+    "turn2": 11.362,
+    "reveal": 11.362,
+    "seconds": 12.662
+   }
+  },
+  {
+   "i": 29,
+   "t": 447.902,
+   "id": "g:humor-029",
+   "mr": "आता नको, पुढच्या वेळी.",
+   "hi": "अब मत, अगली बार।",
+   "en": "soft refusal — 'not now, some other time'",
+   "type": "sentence",
+   "seconds": 11.918,
+   "beats": {
+    "i": 29,
+    "start": 447.902,
+    "listen": 0.5,
+    "gloss": 3.996,
+    "turn": 7.002,
+    "shadow": 10.618,
+    "turn2": 10.618,
+    "reveal": 10.618,
+    "seconds": 11.918
+   }
+  },
+  {
+   "i": 30,
+   "t": 459.82,
+   "id": "g:humor-030",
+   "mr": "कदाचित उद्या पाऊस पडेल.",
+   "hi": "शायद कल बारिश होगी।",
+   "en": "कदाचित — 'perhaps', the polite hedge",
+   "type": "sentence",
+   "seconds": 11.87,
+   "beats": {
+    "i": 30,
+    "start": 459.82,
+    "listen": 0.5,
+    "gloss": 3.876,
+    "turn": 7.002,
+    "shadow": 10.57,
+    "turn2": 10.57,
+    "reveal": 10.57,
+    "seconds": 11.87
+   }
+  },
+  {
+   "i": 31,
+   "t": 471.69,
+   "id": "g:humor-031",
+   "mr": "तो उद्या असू शकतो येईल.",
+   "hi": "वो कल शायद आ सकता है।",
+   "en": "असू शकतं — 'it could be / might', possibility, not fact",
+   "type": "sentence",
+   "seconds": 11.75,
+   "beats": {
+    "i": 31,
+    "start": 471.69,
+    "listen": 0.5,
+    "gloss": 3.876,
+    "turn": 6.882,
+    "shadow": 10.45,
+    "turn2": 10.45,
+    "reveal": 10.45,
+    "seconds": 11.75
+   }
+  },
+  {
+   "i": 32,
+   "t": 483.44,
+   "id": "g:humor-032",
+   "mr": "मला वाटतं तो येणार नाही.",
+   "hi": "मुझे लगता है वो नहीं आएगा।",
+   "en": "मला वाटतं — 'it seems to me / I think', the humble hedge",
+   "type": "sentence",
+   "seconds": 12.098,
+   "beats": {
+    "i": 32,
+    "start": 483.44,
+    "listen": 0.5,
+    "gloss": 3.9,
+    "turn": 7.218,
+    "shadow": 10.798,
+    "turn2": 10.798,
+    "reveal": 10.798,
+    "seconds": 12.098
+   }
+  },
+  {
+   "i": 33,
+   "t": 495.538,
+   "id": "g:humor-033",
+   "mr": "खरं? तू मुंबईला गेलास?",
+   "hi": "सच? तू मुंबई गया?",
+   "en": "खरं? — 'really?', the flat surprised echo",
+   "type": "sentence",
+   "seconds": 13.838,
+   "beats": {
+    "i": 33,
+    "start": 495.538,
+    "listen": 0.5,
+    "gloss": 4.644,
+    "turn": 8.634,
+    "shadow": 12.538,
+    "turn2": 12.538,
+    "reveal": 12.538,
+    "seconds": 13.838
+   }
+  },
+  {
+   "i": 34,
+   "t": 509.376,
+   "id": "g:humor-034",
+   "mr": "खरच! मी स्वतः पाहिलं.",
+   "hi": "सच में! मैंने खुद देखा।",
+   "en": "खरच — 'truly / definitely', the strong confirmation",
+   "type": "sentence",
+   "seconds": 14.234,
+   "beats": {
+    "i": 34,
+    "start": 509.376,
+    "listen": 0.5,
+    "gloss": 4.74,
+    "turn": 8.994,
+    "shadow": 12.934,
+    "turn2": 12.934,
+    "reveal": 12.934,
+    "seconds": 14.234
+   }
+  },
+  {
+   "i": 35,
+   "t": 523.61,
+   "id": "g:humor-035",
+   "mr": "खूपच छान! छान काम केलं!",
+   "hi": "बहुत अच्छा! अच्छा काम किया!",
+   "en": "खूपच छान — 'wonderful!', the warm compliment",
+   "type": "sentence",
+   "seconds": 14.714,
+   "beats": {
+    "i": 35,
+    "start": 523.61,
+    "listen": 0.5,
+    "gloss": 4.956,
+    "turn": 9.378,
+    "shadow": 13.414,
+    "turn2": 13.414,
+    "reveal": 13.414,
+    "seconds": 14.714
+   }
+  },
+  {
+   "i": 36,
+   "t": 538.324,
+   "id": "g:humor-036",
+   "mr": "मस्त! चला जाऊया.",
+   "hi": "मस्त! चलो चलें।",
+   "en": "मस्त — 'great / super', the everyday thumbs-up",
+   "type": "sentence",
+   "seconds": 13.106,
+   "beats": {
+    "i": 36,
+    "start": 538.324,
+    "listen": 0.5,
+    "gloss": 4.356,
+    "turn": 8.034,
+    "shadow": 11.806,
+    "turn2": 11.806,
+    "reveal": 11.806,
+    "seconds": 13.106
+   }
+  },
+  {
+   "i": 37,
+   "t": 551.43,
+   "id": "g:humor-037",
+   "mr": "भारी! तुझं काम खूप बरोबर!",
+   "hi": "भारी! तेरा काम बहुत सही!",
+   "en": "भारी — 'superb!', Marathi's top mark of praise",
+   "type": "sentence",
+   "seconds": 15.074,
+   "beats": {
+    "i": 37,
+    "start": 551.43,
+    "listen": 0.5,
+    "gloss": 5.148,
+    "turn": 9.642,
+    "shadow": 13.774,
+    "turn2": 13.774,
+    "reveal": 13.774,
+    "seconds": 15.074
+   }
+  },
+  {
+   "i": 38,
+   "t": 566.504,
+   "id": "g:humor-038",
+   "mr": "झकास! सुंदर!",
+   "hi": "झकास! सुंदर!",
+   "en": "झकास — 'stellar!', the punchiest praise",
+   "type": "sentence",
+   "seconds": 13.034,
+   "beats": {
+    "i": 38,
+    "start": 566.504,
+    "listen": 0.5,
+    "gloss": 4.188,
+    "turn": 8.034,
+    "shadow": 11.734,
+    "turn2": 11.734,
+    "reveal": 11.734,
+    "seconds": 13.034
+   }
+  },
+  {
+   "i": 39,
+   "t": 579.538,
+   "id": "g:humor-039",
+   "mr": "तर… चला आता जाऊया.",
+   "hi": "तो… चलो अब चलें।",
+   "en": "तर — 'then / well', the soft 'so…'",
+   "type": "sentence",
+   "seconds": 13.658,
+   "beats": {
+    "i": 39,
+    "start": 579.538,
+    "listen": 0.5,
+    "gloss": 4.62,
+    "turn": 8.466,
+    "shadow": 12.358,
+    "turn2": 12.358,
+    "reveal": 12.358,
+    "seconds": 13.658
+   }
+  }
+ ]
+}
